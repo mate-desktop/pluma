@@ -228,7 +228,7 @@ do_find (PlumaSearchDialog *dialog,
 	gchar *search_text;
 	const gchar *entry_text;
 	gboolean match_case;
-        gboolean match_regex;
+	gboolean match_regex;
 	gboolean entire_word;
 	gboolean wrap_around;
 	gboolean search_backwards;
@@ -246,7 +246,7 @@ do_find (PlumaSearchDialog *dialog,
 	doc = PLUMA_DOCUMENT (gtk_text_view_get_buffer (GTK_TEXT_VIEW (active_view)));
 
 	match_case = pluma_search_dialog_get_match_case (dialog);
-        match_regex = pluma_search_dialog_get_match_regex(dialog);
+	match_regex = pluma_search_dialog_get_match_regex(dialog);
 	entire_word = pluma_search_dialog_get_entire_word (dialog);
 	search_backwards = pluma_search_dialog_get_backwards (dialog);
 	wrap_around = pluma_search_dialog_get_wrap_around (dialog);
@@ -260,7 +260,7 @@ do_find (PlumaSearchDialog *dialog,
 
 	PLUMA_SEARCH_SET_CASE_SENSITIVE (flags, match_case);
 	PLUMA_SEARCH_SET_ENTIRE_WORD (flags, entire_word);
-        PLUMA_SEARCH_SET_MATCH_REGEX (flags, match_regex);
+	PLUMA_SEARCH_SET_MATCH_REGEX (flags, match_regex);
 
 	search_text = pluma_document_get_search_text (doc, &old_flags);
 
@@ -350,9 +350,9 @@ do_replace (PlumaSearchDialog *dialog,
 	gchar *unescaped_replace_text;
 	gchar *selected_text = NULL;
 	gboolean match_case;
-        gboolean match_regex;
+	gboolean match_regex;
 	gboolean parse_escapes;
-        gboolean need_refind;
+	gboolean need_refind;
 
 	doc = pluma_window_get_active_document (window);
 	if (doc == NULL)
@@ -382,10 +382,10 @@ do_replace (PlumaSearchDialog *dialog,
 			   NULL);
 
 	match_case = pluma_search_dialog_get_match_case (dialog);
-        match_regex = pluma_search_dialog_get_match_regex(dialog);
+	match_regex = pluma_search_dialog_get_match_regex(dialog);
 
-        if (selected_text != NULL)
-        {
+	if (selected_text != NULL)
+	{
 		if(!match_regex)
 		{
 		need_refind = (match_case && (strcmp (selected_text,unescaped_search_text) != 0))
@@ -470,7 +470,7 @@ do_replace_all (PlumaSearchDialog *dialog,
 	g_return_if_fail ((replace_entry_text) != NULL);
 
 	match_case = pluma_search_dialog_get_match_case (dialog);
-    match_regex = pluma_search_dialog_get_match_regex(dialog);
+	match_regex = pluma_search_dialog_get_match_regex(dialog);
 	entire_word = pluma_search_dialog_get_entire_word (dialog);
 
 	PLUMA_SEARCH_SET_CASE_SENSITIVE (flags, match_case);
