@@ -1571,72 +1571,89 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 {
 	GRegex *regex;
 	GRegexCompileFlags compile_flags;
+	GRegexMatchFlags match_flags;
 	GMatchInfo *match_info;
+	GtkTextIter lower;
+	GtkTextIter upper;
+	GtkTextIter text_start;
 	gchar *text;
-	GtkTextIter *begin_iter;
-	GtkTextIter *end_iter;
-	gchar *match_string;
+	gchar *expanded;
+	gint start_pos;
+	gint match_start_pos;
+	gint match_end_pos;
 	gboolean found;
 
-	match_string = "";
 	compile_flags = G_REGEX_OPTIMIZE | G_REGEX_MULTILINE;
 
 	if ((flags & GTK_TEXT_SEARCH_CASE_INSENSITIVE) != 0)
 		compile_flags |= G_REGEX_CASELESS;
 
-	regex = g_regex_new (str,compile_flags,0,NULL);
+	regex = g_regex_new (str, compile_flags, 0, NULL);
 
 	if (regex == NULL)
 		return FALSE;
 
-	begin_iter = gtk_text_iter_copy (iter);
+	lower = *iter;
 
-	if (limit == NULL)
-	{
-		end_iter = gtk_text_iter_copy (begin_iter);
-		if (forward_search)
-		{
-			gtk_text_buffer_get_end_iter (gtk_text_iter_get_buffer(begin_iter),
-						      end_iter);
-		}
-		else
-		{
-			gtk_text_buffer_get_start_iter (gtk_text_iter_get_buffer (begin_iter),
-							end_iter);
-		}
-	}
+	if (limit != NULL)
+		upper = *limit;
+	else if (forward_search)
+		gtk_text_buffer_get_end_iter (gtk_text_iter_get_buffer (iter), &upper);
 	else
-	{
-		end_iter = gtk_text_iter_copy (limit);
-	}
+		gtk_text_buffer_get_start_iter (gtk_text_iter_get_buffer (iter), &upper);
 
-	if ((flags & GTK_TEXT_SEARCH_TEXT_ONLY) != 0)
-	{
-		if ((flags & GTK_TEXT_SEARCH_VISIBLE_ONLY) != 0)
-			text = gtk_text_iter_get_visible_text (begin_iter, end_iter);
-		else
-			text = gtk_text_iter_get_text (begin_iter, end_iter);
-	}
-	else if ((flags & GTK_TEXT_SEARCH_VISIBLE_ONLY) != 0)
-		text = gtk_text_iter_get_visible_slice (begin_iter, end_iter);
-	else
-		text = gtk_text_iter_get_slice (begin_iter, end_iter);
+	gtk_text_iter_order (&lower, &upper);
 
-	found = g_regex_match (regex, text, 0, &match_info);
+	/* Start the text passed to regex at the beginning of the line, so that
+	 * "^", "\b" and lookbehinds see the real context of the search position,
+	 * and only accept matches from the search position onwards.
+	 */
+	text_start = lower;
+	gtk_text_iter_set_line_offset (&text_start, 0);
 
-	if (!found)
-		goto free_resources;
+	/* A slice keeps a 1:1 mapping between the characters of the text passed to
+	 * regex and the buffer offsets, so match positions can be converted back to
+	 * iters.
+	 * The matched text must not be searched again as plain text because
+	 * the same text may occur before the actual match.
+	 */
+	text = gtk_text_iter_get_slice (&text_start, &upper);
+	start_pos = g_utf8_offset_to_pointer (text,
+	                                      gtk_text_iter_get_offset (&lower) -
+	                                      gtk_text_iter_get_offset (&text_start)) - text;
 
-	if((replace_text != NULL) && (*replace_text != NULL))
-	{
-		*replace_text = g_match_info_expand_references (match_info,
-								*replace_text,
-								NULL);
-	}
+	/* Empty matches would never move the search position: "Replace All" and
+	 * any search with "Match entire word only" would loop forever, and
+	 * "Find next" would keep finding the same match.
+	 */
+	match_flags = G_REGEX_MATCH_NOTEMPTY;
 
+	/* The text passed to regex may end in the middle of a line (at the search
+	 * position or at the limit), but it must not be taken as an end of line.
+	 */
+	if (!gtk_text_iter_ends_line (&upper))
+		match_flags |= G_REGEX_MATCH_NOTEOL;
+
+	found = FALSE;
+	expanded = NULL;
+	match_start_pos = 0;
+	match_end_pos = 0;
+
+	g_regex_match_full (regex, text, -1, start_pos, match_flags, &match_info, NULL);
+
+	/* Forward: the first match
+	 * Backward: the last one before the search position
+	 */
 	while (g_match_info_matches (match_info))
 	{
-		match_string = g_match_info_fetch (match_info, 0);
+		found = TRUE;
+		g_match_info_fetch_pos (match_info, 0, &match_start_pos, &match_end_pos);
+
+		if ((replace_text != NULL) && (*replace_text != NULL))
+		{
+			g_free (expanded);
+			expanded = g_match_info_expand_references (match_info, *replace_text, NULL);
+		}
 
 		if (forward_search)
 			break;
@@ -1644,28 +1661,34 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 		g_match_info_next (match_info, NULL);
 	}
 
-
-	if (forward_search)
+	if (found)
 	{
-		gtk_text_iter_forward_search (begin_iter,
-					      match_string,
-					      flags,
-					      match_start,
-					      match_end,
-					      limit);
-	} else {
-		gtk_text_iter_backward_search (begin_iter,
-					       match_string,
-					       flags,
-					       match_start,
-					       match_end,
-					       limit);
+		if (match_start != NULL)
+		{
+			*match_start = text_start;
+			glong offset = g_utf8_pointer_to_offset (text, text + match_start_pos);
+			gtk_text_iter_forward_chars (match_start, offset);
+		}
+
+		if (match_end != NULL)
+		{
+			*match_end = text_start;
+			glong offset = g_utf8_pointer_to_offset (text, text + match_end_pos);
+			gtk_text_iter_forward_chars (match_end, offset);
+		}
+
+		if (expanded != NULL)
+		{
+			g_free (*replace_text);
+			*replace_text = expanded;
+			expanded = NULL;
+		}
 	}
 
-free_resources:
-	gtk_text_iter_free (begin_iter);
-	gtk_text_iter_free (end_iter);
+	g_free (expanded);
+	g_free (text);
 	g_match_info_free (match_info);
 	g_regex_unref (regex);
+
 	return found;
 }
