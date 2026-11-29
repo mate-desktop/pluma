@@ -1567,6 +1567,7 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 				  GtkTextIter       *match_end,
 				  const GtkTextIter *limit,
 				  gboolean forward_search,
+				  gboolean skip_empty_at_start,
 				  gchar            **replace_text)
 {
 	GRegex *regex;
@@ -1577,6 +1578,7 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 	GtkTextIter upper;
 	GtkTextIter text_start;
 	gchar *text;
+	gsize text_len;
 	gchar *expanded;
 	gint start_pos;
 	gint match_start_pos;
@@ -1618,15 +1620,22 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 	 * the same text may occur before the actual match.
 	 */
 	text = gtk_text_iter_get_slice (&text_start, &upper);
+	text_len = strlen (text);
 	start_pos = g_utf8_offset_to_pointer (text,
 	                                      gtk_text_iter_get_offset (&lower) -
 	                                      gtk_text_iter_get_offset (&text_start)) - text;
 
-	/* Empty matches would never move the search position: "Replace All" and
-	 * any search with "Match entire word only" would loop forever, and
-	 * "Find next" would keep finding the same match.
+	/* Zero-width patterns ("^", "$", "\b", "x*") produce empty matches, which
+	 * are valid. But when resuming a search, an empty match exactly at the
+	 * search position is the one the caller comes from (the previous match or
+	 * replacement, or the cursor): it must be skipped, otherwise repeated
+	 * searches and replace all would never advance.
+	 * A non-empty match at the search position is still found.
 	 */
-	match_flags = G_REGEX_MATCH_NOTEMPTY;
+	match_flags = 0;
+
+	if (forward_search && skip_empty_at_start)
+		match_flags |= G_REGEX_MATCH_NOTEMPTY_ATSTART;
 
 	/* The text passed to regex may end in the middle of a line (at the search
 	 * position or at the limit), but it must not be taken as an end of line.
@@ -1646,8 +1655,21 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 	 */
 	while (g_match_info_matches (match_info))
 	{
+		gint pos_start;
+		gint pos_end;
+
+		g_match_info_fetch_pos (match_info, 0, &pos_start, &pos_end);
+
+		/* for backward search, the search position is the end of the text,
+		 * and an empty match there is the last possible match.
+		 */
+		if (!forward_search && skip_empty_at_start &&
+		    (pos_start == pos_end) && ((gsize) pos_end == text_len))
+			break;
+
 		found = TRUE;
-		g_match_info_fetch_pos (match_info, 0, &match_start_pos, &match_end_pos);
+		match_start_pos = pos_start;
+		match_end_pos = pos_end;
 
 		if ((replace_text != NULL) && (*replace_text != NULL))
 		{

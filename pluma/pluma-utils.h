@@ -147,7 +147,7 @@ gboolean	 pluma_utils_decode_uri 		(const gchar *uri,
 /* Turns data from a drop into a list of well formatted uris */
 gchar 	       **pluma_utils_drop_get_uris		(GtkSelectionData *selection_data);
 
-/* Provides regexp forward search */
+/* Provides regexp forward and backward search */
 gboolean
 pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 				  const gchar       *str,
@@ -156,6 +156,7 @@ pluma_gtk_text_iter_regex_search (const GtkTextIter *iter,
 				  GtkTextIter       *match_end,
 				  const GtkTextIter *limit,
 				  gboolean forward_search,
+				  gboolean skip_empty_at_start,
 				  gchar            **replace_text);
 
 G_END_DECLS

@@ -61,21 +61,29 @@ collect_forward_matches (GtkTextBuffer     *buffer,
 	GtkTextIter m_start;
 	GtkTextIter m_end;
 	GString *result;
+	gboolean skip_empty_at_start;
 
 	result = g_string_new (NULL);
 	gtk_text_buffer_get_start_iter (buffer, &iter);
 
+	/* The first search starts from the buffer start, the next ones resume
+	 * from the end of the previous match.
+	 */
+	skip_empty_at_start = FALSE;
+
 	while (pluma_gtk_text_iter_regex_search (&iter, pattern, flags,
 	                                         &m_start, &m_end,
-	                                         NULL, TRUE, NULL))
+	                                         NULL, TRUE, skip_empty_at_start,
+	                                         NULL))
 	{
-		g_assert_true (gtk_text_iter_compare (&m_start, &m_end) < 0);
+		g_assert_true (gtk_text_iter_compare (&m_start, &m_end) <= 0);
 
 		g_string_append_printf (result, "%s%d:%d",
 		                        result->len > 0 ? " " : "",
 		                        gtk_text_iter_get_line (&m_start),
 		                        gtk_text_iter_get_line_offset (&m_start));
 		iter = m_end;
+		skip_empty_at_start = TRUE;
 	}
 
 	return g_string_free (result, FALSE);
@@ -123,7 +131,7 @@ test_start_in_middle_of_line (void)
 	gtk_text_buffer_get_iter_at_line_offset (buffer, &iter, 0, 2);
 	found = pluma_gtk_text_iter_regex_search (&iter, "^c", SEARCH_FLAGS,
 	                                          &m_start, &m_end,
-	                                          NULL, TRUE, NULL);
+	                                          NULL, TRUE, FALSE, NULL);
 	g_assert_true (found);
 	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 1);
 	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 0);
@@ -134,7 +142,7 @@ test_start_in_middle_of_line (void)
 	gtk_text_buffer_get_iter_at_line_offset (buffer, &m_end, 0, 2);
 	found = pluma_gtk_text_iter_regex_search (&iter, "b$", SEARCH_FLAGS,
 	                                          &m_start, NULL,
-	                                          &m_end, TRUE, NULL);
+	                                          &m_end, TRUE, FALSE, NULL);
 	g_assert_false (found);
 
 	g_object_unref (buffer);
@@ -155,7 +163,7 @@ test_backward (void)
 	gtk_text_buffer_get_end_iter (buffer, &iter);
 	found = pluma_gtk_text_iter_regex_search (&iter, "^c", SEARCH_FLAGS,
 	                                          &m_start, &m_end,
-	                                          NULL, FALSE, NULL);
+	                                          NULL, FALSE, FALSE, NULL);
 	g_assert_true (found);
 	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 2);
 	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 0);
@@ -163,7 +171,7 @@ test_backward (void)
 	iter = m_start;
 	found = pluma_gtk_text_iter_regex_search (&iter, "^c", SEARCH_FLAGS,
 	                                          &m_start, &m_end,
-	                                          NULL, FALSE, NULL);
+	                                          NULL, FALSE, FALSE, NULL);
 	g_assert_true (found);
 	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 0);
 	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 0);
@@ -187,7 +195,7 @@ test_match_position_not_text (void)
 	gtk_text_buffer_get_start_iter (buffer, &iter);
 	found = pluma_gtk_text_iter_regex_search (&iter, "(?<= )o", SEARCH_FLAGS,
 	                                          &m_start, &m_end,
-	                                          NULL, TRUE, NULL);
+	                                          NULL, TRUE, FALSE, NULL);
 	g_assert_true (found);
 	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 1);
 	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 4);
@@ -212,7 +220,7 @@ test_replace_references (void)
 	found = pluma_gtk_text_iter_regex_search (&iter, "^(c)omplete",
 	                                          SEARCH_FLAGS | GTK_TEXT_SEARCH_CASE_INSENSITIVE,
 	                                          &m_start, &m_end,
-	                                          NULL, TRUE, &replace);
+	                                          NULL, TRUE, FALSE, &replace);
 	g_assert_true (found);
 	g_assert_cmpstr (replace, ==, "[C]");
 	g_free (replace);
@@ -222,7 +230,7 @@ test_replace_references (void)
 	gtk_text_buffer_get_end_iter (buffer, &iter);
 	found = pluma_gtk_text_iter_regex_search (&iter, "^\\w+", SEARCH_FLAGS,
 	                                          &m_start, &m_end,
-	                                          NULL, FALSE, &replace);
+	                                          NULL, FALSE, FALSE, &replace);
 	g_assert_true (found);
 	g_assert_cmpstr (replace, ==, "<Complete>");
 	g_free (replace);
@@ -238,15 +246,109 @@ test_empty_match (void)
 
 	buffer = create_buffer ("ab\ncd\n");
 
-	/* Patterns matching the empty string must not report empty matches,
-	 * which would never advance the search position. */
+	/* Zero-width patterns report empty matches, and resuming from an
+	 * empty match advances to the next one instead of finding it again.
+	 * As in PCRE, "^" doesn't match after the newline ending the text. */
 	matches = collect_forward_matches (buffer, "^", SEARCH_FLAGS);
-	g_assert_cmpstr (matches, ==, "");
+	g_assert_cmpstr (matches, ==, "0:0 1:0");
+	g_free (matches);
+
+	matches = collect_forward_matches (buffer, "$", SEARCH_FLAGS);
+	g_assert_cmpstr (matches, ==, "0:2 1:2 2:0");
 	g_free (matches);
 
 	matches = collect_forward_matches (buffer, "x*", SEARCH_FLAGS);
-	g_assert_cmpstr (matches, ==, "");
+	g_assert_cmpstr (matches, ==, "0:0 0:1 0:2 1:0 1:1 1:2 2:0");
 	g_free (matches);
+
+	g_object_unref (buffer);
+}
+
+static void
+test_empty_match_skip_at_start (void)
+{
+	GtkTextBuffer *buffer;
+	GtkTextIter iter;
+	GtkTextIter m_start;
+	GtkTextIter m_end;
+	gboolean found;
+
+	buffer = create_buffer ("xab\ncd");
+
+	/* Forward search, starting where "^" has an empty match (offset 0):
+	 * - skip_empty_at_start = FALSE, a fresh search (e.g. "Replace All" from
+	 *   the buffer start): the empty match at offset 0 is returned.
+	 * - skip_empty_at_start = TRUE, a search resumed from the previous match
+	 *   (e.g. "Find next"): that empty match is the one just found, so it is
+	 *   skipped and the "^" of the next line is returned instead. */
+	gtk_text_buffer_get_iter_at_line_offset (buffer, &iter, 0, 0);
+	found = pluma_gtk_text_iter_regex_search (&iter, "^", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, TRUE, FALSE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_offset (&m_start), ==, 0);
+	g_assert_cmpint (gtk_text_iter_get_offset (&m_end), ==, 0);
+
+	found = pluma_gtk_text_iter_regex_search (&iter, "^", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, TRUE, TRUE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 1);
+	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 0);
+
+	/* Skipping the empty match still allows a non-empty one there. */
+	found = pluma_gtk_text_iter_regex_search (&iter, "x*", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, TRUE, TRUE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_offset (&m_start), ==, 0);
+	g_assert_cmpint (gtk_text_iter_get_offset (&m_end), ==, 1);
+
+	/* Backward search, starting from the buffer end, where "$" has an empty
+	 * match (line 1, offset 2). A backward search returns the closest match
+	 * before the search position, which here is that empty match itself:
+	 * - skip_empty_at_start = FALSE, a fresh search (e.g. "Find previous"
+	 *   wrapping around from the buffer end): the empty match at the buffer
+	 *   end is returned.
+	 * - skip_empty_at_start = TRUE, a search resumed from the previous match
+	 *   (e.g. "Find previous" again): that empty match is the one just found,
+	 *   so it is skipped and the "$" of the previous line (line 0, offset 3)
+	 *   is returned instead. */
+	gtk_text_buffer_get_end_iter (buffer, &iter);
+	found = pluma_gtk_text_iter_regex_search (&iter, "$", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, FALSE, FALSE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 1);
+	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 2);
+
+	found = pluma_gtk_text_iter_regex_search (&iter, "$", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, FALSE, TRUE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 0);
+	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 3);
+
+	/* Find previous "^" from the end: line 1, then line 0, then nothing. */
+	found = pluma_gtk_text_iter_regex_search (&iter, "^", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, FALSE, TRUE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_line (&m_start), ==, 1);
+	g_assert_cmpint (gtk_text_iter_get_line_offset (&m_start), ==, 0);
+
+	iter = m_start;
+	found = pluma_gtk_text_iter_regex_search (&iter, "^", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, FALSE, TRUE, NULL);
+	g_assert_true (found);
+	g_assert_cmpint (gtk_text_iter_get_offset (&m_start), ==, 0);
+
+	iter = m_start;
+	found = pluma_gtk_text_iter_regex_search (&iter, "^", SEARCH_FLAGS,
+	                                          &m_start, &m_end,
+	                                          NULL, FALSE, TRUE, NULL);
+	g_assert_false (found);
 
 	g_object_unref (buffer);
 }
@@ -262,6 +364,7 @@ int main (int   argc,
 	g_test_add_func ("/regex-search/match-position-not-text", test_match_position_not_text);
 	g_test_add_func ("/regex-search/replace-references", test_replace_references);
 	g_test_add_func ("/regex-search/empty-match", test_empty_match);
+	g_test_add_func ("/regex-search/empty-match-skip-at-start", test_empty_match_skip_at_start);
 
 	return g_test_run ();
 }

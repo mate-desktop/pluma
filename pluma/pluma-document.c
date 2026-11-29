@@ -2047,6 +2047,7 @@ pluma_document_search_forward (PlumaDocument     *doc,
 	GtkTextIter iter;
 	GtkTextSearchFlags search_flags;
 	gboolean found = FALSE;
+	gboolean skip_empty_at_start;
 	GtkTextIter m_start;
 	GtkTextIter m_end;
 
@@ -2068,6 +2069,13 @@ pluma_document_search_forward (PlumaDocument     *doc,
 		gtk_text_buffer_get_start_iter (GTK_TEXT_BUFFER (doc), &iter);
 	else
 		iter = *start;
+
+	/* A given start is the cursor or the end of the previous match, where an
+	 * empty match must not be found again to avoid loop.
+	 * When wrapping around and searching from the buffer start, an empty match
+	 * is considered as a valid one.
+	 */
+	skip_empty_at_start = (start != NULL);
 
 	search_flags = GTK_TEXT_SEARCH_VISIBLE_ONLY | GTK_TEXT_SEARCH_TEXT_ONLY;
 
@@ -2094,6 +2102,7 @@ pluma_document_search_forward (PlumaDocument     *doc,
 								  &m_end,
 								  end,
 								  TRUE,
+								  skip_empty_at_start,
 								  &doc->priv->last_replace_text);
 		}
 
@@ -2103,7 +2112,10 @@ pluma_document_search_forward (PlumaDocument     *doc,
 					gtk_text_iter_ends_word (&m_end);
 
 			if (!found)
+			{
 				iter = m_end;
+				skip_empty_at_start = TRUE;
+			}
 		}
 		else
 			break;
@@ -2136,6 +2148,7 @@ pluma_document_search_backward (PlumaDocument     *doc,
 	GtkTextIter iter;
 	GtkTextSearchFlags search_flags;
 	gboolean found = FALSE;
+	gboolean skip_empty_at_start;
 	GtkTextIter m_start;
 	GtkTextIter m_end;
 
@@ -2157,6 +2170,12 @@ pluma_document_search_backward (PlumaDocument     *doc,
 		gtk_text_buffer_get_end_iter (GTK_TEXT_BUFFER (doc), &iter);
 	else
 		iter = *end;
+
+	/* A given end is the cursor or the start of the previous match, where an
+	 * empty match must not be found again. Searching from the buffer end
+	 * (e.g. wrap around), an empty match there is a real one.
+	 */
+	skip_empty_at_start = (end != NULL);
 
 	search_flags = GTK_TEXT_SEARCH_VISIBLE_ONLY | GTK_TEXT_SEARCH_TEXT_ONLY;
 
@@ -2185,6 +2204,7 @@ pluma_document_search_backward (PlumaDocument     *doc,
 								  &m_end,
 								  start,
 								  FALSE,
+								  skip_empty_at_start,
 								  &doc->priv->last_replace_text);
 		}
 
@@ -2194,7 +2214,10 @@ pluma_document_search_backward (PlumaDocument     *doc,
 			gtk_text_iter_ends_word (&m_end);
 
 			if (!found)
+			{
 				iter = m_start;
+				skip_empty_at_start = TRUE;
+			}
 		}
 		else
 			break;
@@ -2221,6 +2244,8 @@ pluma_document_replace_all (PlumaDocument       *doc,
 	GtkTextIter m_end;
 	GtkTextSearchFlags search_flags = 0;
 	gboolean found = TRUE;
+	/* an empty match at the buffer start (e.g. "^") is a valid one */
+	gboolean skip_empty_at_start = FALSE;
 	gint cont = 0;
 	gchar *search_text;
 	gchar *replace_text = NULL;
@@ -2292,6 +2317,7 @@ pluma_document_replace_all (PlumaDocument       *doc,
 							          &m_end,
 							          NULL,
 							          TRUE,
+							          skip_empty_at_start,
 							          &replace_text);
 			replace_text_len = strlen (replace_text);
 		}
@@ -2306,6 +2332,7 @@ pluma_document_replace_all (PlumaDocument       *doc,
 			if (!word)
 			{
 				iter = m_end;
+				skip_empty_at_start = TRUE;
 				continue;
 			}
 		}
@@ -2323,7 +2350,12 @@ pluma_document_replace_all (PlumaDocument       *doc,
 						replace_text_len);
 
 			iter = m_start;
-        }
+			/* Don't match an empty string where the replacement ends,
+			 * so that e.g. "^" is replaced once per line and "x*"
+			 * doesn't loop forever.
+			 */
+			skip_empty_at_start = TRUE;
+		}
 
 	} while (found);
 

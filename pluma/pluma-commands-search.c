@@ -327,7 +327,6 @@ static void
 replace_selected_text (GtkTextBuffer *buffer,
 		       const gchar   *replace)
 {
-	g_return_if_fail (gtk_text_buffer_get_selection_bounds (buffer, NULL, NULL));
 	g_return_if_fail (replace != NULL);
 
 	gtk_text_buffer_begin_user_action (buffer);
@@ -349,6 +348,7 @@ do_replace (PlumaSearchDialog *dialog,
 	gchar *unescaped_search_text;
 	gchar *unescaped_replace_text;
 	gchar *selected_text = NULL;
+	gchar *empty_match_replace = NULL;
 	gboolean match_case;
 	gboolean match_regex;
 	gboolean parse_escapes;
@@ -402,6 +402,40 @@ do_replace (PlumaSearchDialog *dialog,
 						    0);
 		}
 	}
+	else if (match_regex)
+	{
+		/* Finding a zero-width pattern (e.g. "^") leaves an empty selection:
+		 * replace if the pattern matches an empty string at the cursor.
+		 */
+		GtkTextBuffer *buffer = GTK_TEXT_BUFFER (doc);
+		GtkTextSearchFlags search_flags;
+		GtkTextIter cursor;
+		GtkTextIter m_start;
+		GtkTextIter m_end;
+
+		search_flags = GTK_TEXT_SEARCH_VISIBLE_ONLY | GTK_TEXT_SEARCH_TEXT_ONLY;
+
+		if (!match_case)
+			search_flags |= GTK_TEXT_SEARCH_CASE_INSENSITIVE;
+
+		gtk_text_buffer_get_iter_at_mark (buffer,
+						  &cursor,
+						  gtk_text_buffer_get_insert (buffer));
+
+		empty_match_replace = g_strdup (replace_entry_text);
+
+		need_refind = !(pluma_gtk_text_iter_regex_search (&cursor,
+								  unescaped_search_text,
+								  search_flags,
+								  &m_start,
+								  &m_end,
+								  NULL,
+								  TRUE,
+								  FALSE,
+								  &empty_match_replace) &&
+				gtk_text_iter_equal (&m_start, &cursor) &&
+				gtk_text_iter_equal (&m_end, &cursor));
+	}
 	else
 	{
 		need_refind = TRUE;
@@ -413,12 +447,16 @@ do_replace (PlumaSearchDialog *dialog,
 		do_find (dialog, window);
 		g_free (unescaped_search_text);
 		g_free (selected_text);
+		g_free (empty_match_replace);
 
 		return;
 	}
 
 	if(!match_regex)
 		unescaped_replace_text = pluma_utils_unescape_search_text (replace_entry_text);
+	else if (empty_match_replace != NULL)
+		/* already expanded with the match at the cursor */
+		unescaped_replace_text = g_steal_pointer (&empty_match_replace);
 	else
 		unescaped_replace_text = g_strdup (pluma_document_get_last_replace_text (doc));
 
