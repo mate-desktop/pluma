@@ -1,33 +1,35 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR MATE Desktop Environment team
 # This file is distributed under the same license as the pluma package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-# Translators:
 # Martin Wimpress <code@flexion.org>, 2018
 # Klāvs Priedītis <klavs.pr@gmail.com>, 2018
 # Imants Liepiņš <imzzinator@gmail.com>, 2018
 # reki the human <voiceofwise1@gmail.com>, 2019
 # Stefano Karapetsas <stefano@karapetsas.com>, 2021
 # Rihards Priedītis <rprieditis@gmail.com>, 2025
-# 
+# Rihards Prieditis <rprieditis@gmail.com>, 2026.
+#
+# Translators:
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: pluma 1.26.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mate-desktop/pluma/issues\n"
 "POT-Creation-Date: 2022-10-29 15:35+0200\n"
-"PO-Revision-Date: 2018-03-12 09:49+0000\n"
-"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2025\n"
-"Language-Team: Latvian (https://app.transifex.com/mate/teams/13566/lv/)\n"
+"PO-Revision-Date: 2026-11-30 09:04+0000\n"
+"Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
+"desktop/applications/pluma/lv/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: lv\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: data/org.mate.pluma.gschema.xml.in:15
 msgid "Use Default Font"
-msgstr "Lietot noklusēto fontu"
+msgstr "Lietot noklusējuma fontu"
 
 #: data/org.mate.pluma.gschema.xml.in:16
 msgid ""
@@ -36,14 +38,14 @@ msgid ""
 "font named in the \"Editor Font\" option will be used instead of the system "
 "font."
 msgstr ""
-"Vai teksta rediģēšanai lietot sistēmas noklusēto fiksēta platuma fontu nevis"
-" pluma specifisko fontu. Ja šī iespēja ir izslēgta, tad opcijā \"Redaktora "
-"fonts\" norādītais fonts tiks lietots sistēmas fonta vietā."
+"Vai teksta rediģēšanai lietot sistēmas noklusējuma fiksēta platuma fontu, "
+"nevis pluma fontu. Ja šī opcija ir izslēgta, sistēmas fonta vietā tiks "
+"lietots opcijā \"Redaktora fonts\" norādītais fonts."
 
 #: data/org.mate.pluma.gschema.xml.in:19
 msgctxt "editor-font"
 msgid "'Monospace 12'"
-msgstr ""
+msgstr "'Monospace 12'"
 
 #: data/org.mate.pluma.gschema.xml.in:20
 msgid "Editor Font"
@@ -54,47 +56,49 @@ msgid ""
 "A custom font that will be used for the editing area. This will only take "
 "effect if the \"Use Default Font\" option is turned off."
 msgstr ""
-"Pielāgots fonts, kas tiks izmantos rediģēšanas laukā. Šī iespēja darbosies "
-"tikai tad, ja būs izslēgta \"Lietot Noklusēto Fontu\" iespēja."
+"Pielāgots fonts, ko lietot rediģēšanas laukā. Tas darbojas tikai tad, ja "
+"opcija \"Lietot noklusējuma fontu\" ir izslēgta."
 
 #: data/org.mate.pluma.gschema.xml.in:25
 msgid "Switch tabs with [ctrl] + [tab]"
-msgstr ""
+msgstr "Pārslēgt cilnes ar [ctrl] + [tab]"
 
 #: data/org.mate.pluma.gschema.xml.in:26
 msgid ""
 "If true, it enables the ability to switch tabs using [ctrl + tab] and [ctrl "
 "+ shift + tab]."
 msgstr ""
+"Ja ir \"true\" (patiess), cilnes var pārslēgt ar [ctrl + tab] un [ctrl + "
+"shift + tab]."
 
 #: data/org.mate.pluma.gschema.xml.in:30
 msgid "Show the first tab if there is only one tab"
-msgstr ""
+msgstr "Rādīt pirmo cilni, ja ir tikai viena cilne"
 
 #: data/org.mate.pluma.gschema.xml.in:31
 msgid "If false, it hides the first tab if there is only one tab."
 msgstr ""
+"Ja ir \"false\" (aplams), pirmā cilne tiek paslēpta, ja ir tikai viena cilne."
 
 #: data/org.mate.pluma.gschema.xml.in:35
 msgid "Style Scheme"
-msgstr "Stili"
+msgstr "Stila shēma"
 
 #: data/org.mate.pluma.gschema.xml.in:36
 msgid "The ID of a GtkSourceView Style Scheme used to color the text."
-msgstr "GtkSourceView stila shēmas ID, kas tiks izmantota teksta krāsošanai."
+msgstr "GtkSourceView stila shēmas ID, ko izmanto teksta krāsošanai."
 
 #: data/org.mate.pluma.gschema.xml.in:40
 msgid "Create Backup Copies"
-msgstr "Izveidot rezerves kopijas"
+msgstr "Veidot dublējumus"
 
 #: data/org.mate.pluma.gschema.xml.in:41
 msgid ""
 "Whether pluma should create backup copies for the files it saves. You can "
 "set the backup file extension with the \"Backup Copy Extension\" option."
 msgstr ""
-"Vai pluma vajadzētu izveidot rezerves kopijas failiem, kurus tas saglabā. "
-"Jūs varat iestādīt rezerves faila paplašinājumu ar \"Rezerves kopijas "
-"paplašinājums\" iespēju."
+"Vai pluma, saglabājot datnes, veidot to dublējumus. Dublējuma datnes "
+"paplašinājumu var iestatīt ar opciju \"Dublējuma paplašinājums\"."
 
 #: data/org.mate.pluma.gschema.xml.in:45
 msgid "Autosave"
@@ -106,9 +110,9 @@ msgid ""
 "interval. You can set the time interval with the \"Autosave Interval\" "
 "option."
 msgstr ""
-"Vai pluma automātiski jāsaglabā izmainītos failus pēc laika intervāla. Jūs "
-"varat iestatīt šo laika intervālu ar \"Automātiskās saglabāšanas intervāls\""
-" iespēju."
+"Vai pluma pēc noteikta laika intervāla automātiski saglabāt mainītās datnes. "
+"Laika intervālu var iestatīt ar opciju \"Automātiskās saglabāšanas "
+"intervāls\"."
 
 #: data/org.mate.pluma.gschema.xml.in:50
 msgid "Autosave Interval"
@@ -119,45 +123,44 @@ msgid ""
 "Number of minutes after which pluma will automatically save modified files. "
 "This will only take effect if the \"Autosave\" option is turned on."
 msgstr ""
-"Minūšu skaits, pēc kurām pluma automātiski saglabās izmainītos failus. Šī "
-"funkcija strādās tikai tad, ja iespēja \"Automātiski saglabāt\" būs "
-"ieslēgta."
+"Minūšu skaits, pēc kura pluma automātiski saglabās mainītās datnes. Tas "
+"darbojas tikai tad, ja ir ieslēgta opcija \"Automātiski saglabāt\"."
 
 #: data/org.mate.pluma.gschema.xml.in:55
 msgid "Show save confirmation"
-msgstr ""
+msgstr "Rādīt saglabāšanas apstiprinājumu"
 
 #: data/org.mate.pluma.gschema.xml.in:56
 msgid "Show save confirmation if the files have changes."
-msgstr ""
+msgstr "Rādīt saglabāšanas apstiprinājumu, ja datnēs ir izmaiņas."
 
 #: data/org.mate.pluma.gschema.xml.in:60
 msgid "Writable VFS schemes"
-msgstr "Rediģējamās VFS shēmas"
+msgstr "Rakstāmās VFS shēmas"
 
 #: data/org.mate.pluma.gschema.xml.in:61
 msgid ""
 "List of VFS schemes pluma supports in write mode. The 'file' scheme is "
 "writable by default."
 msgstr ""
-"VFS shēmu saraksts, kuras pluma atbalsta rakstīšanas režīmā. Shēma 'fails' "
-"pēc noklusējuma ir rakstāma."
+"VFS shēmu saraksts, ko pluma atbalsta rakstīšanas režīmā. Shēma 'file' pēc "
+"noklusējuma ir rakstāma."
 
 #: data/org.mate.pluma.gschema.xml.in:65
 msgid "Maximum Number of Undo Actions"
-msgstr "Maksimālais \"Atsaukt\" darbību skaits"
+msgstr "Maksimālais atsaukšanas darbību skaits"
 
 #: data/org.mate.pluma.gschema.xml.in:66
 msgid ""
 "Maximum number of actions that pluma will be able to undo or redo. Use "
 "\"-1\" for unlimited number of actions."
 msgstr ""
-"Maksimums darbību, ko pluma var atsaukt vai atcelt atsaukšanu. Lietojiet "
-"\"-1\" neierobežotam darbību skaitam."
+"Maksimālais darbību skaits, ko pluma varēs atsaukt vai atkārtot. Lietojiet "
+"\"-1\", lai darbību skaits būtu neierobežots."
 
 #: data/org.mate.pluma.gschema.xml.in:70
 msgid "Line Wrapping Mode"
-msgstr "Rindu pārneses režīms"
+msgstr "Rindu aplaušanas režīms"
 
 #: data/org.mate.pluma.gschema.xml.in:71
 msgid ""
@@ -167,11 +170,11 @@ msgid ""
 " the values are case-sensitive, so make sure they appear exactly as "
 "mentioned here."
 msgstr ""
-"Nosaka, kā aplauzt garas rindas rediģēšanas laukā. Lietojiet "
-"\"GTK_WRAP_NONE\" neaplaušanai, \"GTK_WRAP_WORD\" aplaušanai vārdu robežās, "
-"un \"GTK_WRAP_CHAR\" aplaušanai atsevišķu rakstzīmju robežās. Atceries, ka "
-"vērtības ir reģistrjūtīgas, tāpēc pārliecinies, ka tās parādās tieši tāpat "
-"kā šeit."
+"Nosaka, kā rediģēšanas laukā aplauzt garas rindas. Lietojiet "
+"\"GTK_WRAP_NONE\", lai neaplauztu, \"GTK_WRAP_WORD\", lai aplauztu pie vārdu "
+"robežām, un \"GTK_WRAP_CHAR\", lai aplauztu pie atsevišķu rakstzīmju "
+"robežām. Ņemiet vērā, ka vērtības ir reģistrjutīgas, tāpēc pārliecinieties, "
+"ka tās ir rakstītas tieši tā, kā norādīts šeit."
 
 #: data/org.mate.pluma.gschema.xml.in:75
 msgid "Tab Size"
@@ -181,7 +184,7 @@ msgstr "Tabulācijas izmērs"
 msgid ""
 "Specifies the number of spaces that should be displayed instead of Tab "
 "characters."
-msgstr "Nosaka atstarpju skaitu, kuru rādīt tabulācijas rakstzīmju vietā."
+msgstr "Nosaka, cik atstarpju rādīt tabulācijas rakstzīmju vietā."
 
 #: data/org.mate.pluma.gschema.xml.in:80
 msgid "Insert spaces"
@@ -189,7 +192,7 @@ msgstr "Ievietot atstarpes"
 
 #: data/org.mate.pluma.gschema.xml.in:81
 msgid "Whether pluma should insert spaces instead of tabs."
-msgstr "Vai pluma būtu jāievieto atstarpes tabulāciju vietā."
+msgstr "Vai pluma ievietot atstarpes tabulāciju vietā."
 
 #: data/org.mate.pluma.gschema.xml.in:85
 msgid "Automatic indent"
@@ -197,7 +200,7 @@ msgstr "Automātiska atkāpe"
 
 #: data/org.mate.pluma.gschema.xml.in:86
 msgid "Whether pluma should enable automatic indentation."
-msgstr "Vai pluma vajadzētu ieslēgt automātisko atkāpi."
+msgstr "Vai pluma iespējot automātisko atkāpi."
 
 #: data/org.mate.pluma.gschema.xml.in:90
 msgid "Display Line Numbers"
@@ -205,15 +208,15 @@ msgstr "Rādīt rindu numurus"
 
 #: data/org.mate.pluma.gschema.xml.in:91
 msgid "Whether pluma should display line numbers in the editing area."
-msgstr "Vai pluma rediģēšanas laukā būtu jārāda rindu numuri."
+msgstr "Vai pluma rediģēšanas laukā rādīt rindu numurus."
 
 #: data/org.mate.pluma.gschema.xml.in:95
 msgid "Highlight Current Line"
-msgstr "Iekrāsot aktīvo rindu"
+msgstr "Izcelt pašreizējo rindu"
 
 #: data/org.mate.pluma.gschema.xml.in:96
 msgid "Whether pluma should highlight the current line."
-msgstr "Vai pluma būtu jāizceļ tekošā rindiņa."
+msgstr "Vai pluma izcelt pašreizējo rindu."
 
 #: data/org.mate.pluma.gschema.xml.in:100
 msgid "Highlight Matching Bracket"
@@ -221,7 +224,7 @@ msgstr "Izcelt atbilstošo iekavu"
 
 #: data/org.mate.pluma.gschema.xml.in:101
 msgid "Whether pluma should highlight the bracket matching the selected one."
-msgstr "Vai pluma būtu jāizceļ izvēlētais iekavu pāris."
+msgstr "Vai pluma izcelt iekavu, kas atbilst atlasītajai."
 
 #: data/org.mate.pluma.gschema.xml.in:105
 msgid "Display Right Margin"
@@ -229,7 +232,7 @@ msgstr "Rādīt labo malu"
 
 #: data/org.mate.pluma.gschema.xml.in:106
 msgid "Whether pluma should display the right margin in the editing area."
-msgstr "Vai pluma rediģēšanas laukā būtu jārāda labā mala."
+msgstr "Vai pluma rediģēšanas laukā rādīt labo malu."
 
 #: data/org.mate.pluma.gschema.xml.in:110
 msgid "Right Margin Position"
@@ -237,23 +240,23 @@ msgstr "Labās malas pozīcija"
 
 #: data/org.mate.pluma.gschema.xml.in:111
 msgid "Specifies the position of the right margin."
-msgstr "Norāda labās malas atrašanās vietu."
+msgstr "Norāda labās malas novietojumu."
 
 #: data/org.mate.pluma.gschema.xml.in:115
 msgid "Document background pattern type"
-msgstr ""
+msgstr "Dokumenta fona raksta veids"
 
 #: data/org.mate.pluma.gschema.xml.in:116
 msgid "Whether the document will get a background pattern painted."
-msgstr ""
+msgstr "Vai dokumentam zīmēt fona rakstu."
 
 #: data/org.mate.pluma.gschema.xml.in:120
 msgid "Display Overview Map"
-msgstr ""
+msgstr "Rādīt pārskata karti"
 
 #: data/org.mate.pluma.gschema.xml.in:121
 msgid "Whether pluma should display the overview map for the document."
-msgstr ""
+msgstr "Vai pluma rādīt dokumenta pārskata karti."
 
 #: data/org.mate.pluma.gschema.xml.in:125
 msgid "Smart Home End"
@@ -269,13 +272,13 @@ msgid ""
 "the start/end of the line and \"ALWAYS\" to always move to the start/end of "
 "the text instead of the start/end of the line."
 msgstr ""
-"Nosaka, kā pārvietosies kursors nospiežot HOME un END pogas. Izmantojiet "
-"\"DISABLED\", lai vienmēr pārvietotos uz rindiņas sākumu/beigām; \"AFTER\", "
-"lai pārvietotos uz rindiņas sākumu pirmo reizi, kad tiek nospiesta poga un "
-"uz teksta sākumu, ignorējot tukšos simbolus, kad poga tiek nospiesta otro "
-"reizi; \"BEFORE\", lai vispirms pārietu uz teksta sākumu un tikai pēc tam uz"
-" rindiņas sākumu. Izmantojiet \"ALWAYS\", lai vienmēr pārietu uz teksta "
-"sākumu/beigām, nevis rindiņas sākumu/beigām."
+"Nosaka, kā pārvietojas kursors, nospiežot taustiņus HOME un END. Lietojiet "
+"\"DISABLED\", lai vienmēr pārvietotos uz rindas sākumu/beigām; \"AFTER\", "
+"lai, pirmoreiz nospiežot taustiņus, pārvietotos uz rindas sākumu/beigām, bet "
+"otrreiz — uz teksta sākumu/beigām, ignorējot atstarpes; \"BEFORE\", lai "
+"pirms pārvietošanās uz rindas sākumu/beigām pārvietotos uz teksta sākumu/"
+"beigām; un \"ALWAYS\", lai vienmēr pārvietotos uz teksta sākumu/beigām, "
+"nevis rindas sākumu/beigām."
 
 #: data/org.mate.pluma.gschema.xml.in:130
 msgid "Restore Previous Cursor Position"
@@ -285,26 +288,24 @@ msgstr "Atjaunot iepriekšējo kursora pozīciju"
 msgid ""
 "Whether pluma should restore the previous cursor position when a file is "
 "loaded."
-msgstr ""
-"Vai pluma būtu jāatjauno iepriekšējā kursora pozīcija atkārtoti ielādējot "
-"kādu failu."
+msgstr "Vai, ielādējot datni, pluma atjaunot iepriekšējo kursora pozīciju."
 
 #: data/org.mate.pluma.gschema.xml.in:135
 msgid "Enable Search Highlighting"
-msgstr "Aktivizēt meklēšanas iekrāsošanu"
+msgstr "Iespējot meklēšanas izcelšanu"
 
 #: data/org.mate.pluma.gschema.xml.in:136
 msgid ""
 "Whether pluma should highlight all the occurrences of the searched text."
-msgstr "Vai pluma gūtu jāiekrāso visi atrastie meklējamā teksta fragmenti."
+msgstr "Vai pluma izcelt visus meklētā teksta gadījumus."
 
 #: data/org.mate.pluma.gschema.xml.in:140
 msgid "Enable Syntax Highlighting"
-msgstr "Aktivizēt sintakses iekrāsošanu"
+msgstr "Iespējot sintakses izcelšanu"
 
 #: data/org.mate.pluma.gschema.xml.in:141
 msgid "Whether pluma should enable syntax highlighting."
-msgstr "Vai pluma būtu jāaktivizē sintakses iekrāsošana."
+msgstr "Vai pluma iespējot sintakses izcelšanu."
 
 #: data/org.mate.pluma.gschema.xml.in:145
 msgid "Toolbar is Visible"
@@ -312,7 +313,7 @@ msgstr "Rīkjosla ir redzama"
 
 #: data/org.mate.pluma.gschema.xml.in:146
 msgid "Whether the toolbar should be visible in editing windows."
-msgstr "Vai rīkjoslai rediģēšanas logos būtu jābūt redzamai."
+msgstr "Vai rediģēšanas logos rādīt rīkjoslu."
 
 #: data/org.mate.pluma.gschema.xml.in:150
 msgid "Toolbar Buttons Style"
@@ -328,11 +329,11 @@ msgid ""
 "as mentioned here."
 msgstr ""
 "Rīkjoslas pogu stils. Iespējamās vērtības ir \"PLUMA_TOOLBAR_SYSTEM\", lai "
-"lietotu sistēmas noklusēto stilu, \"PLUMA_TOOLBAR_ICONS\", lai parādītu "
-"tikai ikonas, un \"PLUMA_TOOLBAR_ICONS_AND_TEXT\", lai parādītu gan ikonas, "
-"gan tekstu, un \"PLUMA_TOOLBAR_ICONS_BOTH_HORIZ\", lai parādītu prioritātes "
-"tekstu pie ikonām. Atceries, ka vērtības ir reģistrjūtīgas, tāpēc "
-"pārliecinies, ka tās parādās tāpat, kā šeit."
+"lietotu sistēmas noklusējuma stilu, \"PLUMA_TOOLBAR_ICONS\", lai rādītu "
+"tikai ikonas, \"PLUMA_TOOLBAR_ICONS_AND_TEXT\", lai rādītu gan ikonas, gan "
+"tekstu, un \"PLUMA_TOOLBAR_ICONS_BOTH_HORIZ\", lai blakus ikonām rādītu "
+"prioritāro tekstu. Ņemiet vērā, ka vērtības ir reģistrjutīgas, tāpēc "
+"pārliecinieties, ka tās ir rakstītas tieši tā, kā norādīts šeit."
 
 #: data/org.mate.pluma.gschema.xml.in:155
 msgid "Status Bar is Visible"
@@ -341,25 +342,25 @@ msgstr "Statusa josla ir redzama"
 #: data/org.mate.pluma.gschema.xml.in:156
 msgid ""
 "Whether the status bar at the bottom of editing windows should be visible."
-msgstr "Vai statusa joslai rediģēšanas logu apakšā būtu jābūt redzamai."
+msgstr "Vai rediģēšanas logu apakšā rādīt statusa joslu."
 
 #: data/org.mate.pluma.gschema.xml.in:160
 msgid "Side Pane is Visible"
-msgstr "Sānu panelis ir redzams"
+msgstr "Sānu rūts ir redzama"
 
 #: data/org.mate.pluma.gschema.xml.in:161
 msgid ""
 "Whether the side pane at the left of editing windows should be visible."
-msgstr "Vai panelim rediģēšanas loga kreisajā malā būtu jābūt redzamam."
+msgstr "Vai rediģēšanas logu kreisajā pusē rādīt sānu rūti."
 
 #: data/org.mate.pluma.gschema.xml.in:165
 msgid "Show tabs with side pane"
-msgstr ""
+msgstr "Rādīt cilnes kopā ar sānu rūti"
 
 #: data/org.mate.pluma.gschema.xml.in:166
 msgid ""
 "If false, pluma doesn't show tabs in the notebook with the side pane active."
-msgstr ""
+msgstr "Ja ir \"false\" (aplams), pluma nerāda cilnes, kad ir aktīva sānu rūts."
 
 #: data/org.mate.pluma.gschema.xml.in:170
 msgid "Bottom Panel is Visible"
@@ -368,42 +369,40 @@ msgstr "Apakšējais panelis ir redzams"
 #: data/org.mate.pluma.gschema.xml.in:171
 msgid ""
 "Whether the bottom panel at the bottom of editing windows should be visible."
-msgstr "Vai apakšējajam panelim rediģēšanas loga apakšā būtu jābūt redzamam."
+msgstr "Vai rediģēšanas logu apakšā rādīt apakšējo paneli."
 
 #: data/org.mate.pluma.gschema.xml.in:175
 msgid "Maximum Recent Files"
-msgstr "Maksimums Neseno Failu"
+msgstr "Maksimālais neseno datņu skaits"
 
 #: data/org.mate.pluma.gschema.xml.in:176
 msgid ""
 "Specifies the maximum number of recently opened files that will be displayed"
 " in the \"Recent Files\" submenu."
 msgstr ""
-"Nosaka maksimālo nesen atvērto failu skaitu, ko rādīt \"Nesenie Faili\" "
-"apakšizvēlnē."
+"Nosaka, cik daudz nesen atvērto datņu rādīt apakšizvēlnē \"Nesenās datnes\"."
 
 #: data/org.mate.pluma.gschema.xml.in:180
 msgid "Print Syntax Highlighting"
-msgstr "Drukāt iekrāsoto sintaksi"
+msgstr "Drukāt sintakses izcēlumu"
 
 #: data/org.mate.pluma.gschema.xml.in:181
 msgid ""
 "Whether pluma should print syntax highlighting when printing documents."
-msgstr ""
-"Vai drukājot dokumentus pluma būtu jārāda teksta sintakses iekrāsojumi."
+msgstr "Vai, drukājot dokumentus, pluma drukāt sintakses izcēlumu."
 
 #: data/org.mate.pluma.gschema.xml.in:185
 msgid "Print Header"
-msgstr "Drukāt galvu"
+msgstr "Drukāt galveni"
 
 #: data/org.mate.pluma.gschema.xml.in:186
 msgid ""
 "Whether pluma should include a document header when printing documents."
-msgstr "Vai pluma būtu jāiekļauj dokumenta galva drukājot dokumentu."
+msgstr "Vai, drukājot dokumentus, pluma iekļaut dokumenta galveni."
 
 #: data/org.mate.pluma.gschema.xml.in:190
 msgid "Printing Line Wrapping Mode"
-msgstr "Drukāšanas Rindu Aplaušanas Režīms"
+msgstr "Drukāšanas rindu aplaušanas režīms"
 
 #: data/org.mate.pluma.gschema.xml.in:191
 msgid ""
@@ -413,11 +412,11 @@ msgid ""
 " the values are case-sensitive, so make sure they appear exactly as "
 "mentioned here."
 msgstr ""
-"Nosaka, kā aplauzt garas rindas drukājot. Lietojiet \"GTK_WRAP_NONE\" "
-"neaplaušanai, \"GTK_WRAP_WORD\" aplaušanai vārdu robežās, un "
-"\"GTK_WRAP_CHAR\" aplaušanai atsevišķu rakstzīmju robežās. Atceries, ka "
-"vērtības ir reģistrjūtīgas, tāpēc pārliecinies, ka tās parādās tieši tāpat "
-"kā šeit."
+"Nosaka, kā drukājot aplauzt garas rindas. Lietojiet \"GTK_WRAP_NONE\", lai "
+"neaplauztu, \"GTK_WRAP_WORD\", lai aplauztu pie vārdu robežām, un "
+"\"GTK_WRAP_CHAR\", lai aplauztu pie atsevišķu rakstzīmju robežām. Ņemiet "
+"vērā, ka vērtības ir reģistrjutīgas, tāpēc pārliecinieties, ka tās ir "
+"rakstītas tieši tā, kā norādīts šeit."
 
 #: data/org.mate.pluma.gschema.xml.in:195
 msgid "Print Line Numbers"
@@ -429,65 +428,65 @@ msgid ""
 "document. Otherwise, pluma will print line numbers every such number of "
 "lines."
 msgstr ""
-"Ja vērtība ir 0, tad rindu numuri netiks iekļauti, drukājot dokumentu. "
-"Citādi, pluma drukās rindu numurus katras tik rindas."
+"Ja vērtība ir 0, drukājot dokumentu, rindu numuri netiks ievietoti. Citādi "
+"pluma drukās rindu numurus ik pēc tik rindām."
 
 #: data/org.mate.pluma.gschema.xml.in:199
 msgctxt "print-font-body-pango"
 msgid "'Monospace 9'"
-msgstr ""
+msgstr "'Monospace 9'"
 
 #: data/org.mate.pluma.gschema.xml.in:200
 msgid "Body Font for Printing"
-msgstr "Rumpja fonts drukāšanai"
+msgstr "Pamatteksta fonts drukāšanai"
 
 #: data/org.mate.pluma.gschema.xml.in:201
 msgid ""
 "Specifies the font to use for a document's body when printing documents."
-msgstr "Nosaka lietojamo dokumenta rumpja fontu pie dokumentu drukāšanas."
+msgstr "Nosaka fontu, ko izmantot dokumenta pamattekstam, drukājot dokumentus."
 
 #: data/org.mate.pluma.gschema.xml.in:204
 msgctxt "print-font-header-pango"
 msgid "'Sans 11'"
-msgstr ""
+msgstr "'Sans 11'"
 
 #: data/org.mate.pluma.gschema.xml.in:205
 msgid "Header Font for Printing"
-msgstr "Galvas fonti drukāšanai"
+msgstr "Galvenes fonts drukāšanai"
 
 #: data/org.mate.pluma.gschema.xml.in:206
 msgid ""
 "Specifies the font to use for page headers when printing a document. This "
 "will only take effect if the \"Print Header\" option is turned on."
 msgstr ""
-"Nosaka lietojamo fontu lapu galvās drukājot dokumentu. Šī iespēja darbosies "
-"tikai tad, ja iespēja \"Drukāt Galvas\" būs ieslēgta."
+"Nosaka fontu, ko izmantot lapu galvenēm, drukājot dokumentu. Tas darbojas "
+"tikai tad, ja ir ieslēgta opcija \"Drukāt galveni\"."
 
 #: data/org.mate.pluma.gschema.xml.in:209
 msgctxt "print-font-numbers-pango"
 msgid "'Sans 8'"
-msgstr ""
+msgstr "'Sans 8'"
 
 #: data/org.mate.pluma.gschema.xml.in:210
 msgid "Line Number Font for Printing"
-msgstr "Rindas numuru fonts drukāšanai"
+msgstr "Rindu numuru fonts drukāšanai"
 
 #: data/org.mate.pluma.gschema.xml.in:211
 msgid ""
 "Specifies the font to use for line numbers when printing. This will only "
 "take effect if the \"Print Line Numbers\" option is non-zero."
 msgstr ""
-"Nosaka lietojamo rindu numuru fontu pie dokumentu drukāšanas. Šī iespēja "
-"darbosies tikai tad, ja iespēja \"Drukāt rindu numurus\" nebūs nulle."
+"Nosaka fontu, ko izmantot rindu numuriem, drukājot. Tas darbojas tikai tad, "
+"ja opcijas \"Drukāt rindu numurus\" vērtība nav nulle."
 
 #: data/org.mate.pluma.gschema.xml.in:214
 msgctxt "auto-detected"
 msgid "[ 'UTF-8', 'GBK', 'CURRENT', 'ISO-8859-15', 'UTF-16' ]"
-msgstr ""
+msgstr "[ 'UTF-8', 'CURRENT', 'ISO-8859-13', 'WINDOWS-1257', 'UTF-16' ]"
 
 #: data/org.mate.pluma.gschema.xml.in:215
 msgid "Automatically Detected Encodings"
-msgstr "Automātiski atrastie kodējumi"
+msgstr "Automātiski nosakāmie kodējumi"
 
 #: data/org.mate.pluma.gschema.xml.in:216
 msgid ""
@@ -495,14 +494,14 @@ msgid ""
 "encoding of a file. \"CURRENT\" represents the current locale encoding. Only"
 " recognized encodings are used."
 msgstr ""
-"Pluma izmantoto kodējumu saraksts. Tie tiek lietoti, lai automātiski "
-"noteiktu faila kodējumu. \"Pašreizējais\" ir pašreizējās kodējums. Tiek "
+"Sakārtots kodējumu saraksts, ko pluma izmanto, lai automātiski noteiktu "
+"datnes kodējumu. \"CURRENT\" apzīmē pašreizējās lokāles kodējumu. Tiek "
 "izmantoti tikai atpazīti kodējumi."
 
 #: data/org.mate.pluma.gschema.xml.in:219
 msgctxt "shown-in-menu"
 msgid "[ 'ISO-8859-15' ]"
-msgstr ""
+msgstr "[ 'ISO-8859-13' ]"
 
 #: data/org.mate.pluma.gschema.xml.in:220
 msgid "Encodings shown in menu"
@@ -513,24 +512,24 @@ msgid ""
 "List of encodings shown in the Character Encoding menu in open/save file "
 "selector. Only recognized encodings are used."
 msgstr ""
-"Burtu Kodējuma izvēlnē (faila atvēršanas/saglabāšanas dialogā) rādīto "
-"kodējumu saraksts. Tiek lietoti tikai atpazītie kodējumi."
+"Atvēršanas/saglabāšanas datņu izvēlētāja izvēlnē \"Rakstzīmju kodējums\" "
+"rādīto kodējumu saraksts. Tiek izmantoti tikai atpazīti kodējumi."
 
 #: data/org.mate.pluma.gschema.xml.in:225
 msgid "History for \"search for\" entries"
-msgstr "\"Meklēt\" vēstures ieraksti"
+msgstr "Lauka \"Meklēt\" vēsture"
 
 #: data/org.mate.pluma.gschema.xml.in:226
 msgid "List of entries in \"search for\" textbox."
-msgstr "Saraksts ar \"Meklēt\" teksta lodziņa ierakstiem"
+msgstr "Teksta lauka \"Meklēt\" ierakstu saraksts."
 
 #: data/org.mate.pluma.gschema.xml.in:230
 msgid "History for \"replace with\" entries"
-msgstr "\"Aizviet ar\" vēstures ieraksti"
+msgstr "Lauka \"Aizstāt ar\" vēsture"
 
 #: data/org.mate.pluma.gschema.xml.in:231
 msgid "List of entries in \"replace with\" textbox."
-msgstr "Saraksts ar \"aizvietot ar\" teksta lodziņa ierakstiem."
+msgstr "Teksta lauka \"Aizstāt ar\" ierakstu saraksts."
 
 #: data/org.mate.pluma.gschema.xml.in:235
 msgid "Active plugins"
@@ -541,20 +540,20 @@ msgid ""
 "List of active plugins. It contains the \"Location\" of the active plugins. "
 "See the .pluma-plugin file for obtaining the \"Location\" of a given plugin."
 msgstr ""
-"Aktīvo spraudņu saraksts. Tas satur aktīvo spraudņu \"Atrašanās vietu\". "
-"Skatiet .pluma-plugin failu, lai uzzinātu spraudņa \"Atrašanās vietu\"."
+"Aktīvo spraudņu saraksts. Tas satur aktīvo spraudņu \"Location\". Lai "
+"uzzinātu spraudņa \"Location\", skatiet .pluma-plugin datni."
 
 #: data/org.mate.pluma.gschema.xml.in:240
 msgid "Show newline"
-msgstr ""
+msgstr "Rādīt jaunas rindas rakstzīmes"
 
 #: data/org.mate.pluma.gschema.xml.in:241
 msgid "Whether pluma should show newlines in the editor window."
-msgstr ""
+msgstr "Vai pluma redaktora logā rādīt jaunas rindas rakstzīmes."
 
 #: data/org.mate.pluma.gschema.xml.in:245
 msgid "Show nbsp"
-msgstr ""
+msgstr "Rādīt nedalāmās atstarpes"
 
 #: data/org.mate.pluma.gschema.xml.in:246
 msgid ""
@@ -562,10 +561,13 @@ msgid ""
 "none' no showing; 'show-trailing' showing only trailing spaces; 'show-all' "
 "showing all spaces."
 msgstr ""
+"Vai pluma redaktora logā rādīt nedalāmās atstarpes: 'show-none' — nerādīt; "
+"'show-trailing' — rādīt tikai beigu atstarpes; 'show-all' — rādīt visas "
+"atstarpes."
 
 #: data/org.mate.pluma.gschema.xml.in:250
 msgid "Show tabs"
-msgstr ""
+msgstr "Rādīt tabulācijas"
 
 #: data/org.mate.pluma.gschema.xml.in:251
 msgid ""
@@ -573,10 +575,13 @@ msgid ""
 " 'show-trailing' showing only trailing spaces; 'show-all' showing all "
 "spaces."
 msgstr ""
+"Vai pluma redaktora logā rādīt tabulācijas: 'show-none' — nerādīt; 'show-"
+"trailing' — rādīt tikai beigu tabulācijas; 'show-all' — rādīt visas "
+"tabulācijas."
 
 #: data/org.mate.pluma.gschema.xml.in:255
 msgid "Show spaces"
-msgstr ""
+msgstr "Rādīt atstarpes"
 
 #: data/org.mate.pluma.gschema.xml.in:256
 msgid ""
@@ -584,62 +589,64 @@ msgid ""
 "showing; 'show-trailing' showing only trailing spaces; 'show-all' showing "
 "all spaces."
 msgstr ""
+"Vai pluma redaktora logā rādīt atstarpes: 'show-none' — nerādīt; 'show-"
+"trailing' — rādīt tikai beigu atstarpes; 'show-all' — rādīt visas atstarpes."
 
 #: data/org.mate.pluma.gschema.xml.in:260
 msgid "state"
-msgstr ""
+msgstr "stāvoklis"
 
 #: data/org.mate.pluma.gschema.xml.in:261
 msgid "The pluma window state"
-msgstr ""
+msgstr "pluma loga stāvoklis"
 
 #: data/org.mate.pluma.gschema.xml.in:265
 msgid "size"
-msgstr ""
+msgstr "izmērs"
 
 #: data/org.mate.pluma.gschema.xml.in:266
 msgid "The pluma window size"
-msgstr ""
+msgstr "pluma loga izmērs"
 
 #: data/org.mate.pluma.gschema.xml.in:270
 msgid "side-panel-size"
-msgstr ""
+msgstr "side-panel-size"
 
 #: data/org.mate.pluma.gschema.xml.in:271
 msgid "The pluma side-panel-size"
-msgstr ""
+msgstr "pluma sānu rūts izmērs"
 
 #: data/org.mate.pluma.gschema.xml.in:275
 msgid "side-panel-active-page"
-msgstr ""
+msgstr "side-panel-active-page"
 
 #: data/org.mate.pluma.gschema.xml.in:276
 msgid "The pluma side-panel-active-page"
-msgstr ""
+msgstr "pluma sānu rūts aktīvā lapa"
 
 #: data/org.mate.pluma.gschema.xml.in:280
 msgid "bottom-panel-size"
-msgstr ""
+msgstr "bottom-panel-size"
 
 #: data/org.mate.pluma.gschema.xml.in:281
 msgid "The pluma bottom-panel-size"
-msgstr ""
+msgstr "pluma apakšējā paneļa izmērs"
 
 #: data/org.mate.pluma.gschema.xml.in:285
 msgid "bottom-panel-active-page"
-msgstr ""
+msgstr "bottom-panel-active-page"
 
 #: data/org.mate.pluma.gschema.xml.in:286
 msgid "The pluma bottom-panel-active-page"
-msgstr ""
+msgstr "pluma apakšējā paneļa aktīvā lapa"
 
 #: data/org.mate.pluma.gschema.xml.in:290
 msgid "filter-id"
-msgstr ""
+msgstr "filter-id"
 
 #: data/org.mate.pluma.gschema.xml.in:291
 msgid "The pluma filter-id"
-msgstr ""
+msgstr "pluma filtra ID"
 
 #: data/pluma.appdata.xml.in.in:7 data/pluma.desktop.in.in:3
 msgid "Pluma"
@@ -647,7 +654,7 @@ msgstr "Pluma"
 
 #: data/pluma.appdata.xml.in.in:8
 msgid "A Text Editor for the MATE desktop environment"
-msgstr ""
+msgstr "Teksta redaktors MATE darbvirsmas videi"
 
 #: data/pluma.appdata.xml.in.in:10
 msgid ""
@@ -657,6 +664,11 @@ msgid ""
 " and automatic indentation of source code, printing and editing of multiple "
 "documents in one window."
 msgstr ""
+"Pluma ir neliels, bet jaudīgs teksta redaktors, kas veidots tieši MATE "
+"darbvirsmai. Tam ir lielākā daļa standarta teksta redaktora funkciju, un tas "
+"pilnībā atbalsta starptautisku tekstu Unicode kodējumā. Papildu iespējas ir "
+"pirmkoda sintakses izcelšana un automātiska atkāpe, drukāšana un vairāku "
+"dokumentu rediģēšana vienā logā."
 
 #: data/pluma.appdata.xml.in.in:17
 msgid ""
@@ -664,6 +676,9 @@ msgid ""
 "support for spell checking, comparing files, viewing CVS ChangeLogs, and "
 "adjusting indentation levels."
 msgstr ""
+"Pluma var paplašināt ar spraudņiem; pašlaik ir pieejama pareizrakstības "
+"pārbaude, datņu salīdzināšana, CVS ChangeLog skatīšana un atkāpju līmeņu "
+"pielāgošana."
 
 #: data/pluma.desktop.in.in:4 pluma/pluma-print-job.c:773
 msgid "Text Editor"
@@ -671,21 +686,22 @@ msgstr "Teksta redaktors"
 
 #: data/pluma.desktop.in.in:5
 msgid "Edit text files"
-msgstr "Rediģēt teksta failus"
+msgstr "Rediģēt teksta datnes"
 
 #. Translators: Search terms to find this application. Do NOT translate or
 #. localize the semicolons! The list MUST also end with a semicolon!
 #: data/pluma.desktop.in.in:15
 msgid "text;editor;MATE;tabs;highlighting;code;multiple;files;pluggable;"
 msgstr ""
+"teksts;redaktors;cilnes;izcelšana;kods;vairāki;datnes;spraudņi;text;editor;MATE;tabs;highlighting;code;multiple;files;pluggable;"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:137
 msgid "Log Out _without Saving"
-msgstr "Iziet _bez saglabāšanas"
+msgstr "Izrakstīties _bez saglabāšanas"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:141
 msgid "_Cancel Logout"
-msgstr "_Atsaukt iziešanu"
+msgstr "_Atcelt izrakstīšanos"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:148
 msgid "Close _without Saving"
@@ -723,7 +739,7 @@ msgstr "_Saglabāt"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:184
 msgid "Save _As"
-msgstr ""
+msgstr "Saglabāt _kā"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:217
 msgid "Question"
@@ -738,8 +754,14 @@ msgid_plural ""
 "If you don't save, changes from the last %ld seconds will be permanently "
 "lost."
 msgstr[0] ""
+"Ja nesaglabāsiet, pēdējās %ld sekundes laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Ja nesaglabāsiet, pēdējo %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Ja nesaglabāsiet, pēdējo %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:424
 msgid ""
@@ -757,8 +779,14 @@ msgid_plural ""
 "If you don't save, changes from the last minute and %ld seconds will be "
 "permanently lost."
 msgstr[0] ""
+"Ja nesaglabāsiet, pēdējās minūtes un %ld sekundes laikā veiktās izmaiņas "
+"tiks neatgriezeniski zaudētas."
 msgstr[1] ""
+"Ja nesaglabāsiet, pēdējās minūtes un %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Ja nesaglabāsiet, pēdējās minūtes un %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:440
 #, c-format
@@ -769,8 +797,14 @@ msgid_plural ""
 "If you don't save, changes from the last %ld minutes will be permanently "
 "lost."
 msgstr[0] ""
+"Ja nesaglabāsiet, pēdējās %ld minūtes laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Ja nesaglabāsiet, pēdējo %ld minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Ja nesaglabāsiet, pēdējo %ld minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:455
 msgid ""
@@ -788,8 +822,14 @@ msgid_plural ""
 "If you don't save, changes from the last hour and %d minutes will be "
 "permanently lost."
 msgstr[0] ""
+"Ja nesaglabāsiet, pēdējās stundas un %d minūtes laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Ja nesaglabāsiet, pēdējās stundas un %d minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Ja nesaglabāsiet, pēdējās stundas un %d minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:476
 #, c-format
@@ -798,31 +838,37 @@ msgid ""
 msgid_plural ""
 "If you don't save, changes from the last %d hours will be permanently lost."
 msgstr[0] ""
+"Ja nesaglabāsiet, pēdējās %d stundas laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Ja nesaglabāsiet, pēdējo %d stundu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Ja nesaglabāsiet, pēdējo %d stundu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:522
 #, c-format
 msgid "Changes to document \"%s\" will be permanently lost."
-msgstr "Dokumentā \"%s\" veiktās izmaiņas tiks neatgriezeniski pazaudētas."
+msgstr "Dokumentā \"%s\" veiktās izmaiņas tiks neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:527
 #, c-format
 msgid "Save changes to document \"%s\" before closing?"
-msgstr "Vai, pirms aizvēršanas, saglabāt izmaiņas dokumentā \"%s\"?"
+msgstr "Vai pirms aizvēršanas saglabāt dokumenta \"%s\" izmaiņas?"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:541
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:766
 msgid "Saving has been disabled by the system administrator."
-msgstr "Sistēmas administrators ir atslēdzis saglabāšanas iespēju."
+msgstr "Sistēmas administrators ir atspējojis saglabāšanu."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:717
 #, c-format
 msgid "Changes to %d document will be permanently lost."
 msgid_plural "Changes to %d documents will be permanently lost."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Izmaiņas %d dokumentā tiks neatgriezeniski zaudētas."
+msgstr[1] "Izmaiņas %d dokumentos tiks neatgriezeniski zaudētas."
+msgstr[2] "Izmaiņas %d dokumentos tiks neatgriezeniski zaudētas."
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:723
 #, c-format
@@ -831,8 +877,14 @@ msgid ""
 msgid_plural ""
 "There are %d documents with unsaved changes. Save changes before closing?"
 msgstr[0] ""
+"Ir %d dokuments ar nesaglabātām izmaiņām. Vai pirms aizvēršanas saglabāt "
+"izmaiņas?"
 msgstr[1] ""
+"Ir %d dokumenti ar nesaglabātām izmaiņām. Vai pirms aizvēršanas saglabāt "
+"izmaiņas?"
 msgstr[2] ""
+"Ir %d dokumentu ar nesaglabātām izmaiņām. Vai pirms aizvēršanas saglabāt "
+"izmaiņas?"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:741
 msgid "Docum_ents with unsaved changes:"
@@ -840,7 +892,7 @@ msgstr "Dokum_enti ar nesaglabātām izmaiņām:"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:743
 msgid "S_elect the documents you want to save:"
-msgstr "Izvēli_eties dokumentus, kurus vēlaties saglabāt:"
+msgstr "Atlasi_et dokumentus, kurus vēlaties saglabāt:"
 
 #: pluma/dialogs/pluma-close-confirmation-dialog.c:768
 msgid "If you don't save, all your changes will be permanently lost."
@@ -854,7 +906,7 @@ msgstr "Ja nesaglabāsiet, visas izmaiņas tiks neatgriezeniski zaudētas."
 #: plugins/time/pluma-time-plugin.c:889
 #: plugins/time/pluma-time-setup-dialog.ui:71
 msgid "_OK"
-msgstr ""
+msgstr "_Labi"
 
 #: pluma/dialogs/pluma-encodings-dialog.c:331
 #: pluma/dialogs/pluma-encodings-dialog.ui:40
@@ -893,20 +945,20 @@ msgstr "Pi_eejamie kodējumi:"
 #: pluma/dialogs/pluma-encodings-dialog.ui:150
 #: plugins/spell/pluma-automatic-spell-checker.c:515
 msgid "_Add"
-msgstr "_Pievienot"
+msgstr "Pievie_not"
 
 #: pluma/dialogs/pluma-encodings-dialog.ui:190
 msgid "E_ncodings shown in menu:"
-msgstr "Izvēlnē _parādītie kodējumi:"
+msgstr "Izvēlnē _rādītie kodējumi:"
 
 #: pluma/dialogs/pluma-encodings-dialog.ui:228
 #: pluma/dialogs/pluma-preferences-dialog.ui:1007
 msgid "_Remove"
-msgstr "_Izņemt"
+msgstr "No_ņemt"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:603
 msgid "Click on this button to select the font to be used by the editor"
-msgstr "Spiediet šo pogu, lai izvēlētos jūsu redaktora lietojamo fontu"
+msgstr "Noklikšķiniet uz šīs pogas, lai izvēlētos redaktora fontu"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:618
 #, c-format
@@ -915,29 +967,29 @@ msgstr "_Izmantot sistēmas fiksētā platuma fontu (%s)"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:812
 msgid "The selected color scheme cannot be installed."
-msgstr "Izvēlēto krāsu saskaņu nevar uzinstalēt."
+msgstr "Atlasīto krāsu shēmu nevar instalēt."
 
 #: pluma/dialogs/pluma-preferences-dialog.c:891
 msgid "Add Scheme"
-msgstr "Pievienot stilu"
+msgstr "Pievienot shēmu"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:898
 msgid "A_dd Scheme"
-msgstr "_Pievienot stilu"
+msgstr "_Pievienot shēmu"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:906
 msgid "Color Scheme Files"
-msgstr "Krāsu saskaņas faili"
+msgstr "Krāsu shēmu datnes"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:913
 #: pluma/pluma-file-chooser-dialog.c:53
 msgid "All Files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:958
 #, c-format
 msgid "Could not remove color scheme \"%s\"."
-msgstr "Nevar noņemt krāsu saskaņu \"%s\"."
+msgstr "Neizdevās noņemt krāsu shēmu \"%s\"."
 
 #: pluma/dialogs/pluma-preferences-dialog.c:1230
 #: pluma/dialogs/pluma-preferences-dialog.ui:74
@@ -949,7 +1001,7 @@ msgstr "_Aizvērt"
 
 #: pluma/dialogs/pluma-preferences-dialog.c:1233
 msgid "Pluma Preferences"
-msgstr ""
+msgstr "Pluma iestatījumi"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:42
 msgid "Preferences"
@@ -963,7 +1015,7 @@ msgstr "Teksta aplaušana"
 #: pluma/dialogs/pluma-preferences-dialog.ui:139
 #: pluma/pluma-print-preferences.ui:215
 msgid "Enable text _wrapping"
-msgstr "Aktivizēt teksta _aplaušanu"
+msgstr "Iespējot teksta ap_laušanu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:154
 #: pluma/pluma-print-preferences.ui:235
@@ -972,19 +1024,19 @@ msgstr "Nedalīt vārdus _divās rindās"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:193
 msgid "Highlighting"
-msgstr ""
+msgstr "Izcelšana"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:213
 msgid "Highlight current _line"
-msgstr "Izcelt aktīvo _rindu"
+msgstr "Izcelt pa_šreizējo rindu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:228
 msgid "Highlight matching _bracket"
-msgstr "Izcelt atbilstošās _iekavas"
+msgstr "Izcelt atbilstošo _iekavu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:266
 msgid "Display"
-msgstr "Attēlot"
+msgstr "Attēlošana"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:286 pluma/pluma-view.c:2274
 msgid "_Display line numbers"
@@ -992,15 +1044,15 @@ msgstr "_Rādīt rindu numurus"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:306
 msgid "Display right _margin at column"
-msgstr ""
+msgstr "Rādīt labo _malu pie kolonnas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:349
 msgid "Display _grid pattern"
-msgstr ""
+msgstr "Rādīt rež_ģa rakstu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:364
 msgid "Display _overview map"
-msgstr ""
+msgstr "Rādīt pārskata _karti"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:397
 msgid "View"
@@ -1008,7 +1060,7 @@ msgstr "Skats"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:421
 msgid "Tab Stops"
-msgstr "Tabulēšanas pieturas"
+msgstr "Tabulācijas pieturas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:448
 msgid "_Tab width:"
@@ -1021,7 +1073,7 @@ msgstr "8"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:484
 msgid "Insert _spaces instead of tabs"
-msgstr "Ievietot _atstarpes tabulāciju vietā"
+msgstr "Ievietot atstarpe_s tabulāciju vietā"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:522
 msgid "Automatic Indentation"
@@ -1029,47 +1081,47 @@ msgstr "Automātiskā atkāpe"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:542
 msgid "_Enable automatic indentation"
-msgstr "Aktivizēt automātiskās atkāp_es"
+msgstr "I_espējot automātisko atkāpi"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:580
 msgid "File Saving"
-msgstr "Failu saglabāšana"
+msgstr "Datņu saglabāšana"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:600
 msgid "Create a _backup copy of files before saving"
-msgstr "Pirms saglabāšanas izveidot faila _rezerves kopiju"
+msgstr "Pirms saglabāšanas izveidot datni _dublējumu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:620
 msgid "_Autosave files every"
-msgstr "Saglabāt failus _automātiski katras"
+msgstr "Automātiski saglabāt datnes i_k pēc"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:653
 msgid "_minutes"
-msgstr "_minūtes"
+msgstr "_minūtēm"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:696
 msgid "Show Spaces, Tabs, Newlines"
-msgstr ""
+msgstr "Rādīt atstarpes, tabulācijas un jaunas rindas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:717
 msgid "Show _spaces"
-msgstr ""
+msgstr "_Rādīt atstarpes"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:732
 msgid "Show _trailing spaces only"
-msgstr ""
+msgstr "Tikai _beigu atstarpes"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:748
 msgid "Show _tabs"
-msgstr ""
+msgstr "Rādīt tab_ulācijas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:763
 msgid "Show _trailing tabs only"
-msgstr ""
+msgstr "Tikai beigu tabulā_cijas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:779
 msgid "Show _newlines"
-msgstr ""
+msgstr "Rādīt jau_nas rindas rakstzīmes"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:815
 msgid "Editor"
@@ -1089,15 +1141,15 @@ msgstr "Izvēlieties redaktora fontu"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:941
 msgid "Color Scheme"
-msgstr "Krāsu saskaņa"
+msgstr "Krāsu shēma"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:992
 msgid "_Add..."
-msgstr "_Pievienot"
+msgstr "Pie_vienot..."
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:1049
 msgid "Font & Colors"
-msgstr "Fonti un Krāsas"
+msgstr "Fonts un krāsas"
 
 #: pluma/dialogs/pluma-preferences-dialog.ui:1074
 msgid "Plugins"
@@ -1107,7 +1159,7 @@ msgstr "Spraudņi"
 #: pluma/dialogs/pluma-search-dialog.ui:44
 #: pluma/dialogs/pluma-search-dialog.ui:91 pluma/pluma-window.c:1552
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: pluma/dialogs/pluma-search-dialog.c:303 pluma/pluma-window.c:1550
 msgid "Find"
@@ -1116,19 +1168,19 @@ msgstr "Meklēt"
 #: pluma/dialogs/pluma-search-dialog.c:402
 #: pluma/dialogs/pluma-search-dialog.ui:106
 msgid "_Find"
-msgstr ""
+msgstr "_Meklēt"
 
 #: pluma/dialogs/pluma-search-dialog.c:405
 msgid "Replace _All"
-msgstr "_Aizvietot visus"
+msgstr "Aizstāt _visus"
 
 #: pluma/dialogs/pluma-search-dialog.c:406 pluma/pluma-commands-file.c:587
 msgid "_Replace"
-msgstr "_Aizvietot"
+msgstr "Aizstā_t"
 
 #: pluma/dialogs/pluma-search-dialog.ui:76
 msgid "Replace All"
-msgstr "Aizvietot visus"
+msgstr "Aizstāt visus"
 
 #: pluma/dialogs/pluma-search-dialog.ui:146
 msgid "_Search for: "
@@ -1136,43 +1188,43 @@ msgstr "_Meklēt: "
 
 #: pluma/dialogs/pluma-search-dialog.ui:158
 msgid "Replace _with: "
-msgstr "Aizvietot a_r: "
+msgstr "Aizstāt a_r: "
 
 #: pluma/dialogs/pluma-search-dialog.ui:181
 msgid "_Match case"
-msgstr "_Saskaņot reģistru"
+msgstr "Re_ģistrjutīgi"
 
 #: pluma/dialogs/pluma-search-dialog.ui:197
 msgid "Match _regular expression"
-msgstr ""
+msgstr "Regulārā i_zteiksme"
 
 #: pluma/dialogs/pluma-search-dialog.ui:213
 msgid "Match _entire word only"
-msgstr "Sakrīt tikai _viss vārds"
+msgstr "Tikai v_eseli vārdi"
 
 #: pluma/dialogs/pluma-search-dialog.ui:229
 msgid "Search _backwards"
-msgstr "Meklēt _atpakaļ"
+msgstr "Meklēt atpa_kaļ"
 
 #: pluma/dialogs/pluma-search-dialog.ui:245
 msgid "_Wrap around"
-msgstr "_Apliekt"
+msgstr "Meklēt _cikliski"
 
 #: pluma/dialogs/pluma-search-dialog.ui:262
 msgid "_Parse escape sequences (e.g. \\n)"
-msgstr ""
+msgstr "_Interpretēt atsoļa secības (piem., \\n)"
 
 #: pluma/pluma.c:109
 msgid "Show the application's version"
-msgstr "Parādīt programmas versiju"
+msgstr "Rādīt lietotnes versiju"
 
 #: pluma/pluma.c:112
 msgid ""
 "Set the character encoding to be used to open the files listed on the "
 "command line"
 msgstr ""
-"Iestatīt rakstzīmju kodējumu, kas tiks lietots atverot komandrindā norādītos"
-" failus"
+"Iestatīt rakstzīmju kodējumu, ko izmantot, atverot komandrindā norādītās "
+"datnes"
 
 #: pluma/pluma.c:112
 msgid "ENCODING"
@@ -1180,7 +1232,7 @@ msgstr "KODĒJUMS"
 
 #: pluma/pluma.c:115
 msgid "Display list of possible values for the encoding option"
-msgstr "Rādīt sarakstu ar visām iespējamajām kodēšanas iespējām"
+msgstr "Rādīt kodējuma opcijas iespējamo vērtību sarakstu"
 
 #: pluma/pluma.c:118
 msgid "Create a new top-level window in an existing instance of pluma"
@@ -1192,7 +1244,7 @@ msgstr "Izveidot jaunu dokumentu esošajā pluma instancē"
 
 #: pluma/pluma.c:124
 msgid "[FILE...]"
-msgstr "[FAILS...]"
+msgstr "[DATNE...]"
 
 #: pluma/pluma.c:178
 #, c-format
@@ -1201,7 +1253,7 @@ msgstr "%s: nederīgs kodējums.\n"
 
 #: pluma/pluma.c:524
 msgid "- Edit text files"
-msgstr "- Rediģēt teksta failus"
+msgstr "- rediģēt teksta datnes"
 
 #: pluma/pluma.c:535
 #, c-format
@@ -1210,39 +1262,40 @@ msgid ""
 "Run '%s --help' to see a full list of available command line options.\n"
 msgstr ""
 "%s\n"
-"Palaidiet '%s --help' lai redzētu pilnu komandrindas opciju sarakstu.\n"
+"Palaidiet '%s --help', lai redzētu pilnu pieejamo komandrindas opciju "
+"sarakstu.\n"
 
 #: pluma/pluma-commands-file.c:251
 #, c-format
 msgid "Loading file '%s'…"
-msgstr "Ielādē failu '%s'…"
+msgstr "Ielādē datni '%s'…"
 
 #: pluma/pluma-commands-file.c:260
 #, c-format
 msgid "Loading %d file…"
 msgid_plural "Loading %d files…"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Ielādē %d datņu…"
+msgstr[1] "Ielādē %d datnes…"
+msgstr[2] "Ielādē %d datņu…"
 
 #. Translators: "Open Files" is the title of the file chooser window
 #: pluma/pluma-commands-file.c:462
 msgid "Open Files"
-msgstr "Atvērtie faili"
+msgstr "Atvērt datnes"
 
 #: pluma/pluma-commands-file.c:573
 #, c-format
 msgid "The file \"%s\" is read-only."
-msgstr "Fails \"%s\" ir tikai-lasāms."
+msgstr "Datne \"%s\" ir tikai lasāms."
 
 #: pluma/pluma-commands-file.c:578
 msgid "Do you want to try to replace it with the one you are saving?"
-msgstr "Vai jūs vēlaties mēģināt aizvietot to ar šobrīd saglabājamo?"
+msgstr "Vai vēlaties mēģināt to aizstāt ar saglabājamo datni?"
 
 #: pluma/pluma-commands-file.c:648 pluma/pluma-commands-file.c:871
 #, c-format
 msgid "Saving file '%s'…"
-msgstr "Saglabā failu '%s'…"
+msgstr "Saglabā datni '%s'…"
 
 #: pluma/pluma-commands-file.c:756
 msgid "Save As…"
@@ -1251,12 +1304,12 @@ msgstr "Saglabāt kā…"
 #: pluma/pluma-commands-file.c:1085
 #, c-format
 msgid "Reverting the document '%s'…"
-msgstr "Atgriežu dokumentu '%s'…"
+msgstr "Atgriež dokumentu '%s'…"
 
 #: pluma/pluma-commands-file.c:1130
 #, c-format
 msgid "Revert unsaved changes to document '%s'?"
-msgstr "Atgriezt nesaglabātās izmaiņas failu dokumentam '%s'?"
+msgstr "Vai atgriezt dokumenta '%s' nesaglabātās izmaiņas?"
 
 #: pluma/pluma-commands-file.c:1139
 #, c-format
@@ -1267,14 +1320,21 @@ msgid_plural ""
 "Changes made to the document in the last %ld seconds will be permanently "
 "lost."
 msgstr[0] ""
+"Dokumentā pēdējās %ld sekundes laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[1] ""
+"Dokumentā pēdējo %ld sekunžu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[2] ""
+"Dokumentā pēdējo %ld sekunžu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 
 #: pluma/pluma-commands-file.c:1148
 msgid ""
 "Changes made to the document in the last minute will be permanently lost."
 msgstr ""
-"Pēdējās minūtes laikā veiktās izmaiņas tiks neatgriezeniski pazaudētas."
+"Dokumentā pēdējās minūtes laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 
 #: pluma/pluma-commands-file.c:1154
 #, c-format
@@ -1285,8 +1345,14 @@ msgid_plural ""
 "Changes made to the document in the last minute and %ld seconds will be "
 "permanently lost."
 msgstr[0] ""
+"Dokumentā pēdējās minūtes un %ld sekundes laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Dokumentā pēdējās minūtes un %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Dokumentā pēdējās minūtes un %ld sekunžu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/pluma-commands-file.c:1164
 #, c-format
@@ -1297,14 +1363,21 @@ msgid_plural ""
 "Changes made to the document in the last %ld minutes will be permanently "
 "lost."
 msgstr[0] ""
+"Dokumentā pēdējās %ld minūtes laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[1] ""
+"Dokumentā pēdējo %ld minūšu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[2] ""
+"Dokumentā pēdējo %ld minūšu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 
 #: pluma/pluma-commands-file.c:1179
 msgid ""
 "Changes made to the document in the last hour will be permanently lost."
 msgstr ""
-"Pēdējās stundas laikā veiktās izmaiņas tiks neatgriezeniski pazaudētas."
+"Dokumentā pēdējās stundas laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 
 #: pluma/pluma-commands-file.c:1185
 #, c-format
@@ -1315,8 +1388,14 @@ msgid_plural ""
 "Changes made to the document in the last hour and %d minutes will be "
 "permanently lost."
 msgstr[0] ""
+"Dokumentā pēdējās stundas un %d minūtes laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[1] ""
+"Dokumentā pēdējās stundas un %d minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 msgstr[2] ""
+"Dokumentā pēdējās stundas un %d minūšu laikā veiktās izmaiņas tiks "
+"neatgriezeniski zaudētas."
 
 #: pluma/pluma-commands-file.c:1200
 #, c-format
@@ -1325,30 +1404,36 @@ msgid ""
 msgid_plural ""
 "Changes made to the document in the last %d hours will be permanently lost."
 msgstr[0] ""
+"Dokumentā pēdējās %d stundas laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[1] ""
+"Dokumentā pēdējo %d stundu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 msgstr[2] ""
+"Dokumentā pēdējo %d stundu laikā veiktās izmaiņas tiks neatgriezeniski "
+"zaudētas."
 
 #: pluma/pluma-commands-file.c:1227 pluma/pluma-ui.h:85
 msgid "_Revert"
-msgstr "_Atgriezt"
+msgstr "Atgriez_t"
 
 #: pluma/pluma-commands-help.c:61
 msgid "MATE Documentation Team"
-msgstr "MATE Dokumentācijas Komanda"
+msgstr "MATE dokumentācijas komanda"
 
 #: pluma/pluma-commands-help.c:62
 msgid "GNOME Documentation Team"
-msgstr ""
+msgstr "GNOME dokumentācijas komanda"
 
 #: pluma/pluma-commands-help.c:63
 msgid "Sun Microsystems"
-msgstr "Sun Mikrosistēmas"
+msgstr "Sun Microsystems"
 
 #: pluma/pluma-commands-help.c:68
 msgid ""
 "Pluma is a small and lightweight text editor for the MATE Desktop "
 "Environment."
-msgstr ""
+msgstr "Pluma ir neliels un viegls teksta redaktors MATE darbvirsmas videi."
 
 #: pluma/pluma-commands-help.c:71
 msgid ""
@@ -1357,6 +1442,10 @@ msgid ""
 "Foundation; either version 2 of the License, or (at your option) any later "
 "version."
 msgstr ""
+"Pluma ir brīva programmatūra; jūs varat to izplatīt tālāk un/vai mainīt "
+"saskaņā ar GNU Vispārējās publiskās licences noteikumiem, kā to publicējis "
+"Brīvās programmatūras fonds; vai nu Licences 2. versiju, vai (pēc jūsu "
+"izvēles) jebkuru vēlāku versiju."
 
 #: pluma/pluma-commands-help.c:75
 msgid ""
@@ -1365,6 +1454,9 @@ msgid ""
 "FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more "
 "details."
 msgstr ""
+"Pluma tiek izplatīts cerībā, ka tas būs noderīgs, taču BEZ JEBKĀDĀM "
+"GARANTIJĀM; pat bez netiešām PĀRDODAMĪBAS vai PIEMĒROTĪBAS KONKRĒTAM NOLŪKAM "
+"garantijām. Sīkāk skatiet GNU Vispārējo publisko licenci."
 
 #: pluma/pluma-commands-help.c:79
 msgid ""
@@ -1372,10 +1464,13 @@ msgid ""
 " Pluma; if not, write to the Free Software Foundation, Inc., 51 Franklin "
 "Street, Fifth Floor, Boston, MA 02110-1301 USA"
 msgstr ""
+"Jums kopā ar Pluma vajadzēja saņemt GNU Vispārējās publiskās licences "
+"kopiju; ja tā nav, rakstiet Free Software Foundation, Inc., 51 Franklin "
+"Street, Fifth Floor, Boston, MA 02110-1301 USA"
 
 #: pluma/pluma-commands-help.c:114
 msgid "About Pluma"
-msgstr ""
+msgstr "Par Pluma"
 
 #: pluma/pluma-commands-help.c:117
 msgid ""
@@ -1387,24 +1482,33 @@ msgid ""
 "Copyright © 2011 Perberos\n"
 "Copyright © 2012-2021 MATE developers"
 msgstr ""
+"Autortiesības © 1998-2000 Evan Lawrence, Alex Robert\n"
+"Autortiesības © 2000-2002 Chema Celorio, Paolo Maggi\n"
+"Autortiesības © 2003-2006 Paolo Maggi\n"
+"Autortiesības © 2004-2010 Paolo Borelli, Jesse van den Kieboom\n"
+"Steve Frécinaux, Ignacio Casal Quinteiro\n"
+"Autortiesības © 2011 Perberos\n"
+"Autortiesības © 2012-2021 MATE izstrādātāji"
 
 #: pluma/pluma-commands-help.c:127
 msgid "translator-credits"
 msgstr ""
+"Rihards Priedītis <rprieditis@gmail.com>\n"
+"\n"
 "Launchpad Contributions:\n"
-"  Kristaps https://launchpad.net/~retail"
+" Kristaps https://launchpad.net/~retail"
 
 #: pluma/pluma-commands-search.c:113
 #, c-format
 msgid "Found and replaced %d occurrence"
 msgid_plural "Found and replaced %d occurrences"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Atrasts un aizstāts %d gadījums"
+msgstr[1] "Atrasti un aizstāti %d gadījumi"
+msgstr[2] "Atrasti un aizstāti %d gadījumu"
 
 #: pluma/pluma-commands-search.c:123
 msgid "Found and replaced one occurrence"
-msgstr "Atrada un aizvietoja vienā vietā"
+msgstr "Atrasts un aizstāts viens gadījums"
 
 #. Translators: %s is replaced by the text
 #. entered by the user in the search box
@@ -1416,7 +1520,7 @@ msgstr "\"%s\" nav atrasts"
 #: pluma/pluma-document.c:1180 pluma/pluma-document.c:1200
 #, c-format
 msgid "Unsaved Document %d"
-msgstr "Nesaglabāts dokuments nr.%d"
+msgstr "Nesaglabāts dokuments %d"
 
 #: pluma/pluma-documents-panel.c:94 pluma/pluma-documents-panel.c:108
 #: pluma/pluma-window.c:2249 pluma/pluma-window.c:2254
@@ -1437,7 +1541,7 @@ msgstr "Unikods"
 #: pluma/pluma-encodings.c:152 pluma/pluma-encodings.c:176
 #: pluma/pluma-encodings.c:226 pluma/pluma-encodings.c:269
 msgid "Western"
-msgstr "Rietumu"
+msgstr "Rietumeiropas"
 
 #: pluma/pluma-encodings.c:154 pluma/pluma-encodings.c:228
 #: pluma/pluma-encodings.c:265
@@ -1451,13 +1555,13 @@ msgstr "Dienvideiropas"
 #: pluma/pluma-encodings.c:158 pluma/pluma-encodings.c:172
 #: pluma/pluma-encodings.c:279
 msgid "Baltic"
-msgstr "Baltu"
+msgstr "Baltijas"
 
 #: pluma/pluma-encodings.c:160 pluma/pluma-encodings.c:230
 #: pluma/pluma-encodings.c:243 pluma/pluma-encodings.c:247
 #: pluma/pluma-encodings.c:249 pluma/pluma-encodings.c:267
 msgid "Cyrillic"
-msgstr "Kirilisks"
+msgstr "Kirilica"
 
 #: pluma/pluma-encodings.c:162 pluma/pluma-encodings.c:236
 #: pluma/pluma-encodings.c:277
@@ -1470,7 +1574,7 @@ msgstr "Grieķu"
 
 #: pluma/pluma-encodings.c:166
 msgid "Hebrew Visual"
-msgstr "Ivrita vizuālais"
+msgstr "Ivrits (vizuālais)"
 
 #: pluma/pluma-encodings.c:168 pluma/pluma-encodings.c:232
 #: pluma/pluma-encodings.c:273
@@ -1479,7 +1583,7 @@ msgstr "Turku"
 
 #: pluma/pluma-encodings.c:170
 msgid "Nordic"
-msgstr "Skandināvu"
+msgstr "Ziemeļvalstu"
 
 #: pluma/pluma-encodings.c:174
 msgid "Celtic"
@@ -1500,7 +1604,7 @@ msgstr "Ķīniešu tradicionālā"
 
 #: pluma/pluma-encodings.c:202
 msgid "Cyrillic/Russian"
-msgstr "Kirilica/Krievu"
+msgstr "Kirilica/krievu"
 
 #: pluma/pluma-encodings.c:205 pluma/pluma-encodings.c:207
 #: pluma/pluma-encodings.c:209 pluma/pluma-encodings.c:239
@@ -1524,11 +1628,11 @@ msgstr "Gruzīņu"
 
 #: pluma/pluma-encodings.c:234 pluma/pluma-encodings.c:275
 msgid "Hebrew"
-msgstr "Ebreju"
+msgstr "Ivrits"
 
 #: pluma/pluma-encodings.c:251
 msgid "Cyrillic/Ukrainian"
-msgstr "Kirilica/Ukraiņu"
+msgstr "Kirilica/ukraiņu"
 
 #: pluma/pluma-encodings.c:256 pluma/pluma-encodings.c:262
 #: pluma/pluma-encodings.c:281
@@ -1537,7 +1641,7 @@ msgstr "Vjetnamiešu"
 
 #: pluma/pluma-encodings.c:258
 msgid "Thai"
-msgstr "Taizemes"
+msgstr "Taju"
 
 #: pluma/pluma-encodings.c:432
 msgid "Unknown"
@@ -1550,7 +1654,7 @@ msgstr "Automātiski noteikts"
 #: pluma/pluma-encodings-combo-box.c:287 pluma/pluma-encodings-combo-box.c:302
 #, c-format
 msgid "Current Locale (%s)"
-msgstr "Pašreizējais kodējums (%s)"
+msgstr "Pašreizējā lokāle (%s)"
 
 #: pluma/pluma-encodings-combo-box.c:354
 msgid "Add or Remove..."
@@ -1558,7 +1662,7 @@ msgstr "Pievienot vai noņemt..."
 
 #: pluma/pluma-file-chooser-dialog.c:54
 msgid "All Text Files"
-msgstr "Visi teksta faili"
+msgstr "Visas teksta datnes"
 
 #: pluma/pluma-file-chooser-dialog.c:94
 msgid "C_haracter Encoding:"
@@ -1578,7 +1682,7 @@ msgstr "Mac OS Classic"
 
 #: pluma/pluma-file-chooser-dialog.c:190
 msgid "Windows"
-msgstr "Logi"
+msgstr "Windows"
 
 #: pluma/pluma-file-chooser-dialog.c:455
 #: plugins/filebrowser/pluma-file-browser-widget.c:800
@@ -1589,31 +1693,31 @@ msgstr "_Atvērt"
 
 #: pluma/pluma-help.c:82
 msgid "There was an error displaying the help."
-msgstr "Parādot palīdzību, gadījās kļūda."
+msgstr "Parādot palīdzību, radās kļūda."
 
 #: pluma/pluma-io-error-message-area.c:184
 #: pluma/pluma-io-error-message-area.c:486
 msgid "_Retry"
-msgstr "Vēl_reiz"
+msgstr "Mēģināt vēl_reiz"
 
 #: pluma/pluma-io-error-message-area.c:205
 #, c-format
 msgid "Could not find the file %s."
-msgstr "Nevar atrast failu %s."
+msgstr "Neizdevās atrast datni %s."
 
 #: pluma/pluma-io-error-message-area.c:207
 #: pluma/pluma-io-error-message-area.c:246
 #: pluma/pluma-io-error-message-area.c:253
 msgid "Please check that you typed the location correctly and try again."
 msgstr ""
-"Lūdzu, pārliecinieties, ka esat ievadījuši pareizu atrašanās vietu un "
-"mēģiniet vēlreiz."
+"Lūdzu, pārbaudiet, vai pareizi ievadījāt atrašanās vietu, un mēģiniet "
+"vēlreiz."
 
 #. Translators: %s is a URI scheme (like for example http:, ftp:, etc.)
 #: pluma/pluma-io-error-message-area.c:222
 #, c-format
 msgid "pluma cannot handle %s locations."
-msgstr "pluma nespēj apstrādāt %s atrašanās vietas."
+msgstr "pluma nevar apstrādāt %s atrašanās vietas."
 
 #: pluma/pluma-io-error-message-area.c:228
 msgid "pluma cannot handle this location."
@@ -1621,11 +1725,11 @@ msgstr "pluma nespēj apstrādāt šo atrašanās vietu."
 
 #: pluma/pluma-io-error-message-area.c:236
 msgid "The location of the file cannot be mounted."
-msgstr "Faila atrašanās vietu nevar piemontēt."
+msgstr "Datnes atrašanās vietu nevar montēt."
 
 #: pluma/pluma-io-error-message-area.c:240
 msgid "The location of the file cannot be accessed because it is not mounted."
-msgstr "Nevar piekļūt faila atrašanās vietai, jo tā nav piemontēta."
+msgstr "Datnes atrašanās vietai nevar piekļūt, jo tā nav montēta."
 
 #: pluma/pluma-io-error-message-area.c:244
 #, c-format
@@ -1643,21 +1747,21 @@ msgid ""
 "Host %s could not be found. Please check that your proxy settings are "
 "correct and try again."
 msgstr ""
-"Nevar atrast resursdatoru %s. Lūdzu, pārbaudiet jūsu starpniekservera "
-"iestatījumus un mēģiniet vēlreiz."
+"Neizdevās atrast resursdatoru %s. Lūdzu, pārbaudiet, vai starpniekservera "
+"iestatījumi ir pareizi, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:294
 msgid ""
 "Hostname was invalid. Please check that you typed the location correctly and"
 " try again."
 msgstr ""
-"Nederīga adrese. Lūdzu, pārbaudiet vai esat ievadījuši to pareizi un "
-"mēģiniet vēlreiz."
+"Resursdatora nosaukums ir nederīgs. Lūdzu, pārbaudiet, vai pareizi ievadījāt "
+"atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:302
 #, c-format
 msgid "%s is not a regular file."
-msgstr "%s nav parasts fails."
+msgstr "%s nav parasta datne."
 
 #: pluma/pluma-io-error-message-area.c:307
 msgid "Connection timed out. Please try again."
@@ -1665,7 +1769,7 @@ msgstr "Savienojuma noildze. Lūdzu, mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:330
 msgid "The file is too big."
-msgstr "Fails ir pārāk liels."
+msgstr "Datne ir pārāk liela."
 
 #: pluma/pluma-io-error-message-area.c:371
 #, c-format
@@ -1674,12 +1778,12 @@ msgstr "Negaidīta kļūda: %s"
 
 #: pluma/pluma-io-error-message-area.c:407
 msgid "pluma cannot find the file. Perhaps it has recently been deleted."
-msgstr "pluma nevar atrast šo failu. Iespējams, tas ir nesen izdzēsts."
+msgstr "pluma nevar atrast šo datni. Iespējams, tas ir nesen izdzēsts."
 
 #: pluma/pluma-io-error-message-area.c:417
 #, c-format
 msgid "Could not revert the file %s."
-msgstr "Nevar atgriezt failu %s."
+msgstr "Neizdevās atgriezt datni %s."
 
 #: pluma/pluma-io-error-message-area.c:443
 msgid "Ch_aracter Encoding:"
@@ -1690,7 +1794,7 @@ msgstr "R_akstzīmju kodējums:"
 #: pluma/pluma-io-error-message-area.c:495
 #: pluma/pluma-io-error-message-area.c:772
 msgid "Edit Any_way"
-msgstr "_Rediģēt tāpat"
+msgstr "Tomēr rediģē_t"
 
 #. Translators: the access key chosen for this string should be
 #. different from other main menu access keys (Open, Edit, View...)
@@ -1704,88 +1808,88 @@ msgid ""
 "The number of followed links is limited and the actual file could not be "
 "found within this limit."
 msgstr ""
-"Sekojamo saišu skaits ir ierobežots un meklējamais fails šī limita ietvaros "
-"netika atrasts."
+"Sekojamo saišu skaits ir ierobežots, un faktiskā datne šajā ierobežojumā "
+"netika atrasta."
 
 #: pluma/pluma-io-error-message-area.c:602
 msgid "You do not have the permissions necessary to open the file."
-msgstr "Jums nav šī faila atvēršanai nepieciešamo atļauju."
+msgstr "Jums nav šīs datnes atvēršanai nepieciešamo atļauju."
 
 #: pluma/pluma-io-error-message-area.c:608
 msgid "pluma has not been able to detect the character encoding."
-msgstr "pluma nevar noteikt rakstzīmju kodējumu."
+msgstr "pluma neizdevās noteikt rakstzīmju kodējumu."
 
 #: pluma/pluma-io-error-message-area.c:610
 #: pluma/pluma-io-error-message-area.c:632
 msgid "Please check that you are not trying to open a binary file."
-msgstr "Lūdzu, pārliecinieties, ka nemēģināt atvērt bināru failu."
+msgstr "Lūdzu, pārliecinieties, ka nemēģināt atvērt bināru datni."
 
 #: pluma/pluma-io-error-message-area.c:611
 msgid "Select a character encoding from the menu and try again."
-msgstr "Izvēlieties rakstzīmju kodējumu no izvēlnes, un mēģiniet vēlreiz."
+msgstr "Izvēlnē izvēlieties rakstzīmju kodējumu un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:617
 #, c-format
 msgid "There was a problem opening the file %s."
-msgstr "Gadījās problēma, atverot failu %s."
+msgstr "Atverot datni %s, radās problēma."
 
 #: pluma/pluma-io-error-message-area.c:619
 msgid ""
 "The file you opened has some invalid characters. If you continue editing "
 "this file you could make this document useless."
 msgstr ""
-"Atvērtajā failā ir dažas nederīgas rakstzīmes. Ja turpināsiet rediģēt šo "
-"failu, šis dokuments var palikt nelietojams."
+"Atvērtajā datnē ir dažas nederīgas rakstzīmes. Ja turpināsiet rediģēt šo "
+"datni, šis dokuments var palikt nelietojams."
 
 #: pluma/pluma-io-error-message-area.c:622
 msgid "You can also choose another character encoding and try again."
-msgstr "Jūs varat izvēlieties citu rakstzīmju kodējumu un mēģiniet vēlreiz."
+msgstr "Varat arī izvēlēties citu rakstzīmju kodējumu un mēģināt vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:629
 #, c-format
 msgid "Could not open the file %s using the %s character encoding."
-msgstr "Nevar atvērt failu %s, izmantojot %s rakstzīmju kodējumu."
+msgstr "Neizdevās atvērt datni %s, izmantojot rakstzīmju kodējumu %s."
 
 #: pluma/pluma-io-error-message-area.c:633
 #: pluma/pluma-io-error-message-area.c:708
 msgid "Select a different character encoding from the menu and try again."
-msgstr "Izvēlieties citu rakstzīmju kodējumu no izvēlnes un mēģiniet vēlreiz."
+msgstr "Izvēlnē izvēlieties citu rakstzīmju kodējumu un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:643
 #, c-format
 msgid "Could not open the file %s."
-msgstr "Nevar atvērt failu %s."
+msgstr "Neizdevās atvērt datni %s."
 
 #: pluma/pluma-io-error-message-area.c:703
 #, c-format
 msgid "Could not save the file %s using the %s character encoding."
-msgstr "Nevar saglabāt failu %s, izmantojot %s rakstzīmju kodējumu."
+msgstr "Neizdevās saglabāt datni %s, izmantojot rakstzīmju kodējumu %s."
 
 #: pluma/pluma-io-error-message-area.c:706
 msgid ""
 "The document contains one or more characters that cannot be encoded using "
 "the specified character encoding."
 msgstr ""
-"Dokuments satur vienu vai vairākas rakstzīmes, kuras nevar attēlot, "
-"izmantojot pašreizējo rakstzīmju kodējumu."
+"Dokumentā ir viena vai vairākas rakstzīmes, ko nevar kodēt, izmantojot "
+"norādīto rakstzīmju kodējumu."
 
 #: pluma/pluma-io-error-message-area.c:792
 #, c-format
 msgid "This file (%s) is already open in another pluma window."
-msgstr "Fails (%s) jau ir atvērts kādā citā pluma logā."
+msgstr "Šī datne (%s) jau ir atvērta citā pluma logā."
 
 #: pluma/pluma-io-error-message-area.c:806
 msgid ""
 "pluma opened this instance of the file in a non-editable way. Do you want to"
 " edit it anyway?"
 msgstr ""
-"pluma ir atvēris šo faila versiju režīmā, kas neparedz tā rediģēšanu. Vai "
-"tik un tā vēlaties rediģēt šo failu?"
+"pluma atvēra šo datnes instanci nerediģējamā režīmā. Vai tomēr vēlaties to "
+"rediģēt?"
 
 #: pluma/pluma-io-error-message-area.c:865
 #: pluma/pluma-io-error-message-area.c:963
 msgid "S_ave Anyway"
-msgstr "S_aglabāt tāpat"
+msgstr "Tomēr s_aglabāt"
 
 #: pluma/pluma-io-error-message-area.c:869
 #: pluma/pluma-io-error-message-area.c:967
@@ -1795,24 +1899,24 @@ msgstr "_Nesaglabāt"
 #: pluma/pluma-io-error-message-area.c:887
 #, c-format
 msgid "The file %s has been modified since reading it."
-msgstr "Fails %s kopš lasīšanas ir ticis rediģēts."
+msgstr "Datne %s kopš nolasīšanas ir mainīta."
 
 #: pluma/pluma-io-error-message-area.c:902
 msgid ""
 "If you save it, all the external changes could be lost. Save it anyway?"
 msgstr ""
-"Ja saglabāsiet to visas citur veiktās izmaiņas varētu tikt pazaudētas. Vai "
-"tomēr saglabāt?"
+"Ja to saglabāsiet, visas ārējās izmaiņas var tikt zaudētas. Vai tomēr "
+"saglabāt?"
 
 #: pluma/pluma-io-error-message-area.c:990
 #, c-format
 msgid "Could not create a backup file while saving %s"
-msgstr "Saglabājot %s nevar izveidot rezerves failu"
+msgstr "Saglabājot %s, neizdevās izveidot dublējuma datni"
 
 #: pluma/pluma-io-error-message-area.c:993
 #, c-format
 msgid "Could not create a temporary backup file while saving %s"
-msgstr "Saglabājot %s nevar izveidot pagaidu rezerves failu"
+msgstr "Saglabājot %s, neizdevās izveidot pagaidu dublējuma datni"
 
 #: pluma/pluma-io-error-message-area.c:1009
 msgid ""
@@ -1820,10 +1924,10 @@ msgid ""
 "You can ignore this warning and save the file anyway, but if an error occurs"
 " while saving, you could lose the old copy of the file. Save anyway?"
 msgstr ""
-"pluma nevar saglabāt veco faila versiju pirms jaunās saglabāšanas. Jūs varat"
-" ignorēt šo brīdinājumu un saglabāt failu, bet ņemiet vērā, ka, ja "
-"saglabājot jauno versiju radīsies kāda kļūme, jūs varat zaudēt arī veco "
-"versiju. Vai tomēr vēlaties saglabāt?"
+"Pirms jaunās datnes saglabāšanas pluma neizdevās izveidot vecās datnes "
+"kopijas dublējumu. Varat ignorēt šo brīdinājumu un tomēr saglabāt datni, "
+"taču, ja saglabāšanas laikā radīsies kļūda, vecās datnes kopija var tikt "
+"zaudēta. Vai tomēr saglabāt?"
 
 #. Translators: %s is a URI scheme (like for example http:, ftp:, etc.)
 #: pluma/pluma-io-error-message-area.c:1069
@@ -1833,7 +1937,7 @@ msgid ""
 "the location correctly and try again."
 msgstr ""
 "pluma nevar apstrādāt %s atrašanās vietas rakstīšanas režīmā. Lūdzu, "
-"pārbaudiet vai esat ievadījuši pareizu atrašanās vietu un mēģiniet vēlreiz."
+"pārbaudiet, vai pareizi ievadījāt atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1077
 msgid ""
@@ -1841,7 +1945,7 @@ msgid ""
 " the location correctly and try again."
 msgstr ""
 "pluma nevar apstrādāt šo atrašanās vietu rakstīšanas režīmā. Lūdzu, "
-"pārbaudiet, vai esat ievadījuši pareizu atrašanās vietu un mēģiniet vēlreiz."
+"pārbaudiet, vai pareizi ievadījāt atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1086
 #, c-format
@@ -1849,23 +1953,23 @@ msgid ""
 "%s is not a valid location. Please check that you typed the location "
 "correctly and try again."
 msgstr ""
-"%s nav derīga atrašanās vieta. Lūdzu, pārbaudiet vai jūs esat pareizi "
-"ievadījuši atrašanās vietu un mēģiniet vēlreiz."
+"%s nav derīga atrašanās vieta. Lūdzu, pārbaudiet, vai pareizi ievadījāt "
+"atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1092
 msgid ""
 "You do not have the permissions necessary to save the file. Please check "
 "that you typed the location correctly and try again."
 msgstr ""
-"Jums nav vajadzīgo atļauju, lai saglabātu failu. Lūdzu, pārbaudiet vai jūs "
-"esat pareizi ievadījuši atrašanās vietu un mēģiniet vēlreiz."
+"Jums nav datnes saglabāšanai vajadzīgo atļauju. Lūdzu, pārbaudiet, vai "
+"pareizi ievadījāt atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1098
 msgid ""
 "There is not enough disk space to save the file. Please free some disk space"
 " and try again."
 msgstr ""
-"Nepietiek diska vietas, lai saglabātu failu. Lūdzu, atbrīvojiet vietu uz "
+"Nepietiek diska vietas, lai saglabātu datni. Lūdzu, atbrīvojiet vietu uz "
 "diska un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1103
@@ -1873,20 +1977,21 @@ msgid ""
 "You are trying to save the file on a read-only disk. Please check that you "
 "typed the location correctly and try again."
 msgstr ""
-"Jūs mēģināt saglabāt failu tikai lasīšanai paredzētā vietā. Lūdzu, "
-"pārbaudiet vai esat pareizi ievadījuši atrašanās vietu un mēģiniet vēlreiz."
+"Jūs mēģināt saglabāt datni tikai lasāmā diskā. Lūdzu, pārbaudiet, vai "
+"pareizi ievadījāt atrašanās vietu, un mēģiniet vēlreiz."
 
 #: pluma/pluma-io-error-message-area.c:1109
 msgid "A file with the same name already exists. Please use a different name."
-msgstr "Fails ar šādu vārdu jau eksistē. Lūdzu, izvēlieties citu faila vārdu."
+msgstr ""
+"Datne ar tādu pašu nosaukumu jau eksistē. Lūdzu, izmantojiet citu nosaukumu."
 
 #: pluma/pluma-io-error-message-area.c:1114
 msgid ""
 "The disk where you are trying to save the file has a limitation on length of"
 " the file names. Please use a shorter name."
 msgstr ""
-"Diskam, uz kura jūs mēģināt saglabāt failu, ir ierobežojums uz failu "
-"nosaukumu garumu. Lūdzu, izvēlieties īsāku faila nosaukumu."
+"Diskā, kurā mēģināt saglabāt datni, ir ierobežots datņu nosaukumu garums. "
+"Lūdzu, izmantojiet īsāku nosaukumu."
 
 #: pluma/pluma-io-error-message-area.c:1121
 msgid ""
@@ -1894,27 +1999,27 @@ msgid ""
 "sizes. Please try saving a smaller file or saving it to a disk that does not"
 " have this limitation."
 msgstr ""
-"Diskam, uz kura jūs mēģināt saglabāt failu, ir ierobežojums uz failu "
-"izmēriem. Lūdzu, mēģiniet saglabāt mazāku failu vai arī saglabāt to uz "
-"diska, kuram nav šāda ierobežojuma."
+"Diskā, kurā mēģināt saglabāt datni, ir ierobežots datņu izmērs. Lūdzu, "
+"mēģiniet saglabāt mazāku datni vai saglabāt to diskā, kuram nav šāda "
+"ierobežojuma."
 
 #: pluma/pluma-io-error-message-area.c:1137
 #, c-format
 msgid "Could not save the file %s."
-msgstr "Nevar saglabāt failu %s."
+msgstr "Neizdevās saglabāt datni %s."
 
 #: pluma/pluma-io-error-message-area.c:1181
 #, c-format
 msgid "The file %s changed on disk."
-msgstr "Fails %s ir mainījies uz diska."
+msgstr "Datne %s diskā ir mainījies."
 
 #: pluma/pluma-io-error-message-area.c:1186
 msgid "Do you want to drop your changes and reload the file?"
-msgstr "Vai vēlaties atmest izmaiņas un no jauna atvērt failu?"
+msgstr "Vai vēlaties atmest savas izmaiņas un pārlādēt datni?"
 
 #: pluma/pluma-io-error-message-area.c:1188
 msgid "Do you want to reload the file?"
-msgstr "Vai vēlaties vēlreiz ielādēt šo failu?"
+msgstr "Vai vēlaties pārlādēt datni?"
 
 #: pluma/pluma-io-error-message-area.c:1193
 msgid "_Reload"
@@ -1931,11 +2036,11 @@ msgstr "Paslēpt paneli"
 #: pluma/pluma-print-job.c:557
 #, c-format
 msgid "File: %s"
-msgstr "Fails: %s"
+msgstr "Datne: %s"
 
 #: pluma/pluma-print-job.c:566
 msgid "Page %N of %Q"
-msgstr "Lapa %N no %Q"
+msgstr "Lappuse %N no %Q"
 
 #: pluma/pluma-print-job.c:825
 msgid "Preparing..."
@@ -1943,7 +2048,7 @@ msgstr "Sagatavo..."
 
 #: pluma/pluma-print-preferences.ui:15
 msgid "window1"
-msgstr ""
+msgstr "window1"
 
 #: pluma/pluma-print-preferences.ui:39
 msgid "Syntax Highlighting"
@@ -1951,7 +2056,7 @@ msgstr "Sintakses izcelšana"
 
 #: pluma/pluma-print-preferences.ui:52
 msgid "Print synta_x highlighting"
-msgstr "Drukāt _sintakses iekrāsojumu"
+msgstr "Drukāt _sintakses izcēlumu"
 
 #: pluma/pluma-print-preferences.ui:85
 msgid "Line Numbers"
@@ -1965,21 +2070,21 @@ msgstr "Drukāt rindu nu_murus"
 #. print preferences.
 #: pluma/pluma-print-preferences.ui:128
 msgid "_Number every"
-msgstr "_Numurēt katru"
+msgstr "_Numurēt ik pēc"
 
 #. 'lines' from 'Number every 3 lines' in the 'Text Editor' tab of the print
 #. preferences.
 #: pluma/pluma-print-preferences.ui:155
 msgid "lines"
-msgstr "rindas"
+msgstr "rindām"
 
 #: pluma/pluma-print-preferences.ui:281
 msgid "Page header"
-msgstr "Lapas galva"
+msgstr "Lapas galvene"
 
 #: pluma/pluma-print-preferences.ui:294
 msgid "Print page _headers"
-msgstr "Drukāt lap_u galvas"
+msgstr "Drukāt lap_u galvenes"
 
 #: pluma/pluma-print-preferences.ui:340
 msgid "Fonts"
@@ -1987,11 +2092,11 @@ msgstr "Fonti"
 
 #: pluma/pluma-print-preferences.ui:369
 msgid "_Body:"
-msgstr "_Rumpis:"
+msgstr "_Pamatteksts:"
 
 #: pluma/pluma-print-preferences.ui:425
 msgid "He_aders and footers:"
-msgstr "G_alvas un pēdas:"
+msgstr "_Galvenes un kājenes:"
 
 #: pluma/pluma-print-preferences.ui:439
 msgid "_Line numbers:"
@@ -1999,19 +2104,19 @@ msgstr "_Rindu numuri:"
 
 #: pluma/pluma-print-preferences.ui:463
 msgid "_Restore Default Fonts"
-msgstr "_Atjaunot noklusētos fontus"
+msgstr "_Atjaunot noklusējuma fontus"
 
 #: pluma/pluma-print-preview.c:570
 msgid "Show the previous page"
-msgstr "Skatīt iepriekšējo lapu"
+msgstr "Rādīt iepriekšējo lappusi"
 
 #: pluma/pluma-print-preview.c:583
 msgid "Show the next page"
-msgstr "Skatīt nākamo lapu"
+msgstr "Rādīt nākamo lappusi"
 
 #: pluma/pluma-print-preview.c:599
 msgid "Current page (Alt+P)"
-msgstr "Pašreizējā lapa (Alt+P)"
+msgstr "Pašreizējā lappuse (Alt+P)"
 
 #. Translators: the "of" from "1 of 19" in print preview.
 #: pluma/pluma-print-preview.c:622
@@ -2020,7 +2125,7 @@ msgstr "no"
 
 #: pluma/pluma-print-preview.c:630
 msgid "Page total"
-msgstr "Lapas kopā"
+msgstr "Lappušu skaits"
 
 #: pluma/pluma-print-preview.c:631
 msgid "The total number of pages in the document"
@@ -2028,23 +2133,23 @@ msgstr "Dokumenta kopējais lappušu skaits"
 
 #: pluma/pluma-print-preview.c:649
 msgid "Show multiple pages"
-msgstr "Rādīt vairākas lapas"
+msgstr "Rādīt vairākas lappuses"
 
 #: pluma/pluma-print-preview.c:663
 msgid "Zoom 1:1"
-msgstr "Palielinājums 1:1"
+msgstr "Tālummaiņa 1:1"
 
 #: pluma/pluma-print-preview.c:673
 msgid "Zoom to fit the whole page"
-msgstr "Piekārtot palielinājumu, lai ietilptu vesela lappuse"
+msgstr "Mērogot, lai ietilptu visa lappuse"
 
 #: pluma/pluma-print-preview.c:683
 msgid "Zoom the page in"
-msgstr "Pietuvina lapu"
+msgstr "Tuvināt lappusi"
 
 #: pluma/pluma-print-preview.c:693
 msgid "Zoom the page out"
-msgstr "Attālina lapu"
+msgstr "Tālināt lappusi"
 
 #: pluma/pluma-print-preview.c:705
 msgid "_Close Preview"
@@ -2057,19 +2162,19 @@ msgstr "Aizvērt drukāšanas priekšskatījumu"
 #: pluma/pluma-print-preview.c:783
 #, c-format
 msgid "Page %d of %d"
-msgstr "Lapa %d no %d"
+msgstr "Lappuse %d no %d"
 
 #: pluma/pluma-print-preview.c:964
 msgid "Page Preview"
-msgstr "Lapas priekšskatījums"
+msgstr "Lappuses priekšskatījums"
 
 #: pluma/pluma-print-preview.c:965
 msgid "The preview of a page in the document to be printed"
-msgstr "Drukājamās dokumenta lapas priekšskatījums"
+msgstr "Drukājamā dokumenta lappuses priekšskatījums"
 
 #: pluma/pluma-smart-charset-converter.c:317
 msgid "It is not possible to detect the encoding automatically"
-msgstr "Neizdevās noteikt kodējumu automātiski"
+msgstr "Kodējumu nav iespējams noteikt automātiski"
 
 #: pluma/pluma-statusbar.c:67 pluma/pluma-statusbar.c:73
 msgid "OVR"
@@ -2091,26 +2196,26 @@ msgstr "  Rin %d, Kol %d"
 #, c-format
 msgid "There is a tab with errors"
 msgid_plural "There are %d tabs with errors"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Ir %d cilne ar kļūdām"
+msgstr[1] "Ir %d cilnes ar kļūdām"
+msgstr[2] "Ir %d ciļņu ar kļūdām"
 
 #: pluma/pluma-style-scheme-manager.c:213
 #, c-format
 msgid "Directory '%s' could not be created: g_mkdir_with_parents() failed: %s"
-msgstr "Mapi '%s' nevar izveidot: g_mkdir_with_parents() kļūda: %s"
+msgstr "Neizdevās izveidot mapi '%s': g_mkdir_with_parents() kļūda: %s"
 
 #. Translators: the first %s is a file name (e.g. test.txt) the second one
 #. is a directory (e.g. ssh://master.gnome.org/home/users/paolo)
 #: pluma/pluma-tab.c:684
 #, c-format
 msgid "Reverting %s from %s"
-msgstr "Atgriežu %s no %s"
+msgstr "Atgriež %s no %s"
 
 #: pluma/pluma-tab.c:691
 #, c-format
 msgid "Reverting %s"
-msgstr "Atgriežu %s"
+msgstr "Atgriež %s"
 
 #. Translators: the first %s is a file name (e.g. test.txt) the second one
 #. is a directory (e.g. ssh://master.gnome.org/home/users/paolo)
@@ -2129,7 +2234,7 @@ msgstr "Ielādē %s"
 #: pluma/pluma-tab.c:797
 #, c-format
 msgid "Saving %s to %s"
-msgstr "Saglabā %s uz %s"
+msgstr "Saglabā %s vietā %s"
 
 #: pluma/pluma-tab.c:804
 #, c-format
@@ -2143,17 +2248,17 @@ msgstr "TL"
 #: pluma/pluma-tab.c:1773
 #, c-format
 msgid "Error opening file %s"
-msgstr "Kļūda atverot failu %s"
+msgstr "Kļūda, atverot datni %s"
 
 #: pluma/pluma-tab.c:1778
 #, c-format
 msgid "Error reverting file %s"
-msgstr "Kļūda atkārtoti atverot failu %s"
+msgstr "Kļūda, atgriežot datni %s"
 
 #: pluma/pluma-tab.c:1783
 #, c-format
 msgid "Error saving file %s"
-msgstr "Kļūda saglabājot failu %s"
+msgstr "Kļūda, saglabājot datni %s"
 
 #: pluma/pluma-tab.c:1804
 msgid "Unicode (UTF-8)"
@@ -2177,7 +2282,7 @@ msgstr "Aizvērt dokumentu"
 
 #: pluma/pluma-ui.h:48
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: pluma/pluma-ui.h:49
 msgid "_Edit"
@@ -2209,11 +2314,11 @@ msgstr "Izveidot jaunu dokumentu"
 
 #: pluma/pluma-ui.h:59
 msgid "_Open..."
-msgstr "_Atvērt..."
+msgstr "At_vērt..."
 
 #: pluma/pluma-ui.h:60 pluma/pluma-window.c:1477
 msgid "Open a file"
-msgstr "Atvērt failu"
+msgstr "Atvērt datni"
 
 #: pluma/pluma-ui.h:63
 msgid "Pr_eferences"
@@ -2241,31 +2346,31 @@ msgstr "Par šo lietotni"
 
 #: pluma/pluma-ui.h:73
 msgid "_Leave Fullscreen"
-msgstr ""
+msgstr "_Iziet no pilnekrāna"
 
 #: pluma/pluma-ui.h:74
 msgid "Leave fullscreen mode"
-msgstr "Pamest pilnekrāna režīmu"
+msgstr "Iziet no pilnekrāna režīma"
 
 #: pluma/pluma-ui.h:82
 msgid "Save the current file"
-msgstr "Saglabāt pašreizējo failu"
+msgstr "Saglabāt pašreizējo datni"
 
 #: pluma/pluma-ui.h:83
 msgid "Save _As..."
-msgstr "S_aglabāt kā..."
+msgstr "Saglabāt _kā..."
 
 #: pluma/pluma-ui.h:84
 msgid "Save the current file with a different name"
-msgstr "Saglabāt pašreizējo failu ar citu nosaukumu"
+msgstr "Saglabāt pašreizējo datni ar citu nosaukumu"
 
 #: pluma/pluma-ui.h:86
 msgid "Revert to a saved version of the file"
-msgstr "Atgriezt faila saglabāto versiju"
+msgstr "Atgriezt datnes saglabāto versiju"
 
 #: pluma/pluma-ui.h:87
 msgid "Print Previe_w"
-msgstr "Drukas _priekšskatījums"
+msgstr "Drukāšanas _priekšskatījums"
 
 #: pluma/pluma-ui.h:88
 msgid "Print preview"
@@ -2277,7 +2382,7 @@ msgstr "_Drukāt..."
 
 #: pluma/pluma-ui.h:90
 msgid "Print the current page"
-msgstr "Drukāt pašreizējo failu"
+msgstr "Drukāt pašreizējo lappusi"
 
 #: pluma/pluma-ui.h:93
 msgid "_Undo"
@@ -2289,19 +2394,19 @@ msgstr "Atsaukt pēdējo darbību"
 
 #: pluma/pluma-ui.h:95
 msgid "_Redo"
-msgstr "_Pāratsaukt"
+msgstr "A_tkārtot"
 
 #: pluma/pluma-ui.h:96
 msgid "Redo the last undone action"
-msgstr "Atcelt atsaukto darbību"
+msgstr "Atkārtot pēdējo atsaukto darbību"
 
 #: pluma/pluma-ui.h:97
 msgid "Cu_t"
-msgstr "Izņe_mt"
+msgstr "_Izgriezt"
 
 #: pluma/pluma-ui.h:98
 msgid "Cut the selection"
-msgstr "Izgriezt izvēlēto"
+msgstr "Izgriezt atlasīto"
 
 #: pluma/pluma-ui.h:99
 msgid "_Copy"
@@ -2309,11 +2414,11 @@ msgstr "_Kopēt"
 
 #: pluma/pluma-ui.h:100
 msgid "Copy the selection"
-msgstr "Kopēt izvēlēto"
+msgstr "Kopēt atlasīto"
 
 #: pluma/pluma-ui.h:101
 msgid "_Paste"
-msgstr "_Izlikt"
+msgstr "Ie_līmēt"
 
 #: pluma/pluma-ui.h:102
 msgid "Paste the clipboard"
@@ -2322,7 +2427,7 @@ msgstr "Ielīmēt starpliktuves saturu"
 #: pluma/pluma-ui.h:103 plugins/filebrowser/pluma-file-browser-utils.c:183
 #: plugins/filebrowser/pluma-file-browser-widget.c:793
 msgid "_Delete"
-msgstr "_Izdzēst"
+msgstr "_Dzēst"
 
 #: pluma/pluma-ui.h:104
 msgid "Delete the selected text"
@@ -2330,7 +2435,7 @@ msgstr "Dzēst atlasīto tekstu"
 
 #: pluma/pluma-ui.h:105
 msgid "Select _All"
-msgstr "_Iezīmēt visu"
+msgstr "Atlasīt _visu"
 
 #: pluma/pluma-ui.h:106
 msgid "Select the entire document"
@@ -2338,43 +2443,43 @@ msgstr "Atlasīt visu dokumentu"
 
 #: pluma/pluma-ui.h:107
 msgid "C_hange Case"
-msgstr "M_ainīt reģistru"
+msgstr "_Mainīt reģistru"
 
 #: pluma/pluma-ui.h:108
 msgid "All _Upper Case"
-msgstr "Visi lielie b_utri"
+msgstr "_Lielie burti"
 
 #: pluma/pluma-ui.h:109
 msgid "Change selected text to upper case"
-msgstr "Pārvērst izvēlēto tekstu par lielajiem burtiem"
+msgstr "Pārveidot atlasīto tekstu lielajos burtos"
 
 #: pluma/pluma-ui.h:110
 msgid "All _Lower Case"
-msgstr "Visi _mazie burti"
+msgstr "_Mazie burti"
 
 #: pluma/pluma-ui.h:111
 msgid "Change selected text to lower case"
-msgstr "Pārvērst izvēlēto tekstu par mazajiem burtiem"
+msgstr "Pārveidot atlasīto tekstu mazajos burtos"
 
 #: pluma/pluma-ui.h:112
 msgid "_Invert Case"
-msgstr "_Pārslēgt reģistru"
+msgstr "_Apgriezt reģistru"
 
 #: pluma/pluma-ui.h:113
 msgid "Invert the case of selected text"
-msgstr "Pārslēgt izvēlētā teksta burtu reģistru uz pretējo"
+msgstr "Apgriezt atlasītā teksta burtu reģistru"
 
 #: pluma/pluma-ui.h:114
 msgid "_Title Case"
-msgstr "Virsraks_ta reģistrs"
+msgstr "_Virsraksta reģistrs"
 
 #: pluma/pluma-ui.h:115
 msgid "Capitalize the first letter of each selected word"
-msgstr "Pārveidot par lielo katra izvēlētā vārda pirmo burtu"
+msgstr "Pārveidot katra atlasītā vārda pirmo burtu par lielo"
 
 #: pluma/pluma-ui.h:118
 msgid "_Highlight Mode"
-msgstr "_Iekrāsošanas veids"
+msgstr "_Izcelšanas režīms"
 
 #: pluma/pluma-ui.h:121
 msgid "_Find..."
@@ -2382,7 +2487,7 @@ msgstr "_Meklēt..."
 
 #: pluma/pluma-ui.h:122
 msgid "Search for text"
-msgstr "Meklēt sekojošu tekstu"
+msgstr "Meklēt tekstu"
 
 #: pluma/pluma-ui.h:123
 msgid "Find Ne_xt"
@@ -2390,7 +2495,7 @@ msgstr "Meklēt _nākamo"
 
 #: pluma/pluma-ui.h:124
 msgid "Search forwards for the same text"
-msgstr "Meklēt vēlreiz to pašu virkni"
+msgstr "Meklēt to pašu tekstu uz priekšu"
 
 #: pluma/pluma-ui.h:125
 msgid "Find Pre_vious"
@@ -2398,35 +2503,35 @@ msgstr "Meklēt ie_priekšējo"
 
 #: pluma/pluma-ui.h:126
 msgid "Search backwards for the same text"
-msgstr "Meklēt šo pašu virkni atpakaļgaitā"
+msgstr "Meklēt to pašu tekstu atpakaļ"
 
 #: pluma/pluma-ui.h:127
 msgid "_Replace..."
-msgstr "_Aizvietot..."
+msgstr "_Aizstāt..."
 
 #: pluma/pluma-ui.h:128
 msgid "Search for and replace text"
-msgstr "Meklēt un aizvietot virkni"
+msgstr "Meklēt un aizstāt tekstu"
 
 #: pluma/pluma-ui.h:129
 msgid "_Clear Highlight"
-msgstr "At_celt iekrāsošanu"
+msgstr "N_otīrīt izcēlumu"
 
 #: pluma/pluma-ui.h:130
 msgid "Clear highlighting of search matches"
-msgstr "Atcelt atrasto rezultātu iekrāsošanu"
+msgstr "Notīrīt meklēšanas atbilstību izcēlumu"
 
 #: pluma/pluma-ui.h:131
 msgid "Go to _Line..."
-msgstr "Iet uz _rindu..."
+msgstr "Pāriet uz _rindu..."
 
 #: pluma/pluma-ui.h:132
 msgid "Go to a specific line"
-msgstr "Pāriet uz konkrētu rindiņu"
+msgstr "Pāriet uz noteiktu rindu"
 
 #: pluma/pluma-ui.h:133
 msgid "_Incremental Search..."
-msgstr "_Ātrā meklēšana..."
+msgstr "_Inkrementālā meklēšana..."
 
 #: pluma/pluma-ui.h:134
 msgid "Incrementally search for text"
@@ -2434,11 +2539,11 @@ msgstr "Meklēt tekstu inkrementāli"
 
 #: pluma/pluma-ui.h:137
 msgid "_Save All"
-msgstr "_Saglabāt visu"
+msgstr "_Saglabāt visus"
 
 #: pluma/pluma-ui.h:138
 msgid "Save all open files"
-msgstr "Saglabāt visus atvērtos failus"
+msgstr "Saglabāt visas atvērtās datnes"
 
 #: pluma/pluma-ui.h:139
 msgid "_Close All"
@@ -2446,7 +2551,7 @@ msgstr "_Aizvērt visus"
 
 #: pluma/pluma-ui.h:140
 msgid "Close all open files"
-msgstr "Aizvērt visus atvērtos failus"
+msgstr "Aizvērt visas atvērtās datnes"
 
 #: pluma/pluma-ui.h:141
 msgid "_Previous Document"
@@ -2454,7 +2559,7 @@ msgstr "Ie_priekšējais dokuments"
 
 #: pluma/pluma-ui.h:142
 msgid "Activate previous document"
-msgstr "Aktivēt iepriekšējo dokumentu"
+msgstr "Aktivizēt iepriekšējo dokumentu"
 
 #: pluma/pluma-ui.h:143
 msgid "_Next Document"
@@ -2462,11 +2567,11 @@ msgstr "_Nākamais dokuments"
 
 #: pluma/pluma-ui.h:144
 msgid "Activate next document"
-msgstr "Aktivēt nākamo dokumentu"
+msgstr "Aktivizēt nākamo dokumentu"
 
 #: pluma/pluma-ui.h:145
 msgid "_Move to New Window"
-msgstr "_Pārvietot uz jaunu logu"
+msgstr "Pārvietot uz jaunu _logu"
 
 #: pluma/pluma-ui.h:146
 msgid "Move the current document to a new window"
@@ -2474,7 +2579,7 @@ msgstr "Pārvietot pašreizējo dokumentu uz jaunu logu"
 
 #: pluma/pluma-ui.h:153
 msgid "Close the current file"
-msgstr "Saglabāt pašreizējo failu"
+msgstr "Aizvērt pašreizējo datni"
 
 #: pluma/pluma-ui.h:159
 msgid "_Quit"
@@ -2498,23 +2603,23 @@ msgstr "_Statusa josla"
 
 #: pluma/pluma-ui.h:169
 msgid "Show or hide the statusbar in the current window"
-msgstr "Parādīt vai paslēpt pašreizējā logā statusa joslas"
+msgstr "Rādīt vai paslēpt statusa joslu pašreizējā logā"
 
 #: pluma/pluma-ui.h:171
 msgid "_Fullscreen"
-msgstr "Pilne_krāna"
+msgstr "Pilne_krāns"
 
 #: pluma/pluma-ui.h:172
 msgid "Edit text in fullscreen"
-msgstr "Rediģēt tekstu pa visu ekrānu"
+msgstr "Rediģēt tekstu pilnekrāna režīmā"
 
 #: pluma/pluma-ui.h:179
 msgid "Side _Pane"
-msgstr "Sānu _panelis"
+msgstr "Sā_nu rūts"
 
 #: pluma/pluma-ui.h:180
 msgid "Show or hide the side pane in the current window"
-msgstr "Rādīt vai paslēpt pašreizējā logā rīkjoslas"
+msgstr "Rādīt vai paslēpt sānu rūti pašreizējā logā"
 
 #: pluma/pluma-ui.h:182
 msgid "_Bottom Pane"
@@ -2522,7 +2627,7 @@ msgstr "_Apakšējais panelis"
 
 #: pluma/pluma-ui.h:183
 msgid "Show or hide the bottom pane in the current window"
-msgstr "Rādīt vai paslēpt pašreizējā loga apakšējo paneli"
+msgstr "Rādīt vai paslēpt apakšējo paneli pašreizējā logā"
 
 #: pluma/pluma-utils.c:1079
 msgid "Please check your installation."
@@ -2531,49 +2636,51 @@ msgstr "Lūdzu, pārbaudiet savu instalāciju."
 #: pluma/pluma-utils.c:1152
 #, c-format
 msgid "Unable to open UI file %s. Error: %s"
-msgstr "Nevar atvērt UI failu %s. Kļūda: %s"
+msgstr "Neizdevās atvērt UI datni %s. Kļūda: %s"
 
 #: pluma/pluma-utils.c:1172
 #, c-format
 msgid "Unable to find the object '%s' inside file %s."
-msgstr "Nevar atrast objektu '%s' failā %s."
+msgstr "Neizdevās atrast objektu '%s' datnē %s."
 
 #. Translators: '/ on <remote-share>'
 #: pluma/pluma-utils.c:1332
 #, c-format
 msgid "/ on %s"
-msgstr "/ uz %s"
+msgstr "/ vietā %s"
 
 #: pluma/pluma-view.c:1525
 msgid "_Wrap Around"
-msgstr "Apliekt"
+msgstr "Meklēt _cikliski"
 
 #: pluma/pluma-view.c:1535
 msgid "Match _Entire Word Only"
-msgstr "Atlasīt tikai v_eselus vārdus"
+msgstr "Tikai v_eseli vārdi"
 
 #: pluma/pluma-view.c:1545
 msgid "_Match Case"
-msgstr "Precīzs _meklējums"
+msgstr "Re_ģistrjutīgi"
 
 #: pluma/pluma-view.c:1555
 msgid ""
 "_Parse escape sequences (e.g. \n"
 ")"
 msgstr ""
+"_Interpretēt atsoļa secības (piem., \n"
+")"
 
 #: pluma/pluma-view.c:1669
 msgid "String you want to search for"
-msgstr "Simbolu virkne kuru vēlaties meklēt"
+msgstr "Virkne, ko vēlaties meklēt"
 
 #: pluma/pluma-view.c:1678
 msgid "Line you want to move the cursor to"
-msgstr "Rindiņa uz kuru vēlaties pārcelt kursoru"
+msgstr "Rinda, uz kuru vēlaties pārvietot kursoru"
 
 #: pluma/pluma-window.c:1036
 #, c-format
 msgid "Use %s highlight mode"
-msgstr "Lietot %s iekrāsošanas veidu"
+msgstr "Lietot izcelšanas režīmu %s"
 
 #. Translators: "Plain Text" means that no highlight mode is selected in the
 #. * "View->Highlight Mode" submenu and so syntax highlighting is disabled
@@ -2587,7 +2694,7 @@ msgstr "Vienkāršs teksts"
 
 #: pluma/pluma-window.c:1094
 msgid "Disable syntax highlighting"
-msgstr "Atslēgt sintakses iekrāsošanu"
+msgstr "Atspējot sintakses izcelšanu"
 
 #. Translators: %s is a URI
 #: pluma/pluma-window.c:1374
@@ -2597,7 +2704,7 @@ msgstr "Atvērt '%s'"
 
 #: pluma/pluma-window.c:1483
 msgid "Open a recently used file"
-msgstr "Atvērt nesen lietotu failu"
+msgstr "Atvērt nesen lietotu datni"
 
 #: pluma/pluma-window.c:1489
 msgid "Open"
@@ -2628,23 +2735,23 @@ msgstr "Tabulācijas platums"
 #: plugins/docinfo/docinfo.plugin.desktop.in.in:5
 #: plugins/docinfo/docinfo.ui:19
 msgid "Document Statistics"
-msgstr "Dokumenta Statistika"
+msgstr "Dokumenta statistika"
 
 #: plugins/docinfo/docinfo.plugin.desktop.in.in:6
 msgid ""
 "Analyzes the current document and reports the number of words, lines, "
 "characters and non-space characters in it."
 msgstr ""
-"Analizē tekošo dokumentu un nosaka vārdu, rindiņu, rakstzīmju un neatstarpju"
-" skaitu tajā."
+"Analizē pašreizējo dokumentu un ziņo tajā esošo vārdu, rindu, rakstzīmju un "
+"rakstzīmju bez atstarpēm skaitu."
 
 #: plugins/docinfo/docinfo.ui:51
 msgid "_Update"
-msgstr "_Atjaunināt"
+msgstr "Atja_unināt"
 
 #: plugins/docinfo/docinfo.ui:84
 msgid "File Name"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: plugins/docinfo/docinfo.ui:106 plugins/time/pluma-time-dialog.ui:166
 #: plugins/time/pluma-time-setup-dialog.ui:125
@@ -2682,7 +2789,7 @@ msgstr "Atlase"
 
 #: plugins/docinfo/pluma-docinfo-plugin.c:441
 msgid "_Document Statistics"
-msgstr "_Dokumenta Statistika"
+msgstr "_Dokumenta statistika"
 
 #: plugins/docinfo/pluma-docinfo-plugin.c:443
 msgid "Get statistical information on the current document"
@@ -2719,11 +2826,11 @@ msgstr "Komandrindas izvade"
 #: plugins/externaltools/tools/capture.py:97
 #, python-format
 msgid "Could not execute command: %s"
-msgstr "Izpildīt komandu: %s"
+msgstr "Neizdevās izpildīt komandu: %s"
 
 #: plugins/externaltools/tools/functions.py:156
 msgid "You must be inside a word to run this command"
-msgstr "Jums jābūt vārda ietvaros, lai darbinātu šo komandu"
+msgstr "Lai izpildītu šo komandu, kursoram jābūt vārda iekšpusē"
 
 #: plugins/externaltools/tools/functions.py:262
 msgid "Running tool:"
@@ -2731,11 +2838,11 @@ msgstr "Darbojas rīks:"
 
 #: plugins/externaltools/tools/functions.py:286
 msgid "Done."
-msgstr "Pabeigts."
+msgstr "Gatavs."
 
 #: plugins/externaltools/tools/functions.py:288
 msgid "Exited"
-msgstr "Izgāja"
+msgstr "Beidza darbu"
 
 #: plugins/externaltools/tools/manager.py:107
 msgid "All languages"
@@ -2755,15 +2862,15 @@ msgstr "Jauns rīks"
 #: plugins/externaltools/tools/manager.py:660
 #, python-format
 msgid "This accelerator is already bound to %s"
-msgstr "Paātrinātājs jau ir piesaistīts %s"
+msgstr "Šī saīsne jau ir piesaistīta darbībai %s"
 
 #: plugins/externaltools/tools/manager.py:711
 msgid "Type a new accelerator, or press Backspace to clear"
-msgstr "Ieraksti jaunu paātrinātāju vai nospied atpakaļatkāpi, lai attīrītu"
+msgstr "Ievadiet jaunu saīsni vai nospiediet Backspace, lai to notīrītu"
 
 #: plugins/externaltools/tools/manager.py:713
 msgid "Type a new accelerator"
-msgstr "Ieraksti jaunu paātrinātāju"
+msgstr "Ievadiet jaunu saīsni"
 
 #: plugins/externaltools/tools/outputpanel.py:103
 msgid "Stopped."
@@ -2776,19 +2883,19 @@ msgstr "Visi dokumenti"
 
 #: plugins/externaltools/tools/tools.ui:21
 msgid "All documents except untitled ones"
-msgstr "Visi dokumenti izņemot nenosauktos"
+msgstr "Visi dokumenti, izņemot nenosauktos"
 
 #: plugins/externaltools/tools/tools.ui:25
 msgid "Local files only"
-msgstr "Tikai lokālos failus"
+msgstr "Tikai lokālās datnes"
 
 #: plugins/externaltools/tools/tools.ui:29
 msgid "Remote files only"
-msgstr "Tikai attālinātos failus"
+msgstr "Tikai attālinātās datnes"
 
 #: plugins/externaltools/tools/tools.ui:33
 msgid "Untitled documents only"
-msgstr "Tikai nenosauktos dokumentus"
+msgstr "Tikai nenosauktie dokumenti"
 
 #: plugins/externaltools/tools/tools.ui:47
 #: plugins/externaltools/tools/tools.ui:81
@@ -2803,15 +2910,15 @@ msgstr "Pašreizējais dokuments"
 
 #: plugins/externaltools/tools/tools.ui:55
 msgid "Current selection"
-msgstr "Pašreizējai atlasei"
+msgstr "Pašreizējā atlase"
 
 #: plugins/externaltools/tools/tools.ui:59
 msgid "Current selection (default to document)"
-msgstr "Pašreizējai atlasei (noklusētā dokumentam)"
+msgstr "Pašreizējā atlase (noklusējumā — dokuments)"
 
 #: plugins/externaltools/tools/tools.ui:63
 msgid "Current line"
-msgstr "Pašreizējā rindiņa"
+msgstr "Pašreizējā rinda"
 
 #: plugins/externaltools/tools/tools.ui:67
 msgid "Current word"
@@ -2819,11 +2926,11 @@ msgstr "Pašreizējais vārds"
 
 #: plugins/externaltools/tools/tools.ui:85
 msgid "Display in bottom pane"
-msgstr "Rādīt apakšējā joslā"
+msgstr "Rādīt apakšējā panelī"
 
 #: plugins/externaltools/tools/tools.ui:89
 msgid "Create new document"
-msgstr "Izveido jaunu dokumentu"
+msgstr "Izveidot jaunu dokumentu"
 
 #: plugins/externaltools/tools/tools.ui:93
 msgid "Append to current document"
@@ -2831,11 +2938,11 @@ msgstr "Pievienot pašreizējajam dokumentam"
 
 #: plugins/externaltools/tools/tools.ui:97
 msgid "Replace current document"
-msgstr "Aizvietot pašreizējo dokumentu"
+msgstr "Aizstāt pašreizējo dokumentu"
 
 #: plugins/externaltools/tools/tools.ui:101
 msgid "Replace current selection"
-msgstr "Aizvietot pašreiz atlasīto"
+msgstr "Aizstāt pašreizējo atlasi"
 
 #: plugins/externaltools/tools/tools.ui:105
 msgid "Insert at cursor position"
@@ -2855,7 +2962,7 @@ msgstr "Pielietoj_amība:"
 
 #: plugins/externaltools/tools/tools.ui:368
 msgid "_Output:"
-msgstr "_Izvade:"
+msgstr "Iz_vade:"
 
 #: plugins/externaltools/tools/tools.ui:381
 msgid "_Input:"
@@ -2867,7 +2974,7 @@ msgstr "_Saglabāt:"
 
 #: plugins/externaltools/tools/tools.ui:407
 msgid "_Shortcut Key:"
-msgstr "Ī_sinājuma taustiņš:"
+msgstr "_Saīsne:"
 
 #: plugins/externaltools/tools/tools.ui:572
 #: plugins/snippets/snippets/snippets.ui:308
@@ -2876,7 +2983,7 @@ msgstr "R_ediģēt:"
 
 #: plugins/externaltools/data/build.desktop.in:3
 msgid "Build"
-msgstr "Būvējums"
+msgstr "Būvēt"
 
 #: plugins/externaltools/data/build.desktop.in:4
 msgid "Run \"make\" in the document directory"
@@ -2892,11 +2999,11 @@ msgstr "Atvērt termināli dokumenta atrašanās vietā"
 
 #: plugins/externaltools/data/remove-trailing-spaces.desktop.in:3
 msgid "Remove trailing spaces"
-msgstr "Izņemt atstarpes no beigām"
+msgstr "Noņemt beigu atstarpes"
 
 #: plugins/externaltools/data/remove-trailing-spaces.desktop.in:4
 msgid "Remove useless trailing spaces in your file"
-msgstr "Izņem nevajadzīgās atstarpes jūsu failā"
+msgstr "Noņemt datnē nevajadzīgās beigu atstarpes"
 
 #: plugins/externaltools/data/run-command.desktop.in:3
 msgid "Run command"
@@ -2904,7 +3011,7 @@ msgstr "Palaist komandu"
 
 #: plugins/externaltools/data/run-command.desktop.in:4
 msgid "Execute a custom command and put its output in a new document"
-msgstr "Izpildīt lietotāja komandu un tās izvadu noglabāt jaunā failā"
+msgstr "Izpildīt pielāgotu komandu un ievietot tās izvadi jaunā dokumentā"
 
 #: plugins/externaltools/data/search-recursive.desktop.in:3
 msgid "Search"
@@ -2912,19 +3019,19 @@ msgstr "Meklēt"
 
 #: plugins/externaltools/data/switch-c.desktop.in:3
 msgid "Switch onto a file .c and .h"
-msgstr ""
+msgstr "Pārslēgties starp .c un .h datni"
 
 #: plugins/filebrowser/filebrowser.plugin.desktop.in.in:6
 msgid "File Browser Pane"
-msgstr "Failu pārlūka panelis"
+msgstr "Datņu pārlūka rūts"
 
 #: plugins/filebrowser/filebrowser.plugin.desktop.in.in:7
 msgid "Easy file access from the side pane"
-msgstr "Viegla piekļuve failiem no sānu paneļa"
+msgstr "Ērta piekļuve datnēm no sānu rūts"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:6
 msgid "Set Location to First Document"
-msgstr "Iestatīt pirmā dokumenta atrašanās vietu"
+msgstr "Iestatīt atrašanās vietu uz pirmo dokumentu"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:7
 msgid ""
@@ -2933,13 +3040,13 @@ msgid ""
 "generally applies to opening a document from the command line or opening it "
 "with Caja, etc.)"
 msgstr ""
-"Ja PATIESS, failu pārlūka spraudnis pārlūkos pirmā atvērtā dokumenta mapi, "
-"ja līdz tam failu pārlūks vēl nebūs ticis izmantots. (Tādējādi šis principā "
-"attiecas uz failu atvēršanu no komandrindas vai Caja)."
+"Ja TRUE, datņu pārlūka spraudnis rādīs pirmā atvērtā dokumenta mapi, ja "
+"datņu pārlūks vēl nav lietots. (Tas parasti attiecas uz dokumenta atvēršanu "
+"no komandrindas, ar Caja u. c.)"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:11
 msgid "File Browser Filter Mode"
-msgstr "Failu pārlūka filtrēšanas režīms"
+msgstr "Datņu pārlūka filtrēšanas režīms"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:12
 msgid ""
@@ -2948,22 +3055,21 @@ msgid ""
 "(filter binary files) and hidden_and_binary (filter both hidden and binary "
 "files)."
 msgstr ""
-"Šī vērtība nosaka kādi faili tiks atlasīti failu pārlūkā. Pieļaujamās "
-"vērtības: none (nefiltrē neko), hidden (filtrē slēptos failus), binary "
-"(filtrē bināros failus), and hidden_and_binary (filtrē gan slēptos gan "
-"bināros failus)."
+"Šī vērtība nosaka, kādas datnes tiek izfiltrētas datņu pārlūkā. Derīgās "
+"vērtības: none (nefiltrēt neko), hidden (filtrēt slēptās datnes), binary "
+"(filtrēt binārās datnes) un hidden_and_binary (filtrēt gan slēptos, gan "
+"binārās datnes)."
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:16
 msgid "File Browser Filter Pattern"
-msgstr "Failu pārlūka filtrēšanas šablons"
+msgstr "Datņu pārlūka filtrēšanas šablons"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:17
 msgid ""
 "The filter pattern to filter the file browser with. This filter works on top"
 " of the filter_mode."
 msgstr ""
-"Filtrēšanas šablons, ko izmantot failu pārlūkā. Šis filtrs darbojas pāri "
-"filter_mode."
+"Filtrēšanas šablons datņu pārlūkam. Šis filtrs darbojas papildus filter_mode."
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:24
 msgid "Open With Tree View"
@@ -2974,23 +3080,23 @@ msgid ""
 "Open the tree view when the file browser plugin gets loaded instead of the "
 "bookmarks view"
 msgstr ""
-"Ielādējot failu pārlūka spraudni atvērt koka skatu nevis grāmatzīmju skatu"
+"Ielādējot datņu pārlūka spraudni, atvērt koka skatu, nevis grāmatzīmju skatu"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:29
 msgid "File Browser Root Directory"
-msgstr "Failu pārlūka saknes direktorija"
+msgstr "Datņu pārlūka saknes mape"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:30
 msgid ""
 "The file browser root directory to use when loading the file browser plugin "
 "and onload/tree_view is TRUE."
 msgstr ""
-"Failu pārlūka saknes direktorija, kas tiks izmantota ielādējot failu pārluka"
-" spraudni, ja onload/tree_view ir TRUE."
+"Datņu pārlūka saknes mape, ko izmantot, ielādējot datņu pārlūka spraudni, ja "
+"onload/tree_view ir TRUE."
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:34
 msgid "File Browser Virtual Root Directory"
-msgstr "Failu pārlūka virtuālā saknes direktorija"
+msgstr "Datņu pārlūka virtuālā saknes mape"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:35
 msgid ""
@@ -2998,29 +3104,29 @@ msgid ""
 " plugin when onload/tree_view is TRUE. The virtual root must always be below"
 " the actual root."
 msgstr ""
-"Failu pārlūka virtuālā saknes direktorija, kas tiks izmantota ielādējot "
-"failu pārluka spraudni, ja onload/tree_view ir TRUE. Virtuālajai saknes "
-"direktorijai vinmēr jābūt zem īstās."
+"Datņu pārlūka virtuālā saknes mape, ko izmantot, ielādējot datņu pārlūka "
+"spraudni, ja onload/tree_view ir TRUE. Virtuālajai saknei vienmēr jābūt zem "
+"faktiskās saknes."
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:39
 msgid "Enable Restore of Remote Locations"
-msgstr "Aktivizēt attālināto atrašanās vietu atjaunošanu"
+msgstr "Iespējot attālināto atrašanās vietu atjaunošanu"
 
 #: plugins/filebrowser/org.mate.pluma.plugins.filebrowser.gschema.xml.in:40
 msgid "Sets whether to enable restoring of remote locations."
-msgstr "Iestata vai vajadzētu atjaunot attālinātās atrašanās vietas."
+msgstr "Nosaka, vai iespējot attālināto atrašanās vietu atjaunošanu."
 
 #: plugins/filebrowser/pluma-file-bookmarks-store.c:239
 msgid "File System"
-msgstr "Failu sistēma"
+msgstr "Failsistēma"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:589
 msgid "_Set root to active document"
-msgstr "Uz_stādīt sakni uz aktīvo dokumentu"
+msgstr "Ie_statīt sakni uz aktīvo dokumentu"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:591
 msgid "Set the root to the active document location"
-msgstr "Iestata sakni uz aktīvā dokumenta atrašanās vietu"
+msgstr "Iestatīt sakni uz aktīvā dokumenta atrašanās vietu"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:596
 msgid "_Open terminal here"
@@ -3028,73 +3134,73 @@ msgstr "_Atvērt termināli šeit"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:598
 msgid "Open a terminal at the currently opened directory"
-msgstr "Atvērt termināli pašreiz atvērtajā direktorijā"
+msgstr "Atvērt termināli pašreiz atvērtajā mapē"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:741
 msgid "File Browser"
-msgstr "Failu Pārlūks"
+msgstr "Datņu pārlūks"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:889
 msgid "An error occurred while creating a new directory"
-msgstr "Izveidojot jaunu mapi radusies kļūda"
+msgstr "Veidojot jaunu mapi, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:892
 msgid "An error occurred while creating a new file"
-msgstr "Izveidojot jaunu failu radusies kļūda"
+msgstr "Veidojot jaunu datni, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:897
 msgid "An error occurred while renaming a file or directory"
-msgstr "Pārsaucot failu vai mapi radusies kļūda"
+msgstr "Pārdēvējot datni vai mapi, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:902
 msgid "An error occurred while deleting a file or directory"
-msgstr "Dzēšot failu vai mapi radusies kļūda"
+msgstr "Dzēšot datni vai mapi, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:907
 msgid "An error occurred while opening a directory in the file manager"
-msgstr "Atverot mapi failu pārlūkā radusies kļūda"
+msgstr "Atverot mapi datņu pārvaldniekā, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:911
 msgid "An error occurred while setting a root directory"
-msgstr "Iestatot saknes mapi radusies kļūda"
+msgstr "Iestatot saknes mapi, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:915
 msgid "An error occurred while loading a directory"
-msgstr "Ielādējot mapi radusies kļūda"
+msgstr "Ielādējot mapi, radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:918
 msgid "An error occurred"
-msgstr "Radusies kļūda"
+msgstr "Radās kļūda"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1145
 msgid ""
 "Cannot move file to trash, do you\n"
 "want to delete permanently?"
 msgstr ""
-"Nevar pārvietot failu uz miskasti, vai\n"
-"vēlaties to neatgriezenski dzēst?"
+"Neizdevās pārvietot datni uz atkritni. Vai\n"
+"vēlaties to neatgriezeniski dzēst?"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1149
 #, c-format
 msgid "The file \"%s\" cannot be moved to the trash."
-msgstr "Failu \"%s\" nevar pārvietot uz miskasti."
+msgstr "Datni \"%s\" nevar pārvietot uz atkritni."
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1152
 msgid "The selected files cannot be moved to the trash."
-msgstr "Izvēlēto failu nevar pārvietot uz miskasti."
+msgstr "Atlasītās datnes nevar pārvietot uz atkritni."
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1180
 #, c-format
 msgid "Are you sure you want to permanently delete \"%s\"?"
-msgstr "Vai tiešām vēlaties neatgriezeniski izdzēst \"%s\"?"
+msgstr "Vai tiešām vēlaties neatgriezeniski dzēst \"%s\"?"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1183
 msgid "Are you sure you want to permanently delete the selected files?"
-msgstr "Vai tiešām vēlaties neatgriezeniski dzēst izvēlētos failus?"
+msgstr "Vai tiešām vēlaties neatgriezeniski dzēst atlasītās datnes?"
 
 #: plugins/filebrowser/pluma-file-browser-plugin.c:1186
 msgid "If you delete an item, it is permanently lost."
-msgstr "Ja izdzēsīsiet šo vienību, tā tiks neatgriezeniski zaudēta."
+msgstr "Ja dzēsīsiet vienumu, tas tiks neatgriezeniski zaudēts."
 
 #: plugins/filebrowser/pluma-file-browser-store.c:1655
 msgid "(Empty)"
@@ -3105,36 +3211,36 @@ msgid ""
 "The renamed file is currently filtered out. You need to adjust your filter "
 "settings to make the file visible"
 msgstr ""
-"Jaunais fails šobrīd ir izfiltrēts. Lai padarītu to redzamu, jums "
-"jāpiekoriģē filtra iestatījumi"
+"Pārdēvētā datne pašlaik ir izfiltrēta. Lai datne būtu redzama, jāpielāgo "
+"filtra iestatījumi"
 
 #. Translators: This is the default name of new files created by the file
 #. browser pane.
 #: plugins/filebrowser/pluma-file-browser-store.c:3466
 msgid "file"
-msgstr "fails"
+msgstr "datne"
 
 #: plugins/filebrowser/pluma-file-browser-store.c:3490
 msgid ""
 "The new file is currently filtered out. You need to adjust your filter "
 "settings to make the file visible"
 msgstr ""
-"Jaunais fails šobrīd ir atfiltrēts. Lai padarītu to redzamu, jums "
-"jāpiekoriģē filtra iestatījumi"
+"Jaunā datne pašlaik ir izfiltrēta. Lai datne būtu redzama, jāpielāgo filtra "
+"iestatījumi"
 
 #. Translators: This is the default name of new directories created by the
 #. file browser pane.
 #: plugins/filebrowser/pluma-file-browser-store.c:3519
 msgid "directory"
-msgstr "direktorija"
+msgstr "mape"
 
 #: plugins/filebrowser/pluma-file-browser-store.c:3539
 msgid ""
 "The new directory is currently filtered out. You need to adjust your filter "
 "settings to make the directory visible"
 msgstr ""
-"Jaunā direktorija šobrīd ir izfiltrēta. Lai padarītu to redzamu, jums "
-"jāpiekoriģē filtra iestatījumi"
+"Jaunā mape pašlaik ir izfiltrēta. Lai mape būtu redzama, jāpielāgo filtra "
+"iestatījumi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:704
 msgid "Bookmarks"
@@ -3146,19 +3252,19 @@ msgstr "_Filtrs"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:790
 msgid "_Move to Trash"
-msgstr "Pārvietot uz _miskasti"
+msgstr "Pārvietot uz _atkritni"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:791
 msgid "Move selected file or folder to trash"
-msgstr "Pārvietot izvēlēto failu vai mapi uz miskasti"
+msgstr "Pārvietot atlasīto datni vai mapi uz atkritni"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:794
 msgid "Delete selected file or folder"
-msgstr "Dzēst izvēlēto failu vai mapi"
+msgstr "Dzēst atlasīto datni vai mapi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:801
 msgid "Open selected file"
-msgstr "Atvērt izvēlēto failu"
+msgstr "Atvērt atlasīto datni"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:807
 msgid "Up"
@@ -3166,7 +3272,7 @@ msgstr "Augšup"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:808
 msgid "Open the parent folder"
-msgstr "Atvērt augstāka līmeņa mapi"
+msgstr "Atvērt vecākmapi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:813
 msgid "_New Folder"
@@ -3178,19 +3284,19 @@ msgstr "Pievienot jaunu tukšu mapi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:816
 msgid "New F_ile"
-msgstr "Jauns fa_ils"
+msgstr "Jauna da_tne"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:817
 msgid "Add new empty file"
-msgstr "Pievienot jaunu tukšu failu"
+msgstr "Pievienot jaunu tukšu datni"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:822
 msgid "_Rename"
-msgstr "_Pārsaukt"
+msgstr "_Pārdēvēt"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:823
 msgid "Rename selected file or folder"
-msgstr "Pārsaukt izvēlēto failu vai mapi"
+msgstr "Pārdēvēt atlasīto datni vai mapi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:829
 msgid "_Previous Location"
@@ -3198,7 +3304,7 @@ msgstr "Ie_priekšējā vieta"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:831
 msgid "Go to the previous visited location"
-msgstr "Doties uz iepriekš apmeklēto vietu"
+msgstr "Pāriet uz iepriekš apmeklēto vietu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:833
 msgid "_Next Location"
@@ -3206,25 +3312,25 @@ msgstr "_Nākamā vieta"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:834
 msgid "Go to the next visited location"
-msgstr "Doties uz nākamo apmeklēto vietu"
+msgstr "Pāriet uz nākamo apmeklēto vietu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:835
 msgid "Re_fresh View"
-msgstr "Atjaunināt skatu"
+msgstr "Atsvaidzinā_t skatu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:836
 msgid "Refresh the view"
-msgstr "Atjaunināt skatu"
+msgstr "Atsvaidzināt skatu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:837
 #: plugins/filebrowser/pluma-file-browser-widget.c:855
 msgid "_View Folder"
-msgstr "_Aplūkot mapi"
+msgstr "_Skatīt mapi"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:838
 #: plugins/filebrowser/pluma-file-browser-widget.c:856
 msgid "View folder in file manager"
-msgstr "Aplūkot mapi failu pārlūkā"
+msgstr "Skatīt mapi datņu pārvaldniekā"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:845
 msgid "Show _Hidden"
@@ -3232,7 +3338,7 @@ msgstr "Rādīt s_lēptos"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:846
 msgid "Show hidden files and folders"
-msgstr "Rādīt slēptos failus un mapes"
+msgstr "Rādīt slēptās datnes un mapes"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:848
 msgid "Show _Binary"
@@ -3240,7 +3346,7 @@ msgstr "Rādīt _bināros"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:849
 msgid "Show binary files"
-msgstr "Rādīt bināros failus"
+msgstr "Rādīt binārās datnes"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:982
 #: plugins/filebrowser/pluma-file-browser-widget.c:995
@@ -3250,12 +3356,12 @@ msgstr "Iepriekšējā vieta"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:988
 msgid "Go to previous location"
-msgstr "Iet uz iepriekšējo vietu"
+msgstr "Pāriet uz iepriekšējo vietu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:990
 #: plugins/filebrowser/pluma-file-browser-widget.c:1016
 msgid "Go to a previously opened location"
-msgstr "Iet uz iepriekšējo atvērto vietu"
+msgstr "Pāriet uz iepriekš atvērtu vietu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:1008
 msgid "Next location"
@@ -3263,26 +3369,26 @@ msgstr "Nākamā vieta"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:1014
 msgid "Go to next location"
-msgstr "Iet uz nākamo vietu"
+msgstr "Pāriet uz nākamo vietu"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:1226
 msgid "_Match Filename"
-msgstr "_Meklēt faila nosaukumu"
+msgstr "Filtrēt pēc datnes _nosaukuma"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:2141
 #, c-format
 msgid "No mount object for mounted volume: %s"
-msgstr "Piemontētajam sējumam nav montēšanas objekta: %s"
+msgstr "Montētajam sējumam nav montēšanas objekta: %s"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:2220
 #, c-format
 msgid "Could not open media: %s"
-msgstr "Nevar atvērt datu nesēju: %s"
+msgstr "Neizdevās atvērt datu nesēju: %s"
 
 #: plugins/filebrowser/pluma-file-browser-widget.c:2267
 #, c-format
 msgid "Could not mount volume: %s"
-msgstr "Nevar pieontēt sējumu: %s"
+msgstr "Neizdevās montēt sējumu: %s"
 
 #: plugins/modelines/modelines.plugin.desktop.in.in:5
 msgid "Modelines"
@@ -3290,7 +3396,7 @@ msgstr "Modelines"
 
 #: plugins/modelines/modelines.plugin.desktop.in.in:6
 msgid "Emacs, Kate and Vim-style modelines support for pluma."
-msgstr "Emacs, Kate un Vim-stila modeline atbalsts plumaam."
+msgstr "Emacs, Kate un Vim stila modeline atbalsts pluma."
 
 #: plugins/pythonconsole/pythonconsole.plugin.desktop.in.in:6
 #: plugins/pythonconsole/pythonconsole/__init__.py:54
@@ -3299,7 +3405,7 @@ msgstr "Python konsole"
 
 #: plugins/pythonconsole/pythonconsole.plugin.desktop.in.in:7
 msgid "Interactive Python console standing in the bottom panel"
-msgstr "Interaktīvā Python konsole, kas atrodas apakšējā panelī"
+msgstr "Interaktīva Python konsole apakšējā panelī"
 
 #: plugins/pythonconsole/pythonconsole/config.ui:20
 msgid "_Error color:"
@@ -3311,11 +3417,11 @@ msgstr "K_omandas krāsa:"
 
 #: plugins/pythonconsole/pythonconsole/config.ui:82
 msgid "Use system fixed width font"
-msgstr ""
+msgstr "Lietot sistēmas fiksēta platuma fontu"
 
 #: plugins/pythonconsole/pythonconsole/config.ui:102
 msgid "Font:"
-msgstr ""
+msgstr "Fonts:"
 
 #: plugins/quickopen/quickopen/popup.py:33
 #: plugins/quickopen/quickopen.plugin.desktop.in.in:6
@@ -3332,30 +3438,30 @@ msgstr "Ātri atvērt dokumentus"
 
 #: plugins/quickopen/quickopen.plugin.desktop.in.in:7
 msgid "Quickly open files"
-msgstr "Ātri atvērt failus"
+msgstr "Ātri atvērt datnes"
 
 #: plugins/snippets/snippets.plugin.desktop.in.in:6
 #: plugins/snippets/snippets/Document.py:52
 #: plugins/snippets/snippets/Document.py:190
 #: plugins/snippets/snippets/Document.py:619
 msgid "Snippets"
-msgstr "Atgriezumi"
+msgstr "Fragmenti"
 
 #: plugins/snippets/snippets.plugin.desktop.in.in:7
 msgid "Insert often-used pieces of text in a fast way"
-msgstr "Ievieto biežāk lietotos teksta fragmentus ātrā veidā"
+msgstr "Ātri ievietot bieži lietotus teksta fragmentus"
 
 #: plugins/snippets/snippets/snippets.ui:40
 msgid "Snippets Manager"
-msgstr "Atgriezumu pārvaldnieks"
+msgstr "Fragmentu pārvaldnieks"
 
 #: plugins/snippets/snippets/snippets.ui:144
 msgid "_Snippets:"
-msgstr "_Atgriezumi:"
+msgstr "_Fragmenti:"
 
 #: plugins/snippets/snippets/snippets.ui:165
 msgid "Create new snippet"
-msgstr "Izveido jaunu fragmentu"
+msgstr "Izveidot jaunu fragmentu"
 
 #: plugins/snippets/snippets/snippets.ui:186
 #: plugins/snippets/snippets/Manager.py:793
@@ -3364,46 +3470,46 @@ msgstr "Importēt fragmentus"
 
 #: plugins/snippets/snippets/snippets.ui:207
 msgid "Export selected snippets"
-msgstr "Eksportēt izvēlētos fragmentus"
+msgstr "Eksportēt atlasītos fragmentus"
 
 #: plugins/snippets/snippets/snippets.ui:229
 #: plugins/snippets/snippets/Manager.py:401
 msgid "Delete selected snippet"
-msgstr "Dzēst izvēlēto fragmentu"
+msgstr "Dzēst atlasīto fragmentu"
 
 #: plugins/snippets/snippets/snippets.ui:335
 msgid "Activation"
-msgstr "Aktivizācijas"
+msgstr "Aktivizēšana"
 
 #: plugins/snippets/snippets/snippets.ui:379
 msgid "_Drop targets:"
-msgstr "_Nomest mērķus:"
+msgstr "_Nomešanas mērķi:"
 
 #: plugins/snippets/snippets/snippets.ui:392
 msgid "Shortcut key with which the snippet is activated"
-msgstr "Fragmentu aktivizējošā tastatūras saīsne"
+msgstr "Saīsne, ar ko aktivizē fragmentu"
 
 #: plugins/snippets/snippets/snippets.ui:411
 msgid "S_hortcut key:"
-msgstr "Īzinājuma taustiņš:"
+msgstr "Saī_sne:"
 
 #. "tab" here means the tab key, not the notebook tab!
 #: plugins/snippets/snippets/snippets.ui:424
 msgid "_Tab trigger:"
-msgstr "_Tabulācijas trigeris:"
+msgstr "_Tab aktivizētājs:"
 
 #: plugins/snippets/snippets/snippets.ui:446
 #: plugins/snippets/snippets/Manager.py:682
 msgid "Single word the snippet is activated with after pressing Tab"
-msgstr "Viens vārds, kas aktivizē fragmentu, ja pēc tā nospiež Tab"
+msgstr "Viens vārds, ar ko fragmentu aktivizē, pēc tam nospiežot Tab"
 
 #: plugins/snippets/snippets/WindowHelper.py:73
 msgid "Manage _Snippets..."
-msgstr "Parvaldīt _atgriezumus..."
+msgstr "Pārvaldīt _fragmentus..."
 
 #: plugins/snippets/snippets/WindowHelper.py:74
 msgid "Manage snippets"
-msgstr "Parvaldīt atgriezumus"
+msgstr "Pārvaldīt fragmentus"
 
 #: plugins/snippets/snippets/Manager.py:42
 msgid "Snippets archive"
@@ -3411,28 +3517,28 @@ msgstr "Fragmentu arhīvs"
 
 #: plugins/snippets/snippets/Manager.py:67
 msgid "Add a new snippet..."
-msgstr "Pievienot jaunu atgriezumu..."
+msgstr "Pievienot jaunu fragmentu..."
 
 #: plugins/snippets/snippets/Manager.py:118
 msgid "Global"
-msgstr "Globāls"
+msgstr "Globāli"
 
 #: plugins/snippets/snippets/Manager.py:398
 msgid "Revert selected snippet"
-msgstr "Atjaunot izvēlēto fragmentu"
+msgstr "Atgriezt atlasīto fragmentu"
 
 #: plugins/snippets/snippets/Manager.py:675
 msgid ""
 "This is not a valid Tab trigger. Triggers can either contain letters or a "
 "single (non-alphanumeric) character like: {, [, etc."
 msgstr ""
-"Nav norādīts derīgs tabulātoru trigeris. Trigeri var sastāvēt no burtiem vai"
-" viena ne-burtcipara rakstzīmes, piem. {, [, utt."
+"Šis nav derīgs Tab aktivizētājs. Aktivizētājos var būt vai nu burti, vai "
+"viena rakstzīme, kas nav burts vai cipars, piemēram: {, [ u. c."
 
 #: plugins/snippets/snippets/Manager.py:772
 #, python-format
 msgid "The following error occurred while importing: %s"
-msgstr "Importējot radusies sekojoša kļūda: %s"
+msgstr "Importējot radās šāda kļūda: %s"
 
 #: plugins/snippets/snippets/Manager.py:779
 msgid "Import successfully completed"
@@ -3448,28 +3554,28 @@ msgstr "Visi atbalstītie arhīvi"
 #: plugins/snippets/snippets/Manager.py:887
 #: plugins/snippets/snippets/Manager.py:951
 msgid "Gzip compressed archive"
-msgstr "Gzip kompresēts arhīvs"
+msgstr "Ar Gzip saspiests arhīvs"
 
 #: plugins/snippets/snippets/Manager.py:801
 #: plugins/snippets/snippets/Manager.py:888
 #: plugins/snippets/snippets/Manager.py:952
 msgid "Bzip2 compressed archive"
-msgstr "Bzip2 kompresēts arhīvs"
+msgstr "Ar Bzip2 saspiests arhīvs"
 
 #: plugins/snippets/snippets/Manager.py:802
 msgid "Single snippets file"
-msgstr "Viens fragmenta fails"
+msgstr "Atsevišķu fragmentu datne"
 
 #: plugins/snippets/snippets/Manager.py:803
 #: plugins/snippets/snippets/Manager.py:890
 #: plugins/snippets/snippets/Manager.py:954
 msgid "All files"
-msgstr "_Visi faili"
+msgstr "Visas datnes"
 
 #: plugins/snippets/snippets/Manager.py:815
 #, python-format
 msgid "The following error occurred while exporting: %s"
-msgstr "Eksportējot notikusi sekojoša kļūda: %s"
+msgstr "Eksportējot radās šāda kļūda: %s"
 
 #: plugins/snippets/snippets/Manager.py:819
 msgid "Export successfully completed"
@@ -3478,13 +3584,12 @@ msgstr "Eksportēšana veiksmīgi pabeigta"
 #: plugins/snippets/snippets/Manager.py:859
 #: plugins/snippets/snippets/Manager.py:928
 msgid "Do you want to include selected <b>system</b> snippets in your export?"
-msgstr ""
-"Vai vēlaties iekļaut sekojošus <b>sistēmas</b> fragmentus savā eksportā?"
+msgstr "Vai eksportā iekļaut atlasītos <b>sistēmas</b> fragmentus?"
 
 #: plugins/snippets/snippets/Manager.py:874
 #: plugins/snippets/snippets/Manager.py:946
 msgid "There are no snippets selected to be exported"
-msgstr "Neviens fragments nav izvēlēts eksportēšanai"
+msgstr "Eksportēšanai nav atlasīts neviens fragments"
 
 #: plugins/snippets/snippets/Manager.py:879
 #: plugins/snippets/snippets/Manager.py:918
@@ -3493,16 +3598,16 @@ msgstr "Eksportēt fragmentus"
 
 #: plugins/snippets/snippets/Manager.py:1059
 msgid "Type a new shortcut, or press Backspace to clear"
-msgstr "Ieraksti jaunu paātrinātāju vai nospied Backspace, lai attīrītu"
+msgstr "Ievadiet jaunu saīsni vai nospiediet Backspace, lai to notīrītu"
 
 #: plugins/snippets/snippets/Manager.py:1061
 msgid "Type a new shortcut"
-msgstr "Ieraksti jaunu paātrinātāju"
+msgstr "Ievadiet jaunu saīsni"
 
 #: plugins/snippets/snippets/Exporter.py:65
 #, python-format
 msgid "The archive \"%s\" could not be created"
-msgstr "Arhīvu \"%s\" nevar izveidot"
+msgstr "Neizdevās izveidot arhīvu \"%s\""
 
 #: plugins/snippets/snippets/Exporter.py:82
 #, python-format
@@ -3512,39 +3617,39 @@ msgstr "Mērķa mape \"%s\" neeksistē"
 #: plugins/snippets/snippets/Exporter.py:85
 #, python-format
 msgid "Target directory \"%s\" is not a valid directory"
-msgstr "Mērķa mape \"%s\" nav korekta mape"
+msgstr "Mērķa mape \"%s\" nav derīga mape"
 
 #: plugins/snippets/snippets/Importer.py:29
 #: plugins/snippets/snippets/Importer.py:83
 #, python-format
 msgid "File \"%s\" does not exist"
-msgstr "Fails \"%s\" neeksistē"
+msgstr "Datne \"%s\" neeksistē"
 
 #: plugins/snippets/snippets/Importer.py:32
 #, python-format
 msgid "File \"%s\" is not a valid snippets file"
-msgstr "Fails \"%s\" nav derīgs fragmenta fails"
+msgstr "Datne \"%s\" nav derīga fragmenta datne"
 
 #: plugins/snippets/snippets/Importer.py:42
 #, python-format
 msgid "Imported file \"%s\" is not a valid snippets file"
-msgstr "Importētais fails \"%s\" nav derīgs fragmenta fails"
+msgstr "Importētā datne \"%s\" nav derīga fragmenta datne"
 
 #: plugins/snippets/snippets/Importer.py:52
 #, python-format
 msgid "The archive \"%s\" could not be extracted"
-msgstr "Arhīvu \"%s\" nevar atpakot"
+msgstr "Neizdevās izvilkt arhīvu \"%s\""
 
 #: plugins/snippets/snippets/Importer.py:70
 #, python-format
 msgid "The following files could not be imported: %s"
-msgstr "Sekojošus failus nevar importēt: %s"
+msgstr "Šīs datnes neizdevās importēt: %s"
 
 #: plugins/snippets/snippets/Importer.py:86
 #: plugins/snippets/snippets/Importer.py:99
 #, python-format
 msgid "File \"%s\" is not a valid snippets archive"
-msgstr "Fails \"%s\" nav derīgs fragmentu arhīvs"
+msgstr "Datne \"%s\" nav derīgs fragmentu arhīvs"
 
 #: plugins/snippets/snippets/Placeholder.py:602
 #, python-format
@@ -3552,8 +3657,7 @@ msgid ""
 "Execution of the Python command (%s) exceeds the maximum time, execution "
 "aborted."
 msgstr ""
-"Python komandas (%s) izpilde pārsniedz maksimālo izpildes laiku, izpilde "
-"apturēta."
+"Python komandas (%s) izpilde pārsniedz maksimālo laiku, izpilde pārtraukta."
 
 #: plugins/snippets/snippets/Placeholder.py:610
 #, python-format
@@ -3562,11 +3666,11 @@ msgstr "Python komandas (%s) izpilde neizdevās: %s"
 
 #: plugins/sort/pluma-sort-plugin.c:79
 msgid "S_ort..."
-msgstr "_Kārtot..."
+msgstr "Kārt_ot..."
 
 #: plugins/sort/pluma-sort-plugin.c:81
 msgid "Sort the current document or selection"
-msgstr "Kārtot pašreizējo dokumentu vai izvēli"
+msgstr "Kārtot pašreizējo dokumentu vai atlasi"
 
 #: plugins/sort/sort.plugin.desktop.in.in:5 plugins/sort/sort.ui:29
 msgid "Sort"
@@ -3574,7 +3678,7 @@ msgstr "Kārtot"
 
 #: plugins/sort/sort.plugin.desktop.in.in:6
 msgid "Sorts a document or selected text."
-msgstr "Kārto dokumentu vai izvēlēto tekstu."
+msgstr "Kārto dokumentu vai atlasīto tekstu."
 
 #: plugins/sort/sort.ui:62
 msgid "_Sort"
@@ -3582,15 +3686,15 @@ msgstr "_Kārtot"
 
 #: plugins/sort/sort.ui:110
 msgid "_Reverse order"
-msgstr "_Apgriezta kārtība"
+msgstr "_Apgriezta secība"
 
 #: plugins/sort/sort.ui:126
 msgid "R_emove duplicates"
-msgstr "_Izņemt dublikātus"
+msgstr "_Noņemt dublikātus"
 
 #: plugins/sort/sort.ui:142
 msgid "_Ignore case"
-msgstr "_Ignorēt burtu reģistru"
+msgstr "_Ignorēt reģistru"
 
 #: plugins/sort/sort.ui:167
 msgid "S_tart at column:"
@@ -3598,7 +3702,7 @@ msgstr "Sāk_t kolonnā:"
 
 #: plugins/spell/org.mate.pluma.plugins.spell.gschema.xml.in:11
 msgid "Autocheck Type"
-msgstr ""
+msgstr "Automātiskās pārbaudes veids"
 
 #. Translators: Displayed in the "Check Spelling" dialog if there are no
 #. suggestions for the current misspelled word
@@ -3624,7 +3728,7 @@ msgstr "_Pareizrakstības ieteikumi..."
 
 #: plugins/spell/pluma-spell-checker-dialog.c:265
 msgid "Check Spelling"
-msgstr "Pārbaudīt Pareizrakstību"
+msgstr "Pārbaudīt pareizrakstību"
 
 #: plugins/spell/pluma-spell-checker-dialog.c:276
 msgid "Suggestions"
@@ -3708,7 +3812,7 @@ msgstr "Nav nepareizi uzrakstītu vārdu"
 
 #: plugins/spell/languages-dialog.ui:105
 msgid "Select the _language of the current document."
-msgstr "Izvēlēties pašreizējā dokumenta va_lodu."
+msgstr "Atlasiet pašreizējā dokumenta _valodu."
 
 #: plugins/spell/spell-checker.ui:33
 msgid "Check spelling"
@@ -3728,11 +3832,11 @@ msgstr "Mainīt _uz:"
 
 #: plugins/spell/spell-checker.ui:115
 msgid "Check _Word"
-msgstr "Pārbaudīt _vārdu"
+msgstr "Pārbaudīt vā_rdu"
 
 #: plugins/spell/spell-checker.ui:151
 msgid "_Suggestions:"
-msgstr "_Ieteikumi:"
+msgstr "Iet_eikumi:"
 
 #: plugins/spell/spell-checker.ui:202
 msgid "_Ignore"
@@ -3744,11 +3848,11 @@ msgstr "Mai_nīt"
 
 #: plugins/spell/spell-checker.ui:230
 msgid "Ignore _All"
-msgstr "Ignorēt _visus"
+msgstr "Ignorēt vi_sus"
 
 #: plugins/spell/spell-checker.ui:244
 msgid "Change A_ll"
-msgstr "Mainīt vi_sus"
+msgstr "Mainīt _visus"
 
 #: plugins/spell/spell-checker.ui:273
 msgid "User dictionary:"
@@ -3768,23 +3872,23 @@ msgstr "Valoda"
 
 #: plugins/spell/pluma-spell-setup-dialog.ui:23
 msgid "_Configure Spell Checker plugin..."
-msgstr ""
+msgstr "_Konfigurēt pareizrakstības pārbaudes spraudni..."
 
 #: plugins/spell/pluma-spell-setup-dialog.ui:103
 msgid "Autocheck spelling on document load..."
-msgstr ""
+msgstr "Automātiski pārbaudīt pareizrakstību, ielādējot dokumentu..."
 
 #: plugins/spell/pluma-spell-setup-dialog.ui:116
 msgid "_Never autocheck"
-msgstr ""
+msgstr "_Nekad nepārbaudīt automātiski"
 
 #: plugins/spell/pluma-spell-setup-dialog.ui:133
 msgid "_Remember autocheck by document"
-msgstr ""
+msgstr "_Atcerēties automātisko pārbaudi katram dokumentam"
 
 #: plugins/spell/pluma-spell-setup-dialog.ui:151
 msgid "_Always autocheck"
-msgstr ""
+msgstr "_Vienmēr pārbaudīt automātiski"
 
 #: plugins/spell/spell.plugin.desktop.in.in:5
 msgid "Spell Checker"
@@ -3798,7 +3902,7 @@ msgstr "Pārbauda pašreizējā dokumenta pareizrakstību."
 #: plugins/taglist/pluma-taglist-plugin-panel.c:708
 #: plugins/taglist/pluma-taglist-plugin-panel.c:723
 msgid "Tags"
-msgstr "Tagi"
+msgstr "Birkas"
 
 #: plugins/taglist/pluma-taglist-plugin-panel.c:612
 msgid "Select the group of tags you want to use"
@@ -3806,11 +3910,11 @@ msgstr "Izvēlieties birku grupu, ko vēlaties lietot"
 
 #: plugins/taglist/pluma-taglist-plugin-panel.c:631
 msgid "_Preview"
-msgstr "_Priekšstatījums"
+msgstr "_Priekšskatījums"
 
 #: plugins/taglist/pluma-taglist-plugin-panel.c:705
 msgid "Available Tag Lists"
-msgstr "Pieejamo birku saraksts"
+msgstr "Pieejamie birku saraksti"
 
 #: plugins/taglist/HTML.tags.xml.in:3
 msgid "XHTML 1.0 - Tags"
@@ -3854,7 +3958,7 @@ msgstr "Enkurs"
 
 #: plugins/taglist/HTML.tags.xml.in:51
 msgid "Applet class file code (deprecated)"
-msgstr "Paneļprogrammas klases faila kods"
+msgstr "Sīklietotnes klases datnes kods (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:56 plugins/taglist/HTML.tags.xml.in:1184
 msgid "Associated information"
@@ -3866,19 +3970,19 @@ msgstr "Informācija par autoru"
 
 #: plugins/taglist/HTML.tags.xml.in:66 plugins/taglist/HTML.tags.xml.in:1193
 msgid "Axis related headers"
-msgstr "Ar asi saistītās galvas"
+msgstr "Ar asi saistītās galvenes"
 
 #: plugins/taglist/HTML.tags.xml.in:72
 msgid "Background color (deprecated)"
-msgstr "Fona krāsa"
+msgstr "Fona krāsa (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:78
 msgid "Background texture tile (deprecated)"
-msgstr "Fona tekstūra"
+msgstr "Fona tekstūras flīze (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:84
 msgid "Base font (deprecated)"
-msgstr "Pamatfonts"
+msgstr "Pamatfonts (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:88 plugins/taglist/HTML.tags.xml.in:1209
 msgid "Base URI"
@@ -3890,15 +3994,15 @@ msgstr "Treknraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:99
 msgid "Border (deprecated)"
-msgstr "Mala"
+msgstr "Apmale (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:104 plugins/taglist/HTML.tags.xml.in:1226
 msgid "Cell rowspan"
-msgstr "Apvienotas rindas šūnas"
+msgstr "Šūnas rindu apvienojums"
 
 #: plugins/taglist/HTML.tags.xml.in:110
 msgid "Center (deprecated)"
-msgstr "Centrs"
+msgstr "Centrēt (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:115 plugins/taglist/HTML.tags.xml.in:1235
 msgid "Character encoding of linked resource"
@@ -3926,15 +4030,15 @@ msgstr "Klašu saraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:144 plugins/taglist/HTML.tags.xml.in:1260
 msgid "Clear text flow control"
-msgstr "Attīrīt teksta plūsmas kontroli"
+msgstr "Notīrīt teksta plūsmas vadību"
 
 #: plugins/taglist/HTML.tags.xml.in:149 plugins/taglist/HTML.tags.xml.in:1264
 msgid "Code content type"
-msgstr "Code satura tips"
+msgstr "Koda satura veids"
 
 #: plugins/taglist/HTML.tags.xml.in:155
 msgid "Color of selected links (deprecated)"
-msgstr "Izvēlēto saišu krāsa"
+msgstr "Atlasīto saišu krāsa (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:160 plugins/taglist/HTML.tags.xml.in:1272
 msgid "Column span"
@@ -3955,7 +4059,7 @@ msgstr "Datora koda fragments"
 
 #: plugins/taglist/HTML.tags.xml.in:182
 msgid "Content type (deprecated)"
-msgstr "Satura tips"
+msgstr "Satura veids (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:187 plugins/taglist/HTML.tags.xml.in:1303
 msgid "Coordinates"
@@ -3967,7 +4071,7 @@ msgstr "Izmaiņu datums un laiks"
 
 #: plugins/taglist/HTML.tags.xml.in:197 plugins/taglist/HTML.tags.xml.in:1311
 msgid "Declare flag"
-msgstr "Deklarēt karodziņu"
+msgstr "Deklarēšanas karogs"
 
 #: plugins/taglist/HTML.tags.xml.in:204 plugins/taglist/HTML.tags.xml.in:1318
 msgid "Defer attribute"
@@ -3995,11 +4099,11 @@ msgstr "Virziens"
 
 #: plugins/taglist/HTML.tags.xml.in:234
 msgid "Directionality (deprecated)"
-msgstr "Virziens"
+msgstr "Virziens (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:239 plugins/taglist/HTML.tags.xml.in:1355
 msgid "Disabled"
-msgstr "Deaktivizēts"
+msgstr "Atspējots"
 
 #: plugins/taglist/HTML.tags.xml.in:243 plugins/taglist/HTML.tags.xml.in:1359
 msgid "DIV container"
@@ -4015,7 +4119,7 @@ msgstr "Dokumenta bāze"
 
 #: plugins/taglist/HTML.tags.xml.in:258 plugins/taglist/HTML.tags.xml.in:1373
 msgid "Document body"
-msgstr "Dokumenta rumpis"
+msgstr "Dokumenta pamatteksts"
 
 #: plugins/taglist/HTML.tags.xml.in:263 plugins/taglist/HTML.tags.xml.in:1378
 msgid "Document head"
@@ -4031,7 +4135,7 @@ msgstr "Dokumenta virsraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:278 plugins/taglist/HTML.tags.xml.in:1392
 msgid "Document type"
-msgstr "Dokumenta tips"
+msgstr "Dokumenta veids"
 
 #: plugins/taglist/HTML.tags.xml.in:282 plugins/taglist/HTML.tags.xml.in:1405
 #: plugins/taglist/Latex.tags.xml.in:328
@@ -4040,11 +4144,11 @@ msgstr "Izcēlums"
 
 #: plugins/taglist/HTML.tags.xml.in:287 plugins/taglist/HTML.tags.xml.in:1410
 msgid "Encode type"
-msgstr "Kodējuma tips"
+msgstr "Kodējuma veids"
 
 #: plugins/taglist/HTML.tags.xml.in:293
 msgid "Font face (deprecated)"
-msgstr "Fonta tips"
+msgstr "Fonta burtveidols (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:298 plugins/taglist/HTML.tags.xml.in:1423
 msgid "For label"
@@ -4052,7 +4156,7 @@ msgstr "Etiķetei"
 
 #: plugins/taglist/HTML.tags.xml.in:303 plugins/taglist/HTML.tags.xml.in:1427
 msgid "Forced line break"
-msgstr "Piespiedu līnijas pārtraukums"
+msgstr "Piespiedu rindas pārtraukums"
 
 #: plugins/taglist/HTML.tags.xml.in:307 plugins/taglist/HTML.tags.xml.in:1431
 msgid "Form action handler"
@@ -4060,7 +4164,7 @@ msgstr "Formas darbības apdarinātājs"
 
 #: plugins/taglist/HTML.tags.xml.in:312 plugins/taglist/HTML.tags.xml.in:1435
 msgid "Form control group"
-msgstr "Formas kontroles grupa"
+msgstr "Formas vadīklu grupa"
 
 #: plugins/taglist/HTML.tags.xml.in:317 plugins/taglist/HTML.tags.xml.in:1440
 msgid "Form field label text"
@@ -4068,11 +4172,11 @@ msgstr "Formas lauka etiķetes teksts"
 
 #: plugins/taglist/HTML.tags.xml.in:322 plugins/taglist/HTML.tags.xml.in:1445
 msgid "Form input type"
-msgstr "Formas ievada tips"
+msgstr "Formas ievades veids"
 
 #: plugins/taglist/HTML.tags.xml.in:327 plugins/taglist/HTML.tags.xml.in:1449
 msgid "Form input"
-msgstr "Formas ievads"
+msgstr "Formas ievade"
 
 #: plugins/taglist/HTML.tags.xml.in:331 plugins/taglist/HTML.tags.xml.in:336
 #: plugins/taglist/HTML.tags.xml.in:1453 plugins/taglist/HTML.tags.xml.in:1457
@@ -4093,7 +4197,7 @@ msgstr "Ietvara renderēšanas daļas"
 
 #: plugins/taglist/HTML.tags.xml.in:356 plugins/taglist/HTML.tags.xml.in:1474
 msgid "Frame source"
-msgstr "Ietvara pirmkods"
+msgstr "Ietvara avots"
 
 #: plugins/taglist/HTML.tags.xml.in:361 plugins/taglist/HTML.tags.xml.in:1478
 msgid "Frame target"
@@ -4105,7 +4209,7 @@ msgstr "Ietvars"
 
 #: plugins/taglist/HTML.tags.xml.in:371
 msgid "Frame border"
-msgstr "Ietvara robeža"
+msgstr "Ietvara apmale"
 
 #: plugins/taglist/HTML.tags.xml.in:376 plugins/taglist/HTML.tags.xml.in:1490
 msgid "Frameset columns"
@@ -4121,7 +4225,7 @@ msgstr "Ietvaru kopa"
 
 #: plugins/taglist/HTML.tags.xml.in:391
 msgid "Frame spacing"
-msgstr "Ietvaru atstatumi"
+msgstr "Ietvaru atstarpe"
 
 #: plugins/taglist/HTML.tags.xml.in:396 plugins/taglist/HTML.tags.xml.in:1509
 msgid "Generic embedded object"
@@ -4129,15 +4233,15 @@ msgstr "Vispārējais iekļautais objekts"
 
 #: plugins/taglist/HTML.tags.xml.in:401 plugins/taglist/HTML.tags.xml.in:1513
 msgid "Generic metainformation"
-msgstr "Vispārīga meta informācija"
+msgstr "Vispārīga metainformācija"
 
 #: plugins/taglist/HTML.tags.xml.in:406 plugins/taglist/HTML.tags.xml.in:1517
 msgid "Generic span"
-msgstr "Vispārējais intervāls"
+msgstr "Vispārīgs span"
 
 #: plugins/taglist/HTML.tags.xml.in:411 plugins/taglist/HTML.tags.xml.in:1522
 msgid "Header cell IDs"
-msgstr "Galvas šūnas ID"
+msgstr "Galvenes šūnu ID"
 
 #: plugins/taglist/HTML.tags.xml.in:416 plugins/taglist/HTML.tags.xml.in:1526
 msgid "Heading 1"
@@ -4173,7 +4277,7 @@ msgstr "Horizontālā līnija"
 
 #: plugins/taglist/HTML.tags.xml.in:455
 msgid "Horizontal space (deprecated)"
-msgstr "Horizontālā telpa"
+msgstr "Horizontālā atstarpe (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:460 plugins/taglist/HTML.tags.xml.in:1573
 msgid "HREF URI"
@@ -4185,7 +4289,7 @@ msgstr "HTML saknes elements"
 
 #: plugins/taglist/HTML.tags.xml.in:470 plugins/taglist/HTML.tags.xml.in:1582
 msgid "HTTP header name"
-msgstr "HTTP galvas vārds"
+msgstr "HTTP galvenes nosaukums"
 
 #: plugins/taglist/HTML.tags.xml.in:475 plugins/taglist/HTML.tags.xml.in:1586
 msgid "I18N BiDi override"
@@ -4197,7 +4301,7 @@ msgstr "Attēla kartes apgabals"
 
 #: plugins/taglist/HTML.tags.xml.in:485 plugins/taglist/HTML.tags.xml.in:1595
 msgid "Image map name"
-msgstr "Attēla kartes vārds"
+msgstr "Attēla kartes nosaukums"
 
 #: plugins/taglist/HTML.tags.xml.in:490 plugins/taglist/HTML.tags.xml.in:1600
 msgid "Image map"
@@ -4209,7 +4313,7 @@ msgstr "Attēls"
 
 #: plugins/taglist/HTML.tags.xml.in:500 plugins/taglist/HTML.tags.xml.in:1613
 msgid "Inline frame"
-msgstr "Iekļautais kadrs"
+msgstr "Iekļautais ietvars"
 
 #: plugins/taglist/HTML.tags.xml.in:505 plugins/taglist/HTML.tags.xml.in:1623
 msgid "Inserted text"
@@ -4225,7 +4329,7 @@ msgstr "Teksts kursīvā"
 
 #: plugins/taglist/HTML.tags.xml.in:521
 msgid "Java applet (deprecated)"
-msgstr "Java sīklietotne"
+msgstr "Java sīklietotne (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:526 plugins/taglist/HTML.tags.xml.in:1643
 msgid "Label"
@@ -4242,15 +4346,15 @@ msgstr "Liela teksta stils"
 
 #: plugins/taglist/HTML.tags.xml.in:547
 msgid "Link color (deprecated)"
-msgstr "Saites krāsa"
+msgstr "Saites krāsa (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:552 plugins/taglist/HTML.tags.xml.in:1668
 msgid "List item"
-msgstr "Saraksta elements"
+msgstr "Saraksta vienums"
 
 #: plugins/taglist/HTML.tags.xml.in:557 plugins/taglist/HTML.tags.xml.in:1673
 msgid "List of MIME types for file upload"
-msgstr "Failu augšupielādes MIME tipu saraksts"
+msgstr "Datņu augšupielādes MIME tipu saraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:562 plugins/taglist/HTML.tags.xml.in:1677
 msgid "List of supported character sets"
@@ -4286,19 +4390,19 @@ msgstr "Izvades datu nesējs"
 
 #: plugins/taglist/HTML.tags.xml.in:606 plugins/taglist/HTML.tags.xml.in:1725
 msgid "Media-independent link"
-msgstr "No datiem neatkarīga saite"
+msgstr "No datu nesēja neatkarīga saite"
 
 #: plugins/taglist/HTML.tags.xml.in:612
 msgid "Menu list (deprecated)"
-msgstr "Izvēlnes"
+msgstr "Izvēlnes saraksts (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:617 plugins/taglist/HTML.tags.xml.in:1739
 msgid "Multi-line text field"
-msgstr "Vairāklīniju teksta lauks"
+msgstr "Vairākrindu teksta lauks"
 
 #: plugins/taglist/HTML.tags.xml.in:622 plugins/taglist/HTML.tags.xml.in:1744
 msgid "Multiple"
-msgstr "Daudzkārtējs"
+msgstr "Vairāki"
 
 #: plugins/taglist/HTML.tags.xml.in:626 plugins/taglist/HTML.tags.xml.in:1748
 msgid "Name"
@@ -4306,23 +4410,23 @@ msgstr "Nosaukums"
 
 #: plugins/taglist/HTML.tags.xml.in:631 plugins/taglist/HTML.tags.xml.in:1752
 msgid "Named property value"
-msgstr "Vārdā nosaukta vērtība"
+msgstr "Nosaukta rekvizīta vērtība"
 
 #: plugins/taglist/HTML.tags.xml.in:636 plugins/taglist/HTML.tags.xml.in:1764
 msgid "No frames"
-msgstr "Nav ietvaru"
+msgstr "Bez ietvariem"
 
 #: plugins/taglist/HTML.tags.xml.in:641 plugins/taglist/HTML.tags.xml.in:1779
 msgid "No resize"
-msgstr "Nevar mainīt izmēru"
+msgstr "Bez izmēra maiņas"
 
 #: plugins/taglist/HTML.tags.xml.in:645 plugins/taglist/HTML.tags.xml.in:1783
 msgid "No script"
-msgstr "Nav skriptu"
+msgstr "Bez skripta"
 
 #: plugins/taglist/HTML.tags.xml.in:651
 msgid "No shade (deprecated)"
-msgstr "Nav ēnojums"
+msgstr "Bez ēnojuma (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:655 plugins/taglist/HTML.tags.xml.in:1792
 msgid "No URI"
@@ -4330,11 +4434,11 @@ msgstr "Nav URI"
 
 #: plugins/taglist/HTML.tags.xml.in:661
 msgid "No word wrap (deprecated)"
-msgstr "Nav vārdu aplieces"
+msgstr "Bez vārdu aplaušanas (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:666
 msgid "Object applet file (deprecated)"
-msgstr "Objekta sīklietotnes fails"
+msgstr "Objekta sīklietotnes datne (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:671 plugins/taglist/HTML.tags.xml.in:1809
 msgid "Object data reference"
@@ -4422,7 +4526,7 @@ msgstr "Opciju grupa"
 
 #: plugins/taglist/HTML.tags.xml.in:776 plugins/taglist/HTML.tags.xml.in:1894
 msgid "Option selector"
-msgstr "Opcijas izvēle"
+msgstr "Opciju atlasītājs"
 
 #: plugins/taglist/HTML.tags.xml.in:781 plugins/taglist/HTML.tags.xml.in:1899
 msgid "Ordered list"
@@ -4438,27 +4542,27 @@ msgstr "Rindkopas stils"
 
 #: plugins/taglist/HTML.tags.xml.in:796 plugins/taglist/HTML.tags.xml.in:1914
 msgid "Paragraph"
-msgstr "Punkts"
+msgstr "Rindkopa"
 
 #: plugins/taglist/HTML.tags.xml.in:801 plugins/taglist/HTML.tags.xml.in:1924
 msgid "Preformatted text"
-msgstr "Iepriekšformatēts teksts"
+msgstr "Iepriekš formatēts teksts"
 
 #: plugins/taglist/HTML.tags.xml.in:806 plugins/taglist/HTML.tags.xml.in:1929
 msgid "Profile metainfo dictionary"
-msgstr "Profila metadatu vārdnīca"
+msgstr "Profila metainformācijas vārdnīca"
 
 #: plugins/taglist/HTML.tags.xml.in:811 plugins/taglist/HTML.tags.xml.in:1937
 msgid "Push button"
-msgstr "Nospiest pogu"
+msgstr "Spiedpoga"
 
 #: plugins/taglist/HTML.tags.xml.in:816 plugins/taglist/HTML.tags.xml.in:1950
 msgid "ReadOnly text and password"
-msgstr "Tikai-lasāms teksts un parole"
+msgstr "Tikai lasāms teksts un parole"
 
 #: plugins/taglist/HTML.tags.xml.in:821
 msgid "Reduced spacing (deprecated)"
-msgstr "Samazinātas atstarpes"
+msgstr "Samazinātas atstarpes (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:825 plugins/taglist/HTML.tags.xml.in:1958
 msgid "Reverse link"
@@ -4470,15 +4574,15 @@ msgstr "Rindas"
 
 #: plugins/taglist/HTML.tags.xml.in:835 plugins/taglist/HTML.tags.xml.in:1970
 msgid "Rulings between rows and columns"
-msgstr "Rindu un kolonu likumsakarības"
+msgstr "Līnijas starp rindām un kolonnām"
 
 #: plugins/taglist/HTML.tags.xml.in:840 plugins/taglist/HTML.tags.xml.in:1974
 msgid "Sample program output, scripts"
-msgstr "Paraugprogrammas izvads, skripts"
+msgstr "Programmas izvades paraugs, skripti"
 
 #: plugins/taglist/HTML.tags.xml.in:845 plugins/taglist/HTML.tags.xml.in:1979
 msgid "Scope covered by header cells"
-msgstr "Galvas šūnu aptvertais apgabals"
+msgstr "Galvenes šūnu aptvertais apgabals"
 
 #: plugins/taglist/HTML.tags.xml.in:851 plugins/taglist/HTML.tags.xml.in:1983
 msgid "Script language name"
@@ -4486,7 +4590,7 @@ msgstr "Skripta valoda"
 
 #: plugins/taglist/HTML.tags.xml.in:856 plugins/taglist/HTML.tags.xml.in:1987
 msgid "Script statements"
-msgstr "Skripta deklarācijas"
+msgstr "Skripta priekšraksti"
 
 #: plugins/taglist/HTML.tags.xml.in:861 plugins/taglist/HTML.tags.xml.in:1992
 msgid "Scrollbar"
@@ -4494,11 +4598,11 @@ msgstr "Ritjosla"
 
 #: plugins/taglist/HTML.tags.xml.in:866 plugins/taglist/HTML.tags.xml.in:1996
 msgid "Selectable option"
-msgstr "Izvēlama iespēja"
+msgstr "Atlasāma opcija"
 
 #: plugins/taglist/HTML.tags.xml.in:871 plugins/taglist/HTML.tags.xml.in:2000
 msgid "Selected"
-msgstr "Izvēlēts"
+msgstr "Atlasīts"
 
 #: plugins/taglist/HTML.tags.xml.in:875 plugins/taglist/HTML.tags.xml.in:2004
 msgid "Server-side image map"
@@ -4514,7 +4618,7 @@ msgstr "Īss iekļauts citāts"
 
 #: plugins/taglist/HTML.tags.xml.in:891
 msgid "Size (deprecated)"
-msgstr "Izmērs"
+msgstr "Izmērs (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:896 plugins/taglist/HTML.tags.xml.in:2025
 msgid "Small text style"
@@ -4538,23 +4642,23 @@ msgstr "Atstarpes šūnās"
 
 #: plugins/taglist/HTML.tags.xml.in:921 plugins/taglist/HTML.tags.xml.in:2058
 msgid "Span"
-msgstr "Sadalīt"
+msgstr "Span"
 
 #: plugins/taglist/HTML.tags.xml.in:926 plugins/taglist/HTML.tags.xml.in:2066
 msgid "Standby load message"
-msgstr "Gaidstāves ielādes ziņa"
+msgstr "Gaidīšanas laikā rādāmais ielādes ziņojums"
 
 #: plugins/taglist/HTML.tags.xml.in:932
 msgid "Starting sequence number (deprecated)"
-msgstr "Sākuma virknes numurs"
+msgstr "Sākuma kārtas numurs (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:938
 msgid "Strike-through text style (deprecated)"
-msgstr "Pārsvītrota teksta stils"
+msgstr "Pārsvītrota teksta stils (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:944
 msgid "Strike-through text (deprecated)"
-msgstr "Pārsvītrots teksts"
+msgstr "Pārsvītrots teksts (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:949 plugins/taglist/HTML.tags.xml.in:2084
 msgid "Strong emphasis"
@@ -4563,7 +4667,7 @@ msgstr "Spēcīgs uzsvars"
 #: plugins/taglist/HTML.tags.xml.in:954 plugins/taglist/HTML.tags.xml.in:959
 #: plugins/taglist/HTML.tags.xml.in:2089 plugins/taglist/HTML.tags.xml.in:2094
 msgid "Style info"
-msgstr "Stila info"
+msgstr "Stila informācija"
 
 #: plugins/taglist/HTML.tags.xml.in:964 plugins/taglist/HTML.tags.xml.in:2098
 msgid "Subscript"
@@ -4575,7 +4679,7 @@ msgstr "Augšraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:974 plugins/taglist/HTML.tags.xml.in:2112
 msgid "Table body"
-msgstr "Tabulas rumpis"
+msgstr "Tabulas pamatdaļa"
 
 #: plugins/taglist/HTML.tags.xml.in:979 plugins/taglist/HTML.tags.xml.in:2117
 msgid "Table caption"
@@ -4583,11 +4687,11 @@ msgstr "Tabulas virsraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:984 plugins/taglist/HTML.tags.xml.in:2122
 msgid "Table column group properties"
-msgstr "Tabulas kolonu grupas īpašības"
+msgstr "Tabulas kolonnu grupas īpašības"
 
 #: plugins/taglist/HTML.tags.xml.in:989 plugins/taglist/HTML.tags.xml.in:2127
 msgid "Table column properties"
-msgstr "Tabulas kolonas īpašības"
+msgstr "Tabulas kolonnas īpašības"
 
 #: plugins/taglist/HTML.tags.xml.in:994 plugins/taglist/HTML.tags.xml.in:2132
 msgid "Table data cell"
@@ -4595,15 +4699,15 @@ msgstr "Tabulas datu šūna"
 
 #: plugins/taglist/HTML.tags.xml.in:999 plugins/taglist/HTML.tags.xml.in:2137
 msgid "Table footer"
-msgstr "Tabulas pēda"
+msgstr "Tabulas kājene"
 
 #: plugins/taglist/HTML.tags.xml.in:1004 plugins/taglist/HTML.tags.xml.in:2142
 msgid "Table header cell"
-msgstr "Tabulas galvas šūna"
+msgstr "Tabulas galvenes šūna"
 
 #: plugins/taglist/HTML.tags.xml.in:1009 plugins/taglist/HTML.tags.xml.in:2147
 msgid "Table header"
-msgstr "Tabulas galva"
+msgstr "Tabulas galvene"
 
 #: plugins/taglist/HTML.tags.xml.in:1014 plugins/taglist/HTML.tags.xml.in:2152
 msgid "Table row"
@@ -4635,11 +4739,11 @@ msgstr "Mērķis - Augšējais"
 
 #: plugins/taglist/HTML.tags.xml.in:1049 plugins/taglist/HTML.tags.xml.in:2186
 msgid "Teletype or monospace text style"
-msgstr "Rakstāmmašīnas tipa teksta stils"
+msgstr "Teletaipa vai vienplatuma teksta stils"
 
 #: plugins/taglist/HTML.tags.xml.in:1055 plugins/taglist/HTML.tags.xml.in:1061
 msgid "Text color (deprecated)"
-msgstr "Teksta krāsa"
+msgstr "Teksta krāsa (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:1066 plugins/taglist/HTML.tags.xml.in:2199
 msgid "Text entered by user"
@@ -4679,11 +4783,11 @@ msgstr "Vertikāla šūnu līdzināšana"
 
 #: plugins/taglist/HTML.tags.xml.in:1112
 msgid "Vertical space (deprecated)"
-msgstr "Vertikālā atstarpe"
+msgstr "Vertikālā atstarpe (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:1118
 msgid "Visited link color (deprecated)"
-msgstr "Apmeklēto saišu krāsa"
+msgstr "Apmeklēto saišu krāsa (novecojis)"
 
 #: plugins/taglist/HTML.tags.xml.in:1123 plugins/taglist/HTML.tags.xml.in:2259
 msgid "Width"
@@ -4699,7 +4803,7 @@ msgstr "Virs"
 
 #: plugins/taglist/HTML.tags.xml.in:1176
 msgid "Applet class file code"
-msgstr "Sīklietotnes klases faila kods"
+msgstr "Sīklietotnes klases datnes kods"
 
 #: plugins/taglist/HTML.tags.xml.in:1180
 msgid "Array"
@@ -4711,7 +4815,7 @@ msgstr "Fona krāsa"
 
 #: plugins/taglist/HTML.tags.xml.in:1201
 msgid "Background texture tile"
-msgstr "Fona tekstūra"
+msgstr "Fona tekstūras flīze"
 
 #: plugins/taglist/HTML.tags.xml.in:1205
 msgid "Base font"
@@ -4719,11 +4823,11 @@ msgstr "Pamatfonts"
 
 #: plugins/taglist/HTML.tags.xml.in:1218
 msgid "Border color"
-msgstr "Malas krāsa"
+msgstr "Apmales krāsa"
 
 #: plugins/taglist/HTML.tags.xml.in:1222
 msgid "Border"
-msgstr "Mala"
+msgstr "Apmale"
 
 #: plugins/taglist/HTML.tags.xml.in:1230
 msgid "Center"
@@ -4735,15 +4839,15 @@ msgstr "Atzīmēts (stāvoklis)"
 
 #: plugins/taglist/HTML.tags.xml.in:1268
 msgid "Color of selected links"
-msgstr "Izvēlēto saišu krāsa"
+msgstr "Atlasīto saišu krāsa"
 
 #: plugins/taglist/HTML.tags.xml.in:1295
 msgid "Content scheme"
-msgstr "Satura stils"
+msgstr "Satura shēma"
 
 #: plugins/taglist/HTML.tags.xml.in:1299
 msgid "Content type"
-msgstr "Satura tips"
+msgstr "Satura veids"
 
 #: plugins/taglist/HTML.tags.xml.in:1342
 msgid "Direction"
@@ -4751,7 +4855,7 @@ msgstr "Virziens"
 
 #: plugins/taglist/HTML.tags.xml.in:1350
 msgid "Directory list"
-msgstr "Direktoriju saraksts"
+msgstr "Mapju saraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:1396
 msgid "HTML version"
@@ -4763,19 +4867,19 @@ msgstr "Iegultais objekts"
 
 #: plugins/taglist/HTML.tags.xml.in:1414
 msgid "Figure"
-msgstr "Attēls"
+msgstr "Ilustrācija"
 
 #: plugins/taglist/HTML.tags.xml.in:1419
 msgid "Font face"
-msgstr "Fonts"
+msgstr "Fonta burtveidols"
 
 #: plugins/taglist/HTML.tags.xml.in:1486
 msgid "Frameborder"
-msgstr "Ietvara robeža"
+msgstr "Ietvara apmale"
 
 #: plugins/taglist/HTML.tags.xml.in:1505
 msgid "Framespacing"
-msgstr "Ietvaru atstatumi"
+msgstr "Ietvaru atstarpe"
 
 #: plugins/taglist/HTML.tags.xml.in:1556
 msgid "Heading"
@@ -4783,7 +4887,7 @@ msgstr "Virsraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:1569
 msgid "Horizontal space"
-msgstr "Horizontālā telpa"
+msgstr "Horizontālā atstarpe"
 
 #: plugins/taglist/HTML.tags.xml.in:1605
 msgid "Image source"
@@ -4815,11 +4919,11 @@ msgstr "Pasta saite"
 
 #: plugins/taglist/HTML.tags.xml.in:1712
 msgid "Marquee"
-msgstr "Slīdjosla"
+msgstr "Skrejošā rinda"
 
 #: plugins/taglist/HTML.tags.xml.in:1729
 msgid "Menu list"
-msgstr "Izvēlne"
+msgstr "Izvēlnes saraksts"
 
 #: plugins/taglist/HTML.tags.xml.in:1734
 msgid "Multicolumn"
@@ -4831,23 +4935,23 @@ msgstr "Nākamais ID"
 
 #: plugins/taglist/HTML.tags.xml.in:1760
 msgid "No embedded objects"
-msgstr "Nav iegultu objektu"
+msgstr "Bez iegultiem objektiem"
 
 #: plugins/taglist/HTML.tags.xml.in:1769
 msgid "No layers"
-msgstr "Nav slāņu"
+msgstr "Bez slāņiem"
 
 #: plugins/taglist/HTML.tags.xml.in:1774
 msgid "No line break"
-msgstr "Nav līniju pārtraukumu"
+msgstr "Bez rindas pārtraukuma"
 
 #: plugins/taglist/HTML.tags.xml.in:1788
 msgid "No shade"
-msgstr "Nav ēnojums"
+msgstr "Bez ēnojuma"
 
 #: plugins/taglist/HTML.tags.xml.in:1796
 msgid "No word wrap"
-msgstr "Nav vārdu aplieces"
+msgstr "Bez vārdu aplaušanas"
 
 #: plugins/taglist/HTML.tags.xml.in:1800
 msgid "Note"
@@ -4855,11 +4959,11 @@ msgstr "Piezīme"
 
 #: plugins/taglist/HTML.tags.xml.in:1805
 msgid "Object applet file"
-msgstr "Objekta sīklietotnes fails"
+msgstr "Objekta sīklietotnes datne"
 
 #: plugins/taglist/HTML.tags.xml.in:1919
 msgid "Preformatted listing"
-msgstr "Iepriekšformatēts saraksts"
+msgstr "Iepriekš formatēts uzskaitījums"
 
 #: plugins/taglist/HTML.tags.xml.in:1933
 msgid "Prompt message"
@@ -4883,7 +4987,7 @@ msgstr "Sakne"
 
 #: plugins/taglist/HTML.tags.xml.in:2017
 msgid "Single line prompt"
-msgstr "Vienas līnijas uzvedne"
+msgstr "Vienrindas uzvedne"
 
 #: plugins/taglist/HTML.tags.xml.in:2021
 msgid "Size"
@@ -4891,7 +4995,7 @@ msgstr "Izmērs"
 
 #: plugins/taglist/HTML.tags.xml.in:2030
 msgid "Soft line break"
-msgstr "Neuzstājīgs līnijas pārtraukums"
+msgstr "Mīkstais rindas pārtraukums"
 
 #: plugins/taglist/HTML.tags.xml.in:2034
 msgid "Sound"
@@ -4899,7 +5003,7 @@ msgstr "Skaņa"
 
 #: plugins/taglist/HTML.tags.xml.in:2046
 msgid "Spacer"
-msgstr "Atdalītājs"
+msgstr "Atstarpe"
 
 #: plugins/taglist/HTML.tags.xml.in:2062
 msgid "Square root"
@@ -4907,7 +5011,7 @@ msgstr "Kvadrātsakne"
 
 #: plugins/taglist/HTML.tags.xml.in:2070
 msgid "Starting sequence number"
-msgstr "Sākuma virknes numurs"
+msgstr "Sākuma kārtas numurs"
 
 #: plugins/taglist/HTML.tags.xml.in:2074
 msgid "Strike-through text style"
@@ -4919,7 +5023,7 @@ msgstr "Pārsvītrots teksts"
 
 #: plugins/taglist/HTML.tags.xml.in:2108
 msgid "Tab order position"
-msgstr "Cilņu secības pozīcija"
+msgstr "Tabulēšanas secības pozīcija"
 
 #: plugins/taglist/HTML.tags.xml.in:2191 plugins/taglist/HTML.tags.xml.in:2195
 msgid "Text color"
@@ -4955,403 +5059,403 @@ msgstr "Nedalāmā atstarpe"
 
 #: plugins/taglist/HTML.tags.xml.in:2271
 msgid "Soft hyphen­"
-msgstr ""
+msgstr "Mīkstā defise­"
 
 #: plugins/taglist/HTML.tags.xml.in:2275
 msgid "&quot;"
-msgstr ""
+msgstr "&quot;"
 
 #: plugins/taglist/HTML.tags.xml.in:2279
 msgid "&amp;"
-msgstr ""
+msgstr "&amp;"
 
 #: plugins/taglist/HTML.tags.xml.in:2283
 msgid "¡"
-msgstr ""
+msgstr "¡"
 
 #: plugins/taglist/HTML.tags.xml.in:2287
 msgid "¦"
-msgstr ""
+msgstr "¦"
 
 #: plugins/taglist/HTML.tags.xml.in:2291
 msgid "¨"
-msgstr ""
+msgstr "¨"
 
 #: plugins/taglist/HTML.tags.xml.in:2295
 msgid "¯"
-msgstr ""
+msgstr "¯"
 
 #: plugins/taglist/HTML.tags.xml.in:2299
 msgid "´"
-msgstr ""
+msgstr "´"
 
 #: plugins/taglist/HTML.tags.xml.in:2303
 msgid "¸"
-msgstr ""
+msgstr "¸"
 
 #: plugins/taglist/HTML.tags.xml.in:2307
 msgid "&lt;"
-msgstr ""
+msgstr "&lt;"
 
 #: plugins/taglist/HTML.tags.xml.in:2311
 msgid "&gt;"
-msgstr ""
+msgstr "&gt;"
 
 #: plugins/taglist/HTML.tags.xml.in:2315
 msgid "±"
-msgstr ""
+msgstr "±"
 
 #: plugins/taglist/HTML.tags.xml.in:2319
 msgid "«"
-msgstr ""
+msgstr "«"
 
 #: plugins/taglist/HTML.tags.xml.in:2323
 msgid "»"
-msgstr ""
+msgstr "»"
 
 #: plugins/taglist/HTML.tags.xml.in:2327
 msgid "×"
-msgstr ""
+msgstr "×"
 
 #: plugins/taglist/HTML.tags.xml.in:2331
 msgid "÷"
-msgstr ""
+msgstr "÷"
 
 #: plugins/taglist/HTML.tags.xml.in:2335
 msgid "¢"
-msgstr ""
+msgstr "¢"
 
 #: plugins/taglist/HTML.tags.xml.in:2339
 msgid "£"
-msgstr ""
+msgstr "£"
 
 #: plugins/taglist/HTML.tags.xml.in:2343
 msgid "€"
-msgstr ""
+msgstr "€"
 
 #: plugins/taglist/HTML.tags.xml.in:2347
 msgid "¤"
-msgstr ""
+msgstr "¤"
 
 #: plugins/taglist/HTML.tags.xml.in:2351
 msgid "¥"
-msgstr ""
+msgstr "¥"
 
 #: plugins/taglist/HTML.tags.xml.in:2355
 msgid "§"
-msgstr ""
+msgstr "§"
 
 #: plugins/taglist/HTML.tags.xml.in:2359
 msgid "©"
-msgstr ""
+msgstr "©"
 
 #: plugins/taglist/HTML.tags.xml.in:2363
 msgid "¬"
-msgstr ""
+msgstr "¬"
 
 #: plugins/taglist/HTML.tags.xml.in:2367
 msgid "®"
-msgstr ""
+msgstr "®"
 
 #: plugins/taglist/HTML.tags.xml.in:2371
 msgid "™"
-msgstr ""
+msgstr "™"
 
 #: plugins/taglist/HTML.tags.xml.in:2375
 msgid "°"
-msgstr ""
+msgstr "°"
 
 #: plugins/taglist/HTML.tags.xml.in:2379
 msgid "µ"
-msgstr ""
+msgstr "µ"
 
 #: plugins/taglist/HTML.tags.xml.in:2383
 msgid "¶"
-msgstr ""
+msgstr "¶"
 
 #: plugins/taglist/HTML.tags.xml.in:2387
 msgid "·"
-msgstr ""
+msgstr "·"
 
 #: plugins/taglist/HTML.tags.xml.in:2391
 msgid "¼"
-msgstr ""
+msgstr "¼"
 
 #: plugins/taglist/HTML.tags.xml.in:2395
 msgid "½"
-msgstr ""
+msgstr "½"
 
 #: plugins/taglist/HTML.tags.xml.in:2399
 msgid "¾"
-msgstr ""
+msgstr "¾"
 
 #: plugins/taglist/HTML.tags.xml.in:2403
 msgid "¹"
-msgstr ""
+msgstr "¹"
 
 #: plugins/taglist/HTML.tags.xml.in:2407
 msgid "²"
-msgstr ""
+msgstr "²"
 
 #: plugins/taglist/HTML.tags.xml.in:2411
 msgid "³"
-msgstr ""
+msgstr "³"
 
 #: plugins/taglist/HTML.tags.xml.in:2415
 msgid "á"
-msgstr ""
+msgstr "á"
 
 #: plugins/taglist/HTML.tags.xml.in:2419
 msgid "Á"
-msgstr ""
+msgstr "Á"
 
 #: plugins/taglist/HTML.tags.xml.in:2423
 msgid "â"
-msgstr ""
+msgstr "â"
 
 #: plugins/taglist/HTML.tags.xml.in:2427
 msgid "Â"
-msgstr ""
+msgstr "Â"
 
 #: plugins/taglist/HTML.tags.xml.in:2431
 msgid "à"
-msgstr ""
+msgstr "à"
 
 #: plugins/taglist/HTML.tags.xml.in:2435
 msgid "À"
-msgstr ""
+msgstr "À"
 
 #: plugins/taglist/HTML.tags.xml.in:2439
 msgid "å"
-msgstr ""
+msgstr "å"
 
 #: plugins/taglist/HTML.tags.xml.in:2443
 msgid "Å"
-msgstr ""
+msgstr "Å"
 
 #: plugins/taglist/HTML.tags.xml.in:2447
 msgid "ã"
-msgstr ""
+msgstr "ã"
 
 #: plugins/taglist/HTML.tags.xml.in:2451
 msgid "Ã"
-msgstr ""
+msgstr "Ã"
 
 #: plugins/taglist/HTML.tags.xml.in:2455
 msgid "ä"
-msgstr ""
+msgstr "ä"
 
 #: plugins/taglist/HTML.tags.xml.in:2459
 msgid "Ä"
-msgstr ""
+msgstr "Ä"
 
 #: plugins/taglist/HTML.tags.xml.in:2463
 msgid "ª"
-msgstr ""
+msgstr "ª"
 
 #: plugins/taglist/HTML.tags.xml.in:2467
 msgid "æ"
-msgstr ""
+msgstr "æ"
 
 #: plugins/taglist/HTML.tags.xml.in:2471
 msgid "Æ"
-msgstr ""
+msgstr "Æ"
 
 #: plugins/taglist/HTML.tags.xml.in:2475
 msgid "ç"
-msgstr ""
+msgstr "ç"
 
 #: plugins/taglist/HTML.tags.xml.in:2479
 msgid "Ç"
-msgstr ""
+msgstr "Ç"
 
 #: plugins/taglist/HTML.tags.xml.in:2483
 msgid "Ð"
-msgstr ""
+msgstr "Ð"
 
 #: plugins/taglist/HTML.tags.xml.in:2487
 msgid "ð"
-msgstr ""
+msgstr "ð"
 
 #: plugins/taglist/HTML.tags.xml.in:2491
 msgid "é"
-msgstr ""
+msgstr "é"
 
 #: plugins/taglist/HTML.tags.xml.in:2495
 msgid "É"
-msgstr ""
+msgstr "É"
 
 #: plugins/taglist/HTML.tags.xml.in:2499
 msgid "ê"
-msgstr ""
+msgstr "ê"
 
 #: plugins/taglist/HTML.tags.xml.in:2503
 msgid "Ê"
-msgstr ""
+msgstr "Ê"
 
 #: plugins/taglist/HTML.tags.xml.in:2507
 msgid "è"
-msgstr ""
+msgstr "è"
 
 #: plugins/taglist/HTML.tags.xml.in:2511
 msgid "È"
-msgstr ""
+msgstr "È"
 
 #: plugins/taglist/HTML.tags.xml.in:2515
 msgid "ë"
-msgstr ""
+msgstr "ë"
 
 #: plugins/taglist/HTML.tags.xml.in:2519
 msgid "Ë"
-msgstr ""
+msgstr "Ë"
 
 #: plugins/taglist/HTML.tags.xml.in:2523
 msgid "í"
-msgstr ""
+msgstr "í"
 
 #: plugins/taglist/HTML.tags.xml.in:2527
 msgid "Í"
-msgstr ""
+msgstr "Í"
 
 #: plugins/taglist/HTML.tags.xml.in:2531
 msgid "î"
-msgstr ""
+msgstr "î"
 
 #: plugins/taglist/HTML.tags.xml.in:2535
 msgid "Î"
-msgstr ""
+msgstr "Î"
 
 #: plugins/taglist/HTML.tags.xml.in:2539
 msgid "ì"
-msgstr ""
+msgstr "ì"
 
 #: plugins/taglist/HTML.tags.xml.in:2543
 msgid "Ì"
-msgstr ""
+msgstr "Ì"
 
 #: plugins/taglist/HTML.tags.xml.in:2547
 msgid "ï"
-msgstr ""
+msgstr "ï"
 
 #: plugins/taglist/HTML.tags.xml.in:2551
 msgid "Ï"
-msgstr ""
+msgstr "Ï"
 
 #: plugins/taglist/HTML.tags.xml.in:2555
 msgid "ñ"
-msgstr ""
+msgstr "ñ"
 
 #: plugins/taglist/HTML.tags.xml.in:2559
 msgid "Ñ"
-msgstr ""
+msgstr "Ñ"
 
 #: plugins/taglist/HTML.tags.xml.in:2563
 msgid "ó"
-msgstr ""
+msgstr "ó"
 
 #: plugins/taglist/HTML.tags.xml.in:2567
 msgid "Ó"
-msgstr ""
+msgstr "Ó"
 
 #: plugins/taglist/HTML.tags.xml.in:2571
 msgid "ô"
-msgstr ""
+msgstr "ô"
 
 #: plugins/taglist/HTML.tags.xml.in:2575
 msgid "Ô"
-msgstr ""
+msgstr "Ô"
 
 #: plugins/taglist/HTML.tags.xml.in:2579
 msgid "ò"
-msgstr ""
+msgstr "ò"
 
 #: plugins/taglist/HTML.tags.xml.in:2583
 msgid "Ò"
-msgstr ""
+msgstr "Ò"
 
 #: plugins/taglist/HTML.tags.xml.in:2587
 msgid "º"
-msgstr ""
+msgstr "º"
 
 #: plugins/taglist/HTML.tags.xml.in:2591
 msgid "ø"
-msgstr ""
+msgstr "ø"
 
 #: plugins/taglist/HTML.tags.xml.in:2595
 msgid "Ø"
-msgstr ""
+msgstr "Ø"
 
 #: plugins/taglist/HTML.tags.xml.in:2599
 msgid "õ"
-msgstr ""
+msgstr "õ"
 
 #: plugins/taglist/HTML.tags.xml.in:2603
 msgid "Õ"
-msgstr ""
+msgstr "Õ"
 
 #: plugins/taglist/HTML.tags.xml.in:2607
 msgid "ö"
-msgstr ""
+msgstr "ö"
 
 #: plugins/taglist/HTML.tags.xml.in:2611
 msgid "Ö"
-msgstr ""
+msgstr "Ö"
 
 #: plugins/taglist/HTML.tags.xml.in:2615
 msgid "ß"
-msgstr ""
+msgstr "ß"
 
 #: plugins/taglist/HTML.tags.xml.in:2619
 msgid "þ"
-msgstr ""
+msgstr "þ"
 
 #: plugins/taglist/HTML.tags.xml.in:2623
 msgid "Þ"
-msgstr ""
+msgstr "Þ"
 
 #: plugins/taglist/HTML.tags.xml.in:2627
 msgid "ú"
-msgstr ""
+msgstr "ú"
 
 #: plugins/taglist/HTML.tags.xml.in:2631
 msgid "Ú"
-msgstr ""
+msgstr "Ú"
 
 #: plugins/taglist/HTML.tags.xml.in:2635
 msgid "û"
-msgstr ""
+msgstr "û"
 
 #: plugins/taglist/HTML.tags.xml.in:2639
 msgid "Û"
-msgstr ""
+msgstr "Û"
 
 #: plugins/taglist/HTML.tags.xml.in:2643
 msgid "ù"
-msgstr ""
+msgstr "ù"
 
 #: plugins/taglist/HTML.tags.xml.in:2647
 msgid "Ù"
-msgstr ""
+msgstr "Ù"
 
 #: plugins/taglist/HTML.tags.xml.in:2651
 msgid "ü"
-msgstr ""
+msgstr "ü"
 
 #: plugins/taglist/HTML.tags.xml.in:2655
 msgid "Ü"
-msgstr ""
+msgstr "Ü"
 
 #: plugins/taglist/HTML.tags.xml.in:2659
 msgid "ý"
-msgstr ""
+msgstr "ý"
 
 #: plugins/taglist/HTML.tags.xml.in:2663
 msgid "Ý"
-msgstr ""
+msgstr "Ý"
 
 #: plugins/taglist/HTML.tags.xml.in:2667
 msgid "ÿ"
-msgstr ""
+msgstr "ÿ"
 
 #: plugins/taglist/Latex.tags.xml.in:3
 msgid "Latex - Tags"
@@ -5387,11 +5491,11 @@ msgstr "Iekavas {}"
 
 #: plugins/taglist/Latex.tags.xml.in:39
 msgid "Brackets &lt;&gt;"
-msgstr ""
+msgstr "Iekavas &lt;&gt;"
 
 #: plugins/taglist/Latex.tags.xml.in:44
 msgid "File input"
-msgstr "Ievietojamais fails"
+msgstr "Datnes ievade"
 
 #: plugins/taglist/Latex.tags.xml.in:49
 msgid "Function cosine"
@@ -5483,7 +5587,7 @@ msgstr "Virsraksts 4 (paragrāfs)"
 
 #: plugins/taglist/Latex.tags.xml.in:152
 msgid "Header appendix"
-msgstr "Virsraksta pielikums"
+msgstr "Pielikuma virsraksts"
 
 #: plugins/taglist/Latex.tags.xml.in:156
 msgid "List description"
@@ -5503,7 +5607,7 @@ msgstr "Elements ar etiķeti"
 
 #: plugins/taglist/Latex.tags.xml.in:176
 msgid "Item"
-msgstr "Ieraksts"
+msgstr "Vienums"
 
 #: plugins/taglist/Latex.tags.xml.in:180
 msgid "Maths (display)"
@@ -5543,23 +5647,23 @@ msgstr "Atsauces avots"
 
 #: plugins/taglist/Latex.tags.xml.in:225
 msgid "Symbol &lt;&lt;"
-msgstr ""
+msgstr "Simbols &lt;&lt;"
 
 #: plugins/taglist/Latex.tags.xml.in:229
 msgid "Symbol &lt;="
-msgstr ""
+msgstr "Simbols &lt;="
 
 #: plugins/taglist/Latex.tags.xml.in:233
 msgid "Symbol &gt;="
-msgstr ""
+msgstr "Simbols &gt;="
 
 #: plugins/taglist/Latex.tags.xml.in:237
 msgid "Symbol &gt;&gt;"
-msgstr ""
+msgstr "Simbols &gt;&gt;"
 
 #: plugins/taglist/Latex.tags.xml.in:241
 msgid "Symbol and"
-msgstr "Simbols un"
+msgstr "Simbols and"
 
 #: plugins/taglist/Latex.tags.xml.in:245
 msgid "Symbol const"
@@ -5615,7 +5719,7 @@ msgstr "Simbols __"
 
 #: plugins/taglist/Latex.tags.xml.in:300
 msgid "Symbol simeq"
-msgstr "Aproksimācijas simbols"
+msgstr "Simbols simeq"
 
 #: plugins/taglist/Latex.tags.xml.in:304
 msgid "Symbol star"
@@ -5627,7 +5731,7 @@ msgstr "Burtveidols treknraksts"
 
 #: plugins/taglist/Latex.tags.xml.in:313
 msgid "Typeface type"
-msgstr "Burtveidola tips"
+msgstr "Burtveidols: rakstāmmašīna"
 
 #: plugins/taglist/Latex.tags.xml.in:318
 msgid "Typeface italic"
@@ -5635,7 +5739,7 @@ msgstr "Burtveidols slīpraksts"
 
 #: plugins/taglist/Latex.tags.xml.in:323
 msgid "Typeface slanted"
-msgstr "Burtveidols vienpusīgs"
+msgstr "Burtveidols: slīps"
 
 #: plugins/taglist/Latex.tags.xml.in:333
 msgid "Unbreakable text"
@@ -5643,7 +5747,7 @@ msgstr "Nedalāms teksts"
 
 #: plugins/taglist/Latex.tags.xml.in:338
 msgid "Footnote"
-msgstr "Vēre"
+msgstr "Zemsvītras piezīme"
 
 #: plugins/taglist/taglist.plugin.desktop.in.in:5
 msgid "Tag list"
@@ -5663,284 +5767,284 @@ msgstr "XSLT - Elementi"
 
 #: plugins/taglist/XSLT.tags.xml.in:8
 msgid "apply-imports"
-msgstr ""
+msgstr "apply-imports"
 
 #: plugins/taglist/XSLT.tags.xml.in:12
 msgid "apply-templates"
-msgstr ""
+msgstr "apply-templates"
 
 #: plugins/taglist/XSLT.tags.xml.in:16 plugins/taglist/XSLT.tags.xml.in:303
 msgid "attribute"
-msgstr "atribūts"
+msgstr "attribute"
 
 #: plugins/taglist/XSLT.tags.xml.in:20
 msgid "attribute-set"
-msgstr ""
+msgstr "attribute-set"
 
 #: plugins/taglist/XSLT.tags.xml.in:24
 msgid "call-template"
-msgstr ""
+msgstr "call-template"
 
 #: plugins/taglist/XSLT.tags.xml.in:28
 msgid "choose"
-msgstr ""
+msgstr "choose"
 
 #: plugins/taglist/XSLT.tags.xml.in:32 plugins/taglist/XSLT.tags.xml.in:150
 msgid "comment"
-msgstr ""
+msgstr "comment"
 
 #: plugins/taglist/XSLT.tags.xml.in:36
 msgid "copy"
-msgstr ""
+msgstr "copy"
 
 #: plugins/taglist/XSLT.tags.xml.in:39
 msgid "copy-of"
-msgstr ""
+msgstr "copy-of"
 
 #: plugins/taglist/XSLT.tags.xml.in:43
 msgid "decimal-format"
-msgstr ""
+msgstr "decimal-format"
 
 #: plugins/taglist/XSLT.tags.xml.in:46
 msgid "element"
-msgstr ""
+msgstr "element"
 
 #: plugins/taglist/XSLT.tags.xml.in:50
 msgid "fallback"
-msgstr ""
+msgstr "fallback"
 
 #: plugins/taglist/XSLT.tags.xml.in:54
 msgid "for-each"
-msgstr ""
+msgstr "for-each"
 
 #: plugins/taglist/XSLT.tags.xml.in:58
 msgid "if"
-msgstr ""
+msgstr "if"
 
 #: plugins/taglist/XSLT.tags.xml.in:62
 msgid "import"
-msgstr ""
+msgstr "import"
 
 #: plugins/taglist/XSLT.tags.xml.in:66
 msgid "include"
-msgstr ""
+msgstr "include"
 
 #: plugins/taglist/XSLT.tags.xml.in:70 plugins/taglist/XSLT.tags.xml.in:199
 #: plugins/taglist/XUL.tags.xml.in:147
 msgid "key"
-msgstr ""
+msgstr "key"
 
 #: plugins/taglist/XSLT.tags.xml.in:74
 msgid "message"
-msgstr ""
+msgstr "message"
 
 #: plugins/taglist/XSLT.tags.xml.in:78
 msgid "namespace-alias"
-msgstr ""
+msgstr "namespace-alias"
 
 #: plugins/taglist/XSLT.tags.xml.in:82 plugins/taglist/XSLT.tags.xml.in:233
 msgid "number"
-msgstr ""
+msgstr "number"
 
 #: plugins/taglist/XSLT.tags.xml.in:85
 msgid "otherwise"
-msgstr ""
+msgstr "otherwise"
 
 #: plugins/taglist/XSLT.tags.xml.in:89
 msgid "output"
-msgstr ""
+msgstr "output"
 
 #: plugins/taglist/XSLT.tags.xml.in:93
 msgid "param"
-msgstr ""
+msgstr "param"
 
 #: plugins/taglist/XSLT.tags.xml.in:97
 msgid "preserve-space"
-msgstr ""
+msgstr "preserve-space"
 
 #: plugins/taglist/XSLT.tags.xml.in:101 plugins/taglist/XSLT.tags.xml.in:240
 msgid "processing-instruction"
-msgstr ""
+msgstr "processing-instruction"
 
 #: plugins/taglist/XSLT.tags.xml.in:105
 msgid "sort"
-msgstr ""
+msgstr "sort"
 
 #: plugins/taglist/XSLT.tags.xml.in:108
 msgid "strip-space"
-msgstr ""
+msgstr "strip-space"
 
 #: plugins/taglist/XSLT.tags.xml.in:112
 msgid "stylesheet"
-msgstr ""
+msgstr "stylesheet"
 
 #: plugins/taglist/XSLT.tags.xml.in:116 plugins/taglist/XUL.tags.xml.in:398
 msgid "template"
-msgstr ""
+msgstr "template"
 
 #: plugins/taglist/XSLT.tags.xml.in:120 plugins/taglist/XSLT.tags.xml.in:280
 msgid "text"
-msgstr ""
+msgstr "text"
 
 #: plugins/taglist/XSLT.tags.xml.in:123
 msgid "value-of"
-msgstr ""
+msgstr "value-of"
 
 #: plugins/taglist/XSLT.tags.xml.in:127
 msgid "variable"
-msgstr ""
+msgstr "variable"
 
 #: plugins/taglist/XSLT.tags.xml.in:131
 msgid "when"
-msgstr ""
+msgstr "when"
 
 #: plugins/taglist/XSLT.tags.xml.in:135
 msgid "with-param"
-msgstr ""
+msgstr "with-param"
 
 #: plugins/taglist/XSLT.tags.xml.in:141
 msgid "XSLT - Functions"
-msgstr "XSLT - Funkcijas"
+msgstr "XSLT - Functions"
 
 #: plugins/taglist/XSLT.tags.xml.in:142
 msgid "boolean"
-msgstr ""
+msgstr "boolean"
 
 #: plugins/taglist/XSLT.tags.xml.in:146
 msgid "ceiling"
-msgstr ""
+msgstr "ceiling"
 
 #: plugins/taglist/XSLT.tags.xml.in:153
 msgid "concat"
-msgstr ""
+msgstr "concat"
 
 #: plugins/taglist/XSLT.tags.xml.in:157
 msgid "contains"
-msgstr ""
+msgstr "contains"
 
 #: plugins/taglist/XSLT.tags.xml.in:161
 msgid "count"
-msgstr ""
+msgstr "count"
 
 #: plugins/taglist/XSLT.tags.xml.in:165
 msgid "current"
-msgstr ""
+msgstr "current"
 
 #: plugins/taglist/XSLT.tags.xml.in:168
 msgid "document"
-msgstr ""
+msgstr "document"
 
 #: plugins/taglist/XSLT.tags.xml.in:172
 msgid "element-available"
-msgstr ""
+msgstr "element-available"
 
 #: plugins/taglist/XSLT.tags.xml.in:176
 msgid "false"
-msgstr "aplams"
+msgstr "false"
 
 #: plugins/taglist/XSLT.tags.xml.in:179
 msgid "floor"
-msgstr ""
+msgstr "floor"
 
 #: plugins/taglist/XSLT.tags.xml.in:183
 msgid "format-number"
-msgstr ""
+msgstr "format-number"
 
 #: plugins/taglist/XSLT.tags.xml.in:187
 msgid "function-available"
-msgstr ""
+msgstr "function-available"
 
 #: plugins/taglist/XSLT.tags.xml.in:191
 msgid "generate-id"
-msgstr ""
+msgstr "generate-id"
 
 #: plugins/taglist/XSLT.tags.xml.in:195
 msgid "id"
-msgstr ""
+msgstr "id"
 
 #: plugins/taglist/XSLT.tags.xml.in:203
 msgid "lang"
-msgstr ""
+msgstr "lang"
 
 #: plugins/taglist/XSLT.tags.xml.in:207
 msgid "last"
-msgstr ""
+msgstr "last"
 
 #: plugins/taglist/XSLT.tags.xml.in:210
 msgid "local-name"
-msgstr ""
+msgstr "local-name"
 
 #: plugins/taglist/XSLT.tags.xml.in:214
 msgid "name"
-msgstr ""
+msgstr "name"
 
 #: plugins/taglist/XSLT.tags.xml.in:218
 msgid "namespace-uri"
-msgstr ""
+msgstr "namespace-uri"
 
 #: plugins/taglist/XSLT.tags.xml.in:222
 msgid "node"
-msgstr ""
+msgstr "node"
 
 #: plugins/taglist/XSLT.tags.xml.in:225
 msgid "normalize-space"
-msgstr ""
+msgstr "normalize-space"
 
 #: plugins/taglist/XSLT.tags.xml.in:229
 msgid "not"
-msgstr ""
+msgstr "not"
 
 #: plugins/taglist/XSLT.tags.xml.in:237
 msgid "position"
-msgstr ""
+msgstr "position"
 
 #: plugins/taglist/XSLT.tags.xml.in:244
 msgid "round"
-msgstr ""
+msgstr "round"
 
 #: plugins/taglist/XSLT.tags.xml.in:248
 msgid "starts-with"
-msgstr ""
+msgstr "starts-with"
 
 #: plugins/taglist/XSLT.tags.xml.in:252
 msgid "string"
-msgstr ""
+msgstr "string"
 
 #: plugins/taglist/XSLT.tags.xml.in:256
 msgid "string-length"
-msgstr ""
+msgstr "string-length"
 
 #: plugins/taglist/XSLT.tags.xml.in:260
 msgid "substring"
-msgstr ""
+msgstr "substring"
 
 #: plugins/taglist/XSLT.tags.xml.in:264
 msgid "substring-after"
-msgstr ""
+msgstr "substring-after"
 
 #: plugins/taglist/XSLT.tags.xml.in:268
 msgid "substring-before"
-msgstr ""
+msgstr "substring-before"
 
 #: plugins/taglist/XSLT.tags.xml.in:272
 msgid "sum"
-msgstr ""
+msgstr "sum"
 
 #: plugins/taglist/XSLT.tags.xml.in:276
 msgid "system-property"
-msgstr ""
+msgstr "system-property"
 
 #: plugins/taglist/XSLT.tags.xml.in:283
 msgid "translate"
-msgstr ""
+msgstr "translate"
 
 #: plugins/taglist/XSLT.tags.xml.in:287
 msgid "true"
-msgstr "patiess"
+msgstr "true"
 
 #: plugins/taglist/XSLT.tags.xml.in:290
 msgid "unparsed-entity-uri"
-msgstr ""
+msgstr "unparsed-entity-uri"
 
 #: plugins/taglist/XSLT.tags.xml.in:296
 msgid "XSLT - Axes"
@@ -5948,51 +6052,51 @@ msgstr "XSLT - Asis"
 
 #: plugins/taglist/XSLT.tags.xml.in:297
 msgid "ancestor"
-msgstr "priekštecis"
+msgstr "ancestor"
 
 #: plugins/taglist/XSLT.tags.xml.in:300
 msgid "ancestor-or-self"
-msgstr "priekštecis vai pats"
+msgstr "ancestor-or-self"
 
 #: plugins/taglist/XSLT.tags.xml.in:306
 msgid "child"
-msgstr "bērns"
+msgstr "child"
 
 #: plugins/taglist/XSLT.tags.xml.in:309
 msgid "descendant"
-msgstr "pēctecis"
+msgstr "descendant"
 
 #: plugins/taglist/XSLT.tags.xml.in:312
 msgid "descendant-or-self"
-msgstr "pēctecis vai pats"
+msgstr "descendant-or-self"
 
 #: plugins/taglist/XSLT.tags.xml.in:315
 msgid "following"
-msgstr "sekojošs"
+msgstr "following"
 
 #: plugins/taglist/XSLT.tags.xml.in:318
 msgid "following-sibling"
-msgstr "sekojošs-kaimiņš"
+msgstr "following-sibling"
 
 #: plugins/taglist/XSLT.tags.xml.in:321
 msgid "namespace"
-msgstr "vārdtelpa"
+msgstr "namespace"
 
 #: plugins/taglist/XSLT.tags.xml.in:324
 msgid "parent"
-msgstr "vecāks"
+msgstr "parent"
 
 #: plugins/taglist/XSLT.tags.xml.in:327
 msgid "preceding"
-msgstr "iepriekšējais"
+msgstr "preceding"
 
 #: plugins/taglist/XSLT.tags.xml.in:330
 msgid "preceding-sibling"
-msgstr "iepriekšējais kaimiņš"
+msgstr "preceding-sibling"
 
 #: plugins/taglist/XSLT.tags.xml.in:333
 msgid "self"
-msgstr "pats"
+msgstr "self"
 
 #: plugins/taglist/XUL.tags.xml.in:3
 msgid "XUL - Tags"
@@ -6000,439 +6104,439 @@ msgstr "XUL - Birkas"
 
 #: plugins/taglist/XUL.tags.xml.in:5
 msgid "action"
-msgstr ""
+msgstr "action"
 
 #: plugins/taglist/XUL.tags.xml.in:10
 msgid "arrowscrollbox"
-msgstr ""
+msgstr "arrowscrollbox"
 
 #: plugins/taglist/XUL.tags.xml.in:15
 msgid "bbox"
-msgstr ""
+msgstr "bbox"
 
 #: plugins/taglist/XUL.tags.xml.in:20
 msgid "binding"
-msgstr ""
+msgstr "binding"
 
 #: plugins/taglist/XUL.tags.xml.in:25
 msgid "bindings"
-msgstr ""
+msgstr "bindings"
 
 #: plugins/taglist/XUL.tags.xml.in:30
 msgid "box"
-msgstr ""
+msgstr "box"
 
 #: plugins/taglist/XUL.tags.xml.in:35
 msgid "broadcaster"
-msgstr ""
+msgstr "broadcaster"
 
 #: plugins/taglist/XUL.tags.xml.in:39
 msgid "broadcasterset"
-msgstr ""
+msgstr "broadcasterset"
 
 #: plugins/taglist/XUL.tags.xml.in:44
 msgid "button"
-msgstr ""
+msgstr "button"
 
 #: plugins/taglist/XUL.tags.xml.in:48
 msgid "browser"
-msgstr ""
+msgstr "browser"
 
 #: plugins/taglist/XUL.tags.xml.in:52
 msgid "checkbox"
-msgstr ""
+msgstr "checkbox"
 
 #: plugins/taglist/XUL.tags.xml.in:56
 msgid "caption"
-msgstr ""
+msgstr "caption"
 
 #: plugins/taglist/XUL.tags.xml.in:60
 msgid "colorpicker"
-msgstr ""
+msgstr "colorpicker"
 
 #: plugins/taglist/XUL.tags.xml.in:65
 msgid "column"
-msgstr "kolonna"
+msgstr "column"
 
 #: plugins/taglist/XUL.tags.xml.in:69
 msgid "columns"
-msgstr "kolonnas"
+msgstr "columns"
 
 #: plugins/taglist/XUL.tags.xml.in:74
 msgid "commandset"
-msgstr ""
+msgstr "commandset"
 
 #: plugins/taglist/XUL.tags.xml.in:79
 msgid "command"
-msgstr ""
+msgstr "command"
 
 #: plugins/taglist/XUL.tags.xml.in:83
 msgid "conditions"
-msgstr ""
+msgstr "conditions"
 
 #: plugins/taglist/XUL.tags.xml.in:88
 msgid "content"
-msgstr ""
+msgstr "content"
 
 #: plugins/taglist/XUL.tags.xml.in:92
 msgid "deck"
-msgstr ""
+msgstr "deck"
 
 #: plugins/taglist/XUL.tags.xml.in:97
 msgid "description"
-msgstr ""
+msgstr "description"
 
 #: plugins/taglist/XUL.tags.xml.in:102
 msgid "dialog"
-msgstr ""
+msgstr "dialog"
 
 #: plugins/taglist/XUL.tags.xml.in:111
 msgid "dialogheader"
-msgstr ""
+msgstr "dialogheader"
 
 #: plugins/taglist/XUL.tags.xml.in:115
 msgid "editor"
-msgstr ""
+msgstr "editor"
 
 #: plugins/taglist/XUL.tags.xml.in:119
 msgid "grid"
-msgstr ""
+msgstr "grid"
 
 #: plugins/taglist/XUL.tags.xml.in:124
 msgid "grippy"
-msgstr ""
+msgstr "grippy"
 
 #: plugins/taglist/XUL.tags.xml.in:129
 msgid "groupbox"
-msgstr ""
+msgstr "groupbox"
 
 #: plugins/taglist/XUL.tags.xml.in:134
 msgid "hbox"
-msgstr ""
+msgstr "hbox"
 
 #: plugins/taglist/XUL.tags.xml.in:139
 msgid "iframe"
-msgstr ""
+msgstr "iframe"
 
 #: plugins/taglist/XUL.tags.xml.in:143
 msgid "image"
-msgstr ""
+msgstr "image"
 
 #: plugins/taglist/XUL.tags.xml.in:151
 msgid "keyset"
-msgstr ""
+msgstr "keyset"
 
 #: plugins/taglist/XUL.tags.xml.in:156
 msgid "label"
-msgstr "etiķete"
+msgstr "label"
 
 #: plugins/taglist/XUL.tags.xml.in:160
 msgid "listbox"
-msgstr ""
+msgstr "listbox"
 
 #: plugins/taglist/XUL.tags.xml.in:165
 msgid "listcell"
-msgstr ""
+msgstr "listcell"
 
 #: plugins/taglist/XUL.tags.xml.in:169
 msgid "listcol"
-msgstr ""
+msgstr "listcol"
 
 #: plugins/taglist/XUL.tags.xml.in:174
 msgid "listcols"
-msgstr ""
+msgstr "listcols"
 
 #: plugins/taglist/XUL.tags.xml.in:179
 msgid "listhead"
-msgstr ""
+msgstr "listhead"
 
 #: plugins/taglist/XUL.tags.xml.in:184
 msgid "listheader"
-msgstr ""
+msgstr "listheader"
 
 #: plugins/taglist/XUL.tags.xml.in:188
 msgid "listitem"
-msgstr ""
+msgstr "listitem"
 
 #: plugins/taglist/XUL.tags.xml.in:192
 msgid "member"
-msgstr ""
+msgstr "member"
 
 #: plugins/taglist/XUL.tags.xml.in:196
 msgid "menu"
-msgstr ""
+msgstr "menu"
 
 #: plugins/taglist/XUL.tags.xml.in:201
 msgid "menubar"
-msgstr ""
+msgstr "menubar"
 
 #: plugins/taglist/XUL.tags.xml.in:206
 msgid "menuitem"
-msgstr ""
+msgstr "menuitem"
 
 #: plugins/taglist/XUL.tags.xml.in:210
 msgid "menulist"
-msgstr ""
+msgstr "menulist"
 
 #: plugins/taglist/XUL.tags.xml.in:215
 msgid "menupopup"
-msgstr ""
+msgstr "menupopup"
 
 #: plugins/taglist/XUL.tags.xml.in:220
 msgid "menuseparator"
-msgstr ""
+msgstr "menuseparator"
 
 #: plugins/taglist/XUL.tags.xml.in:224
 msgid "observes"
-msgstr ""
+msgstr "observes"
 
 #: plugins/taglist/XUL.tags.xml.in:228
 msgid "overlay"
-msgstr ""
+msgstr "overlay"
 
 #: plugins/taglist/XUL.tags.xml.in:234
 msgid "page"
-msgstr "lapa"
+msgstr "page"
 
 #: plugins/taglist/XUL.tags.xml.in:239
 msgid "popup"
-msgstr ""
+msgstr "popup"
 
 #: plugins/taglist/XUL.tags.xml.in:244
 msgid "popupset"
-msgstr ""
+msgstr "popupset"
 
 #: plugins/taglist/XUL.tags.xml.in:249
 msgid "preference"
-msgstr ""
+msgstr "preference"
 
 #: plugins/taglist/XUL.tags.xml.in:254
 msgid "preferences"
-msgstr ""
+msgstr "preferences"
 
 #: plugins/taglist/XUL.tags.xml.in:259
 msgid "prefpane"
-msgstr ""
+msgstr "prefpane"
 
 #: plugins/taglist/XUL.tags.xml.in:264
 msgid "prefwindow"
-msgstr ""
+msgstr "prefwindow"
 
 #: plugins/taglist/XUL.tags.xml.in:269
 msgid "progressmeter"
-msgstr ""
+msgstr "progressmeter"
 
 #: plugins/taglist/XUL.tags.xml.in:273
 msgid "radio"
-msgstr ""
+msgstr "radio"
 
 #: plugins/taglist/XUL.tags.xml.in:277
 msgid "radiogroup"
-msgstr ""
+msgstr "radiogroup"
 
 #: plugins/taglist/XUL.tags.xml.in:282
 msgid "resizer"
-msgstr ""
+msgstr "resizer"
 
 #: plugins/taglist/XUL.tags.xml.in:287
 msgid "richlistbox"
-msgstr ""
+msgstr "richlistbox"
 
 #: plugins/taglist/XUL.tags.xml.in:292
 msgid "richlistitem"
-msgstr ""
+msgstr "richlistitem"
 
 #: plugins/taglist/XUL.tags.xml.in:297
 msgid "row"
-msgstr ""
+msgstr "row"
 
 #: plugins/taglist/XUL.tags.xml.in:302
 msgid "rows"
-msgstr "rindas"
+msgstr "rows"
 
 #: plugins/taglist/XUL.tags.xml.in:307
 msgid "rule"
-msgstr ""
+msgstr "rule"
 
 #: plugins/taglist/XUL.tags.xml.in:312
 msgid "script"
-msgstr ""
+msgstr "script"
 
 #: plugins/taglist/XUL.tags.xml.in:317
 msgid "scrollbar"
-msgstr ""
+msgstr "scrollbar"
 
 #: plugins/taglist/XUL.tags.xml.in:321
 msgid "scrollbox"
-msgstr ""
+msgstr "scrollbox"
 
 #: plugins/taglist/XUL.tags.xml.in:326
 msgid "scrollcorner"
-msgstr ""
+msgstr "scrollcorner"
 
 #: plugins/taglist/XUL.tags.xml.in:331
 msgid "separator"
-msgstr ""
+msgstr "separator"
 
 #: plugins/taglist/XUL.tags.xml.in:336
 msgid "spacer"
-msgstr ""
+msgstr "spacer"
 
 #: plugins/taglist/XUL.tags.xml.in:340
 msgid "splitter"
-msgstr ""
+msgstr "splitter"
 
 #: plugins/taglist/XUL.tags.xml.in:345
 msgid "stack"
-msgstr ""
+msgstr "stack"
 
 #: plugins/taglist/XUL.tags.xml.in:350
 msgid "statusbar"
-msgstr ""
+msgstr "statusbar"
 
 #: plugins/taglist/XUL.tags.xml.in:355
 msgid "statusbarpanel"
-msgstr ""
+msgstr "statusbarpanel"
 
 #: plugins/taglist/XUL.tags.xml.in:360
 msgid "stringbundle"
-msgstr ""
+msgstr "stringbundle"
 
 #: plugins/taglist/XUL.tags.xml.in:364
 msgid "stringbundleset"
-msgstr ""
+msgstr "stringbundleset"
 
 #: plugins/taglist/XUL.tags.xml.in:369
 msgid "tab"
-msgstr ""
+msgstr "tab"
 
 #: plugins/taglist/XUL.tags.xml.in:373
 msgid "tabbrowser"
-msgstr ""
+msgstr "tabbrowser"
 
 #: plugins/taglist/XUL.tags.xml.in:378
 msgid "tabbox"
-msgstr ""
+msgstr "tabbox"
 
 #: plugins/taglist/XUL.tags.xml.in:383
 msgid "tabpanel"
-msgstr ""
+msgstr "tabpanel"
 
 #: plugins/taglist/XUL.tags.xml.in:388
 msgid "tabpanels"
-msgstr ""
+msgstr "tabpanels"
 
 #: plugins/taglist/XUL.tags.xml.in:393
 msgid "tabs"
-msgstr ""
+msgstr "tabs"
 
 #: plugins/taglist/XUL.tags.xml.in:403
 msgid "textnode"
-msgstr ""
+msgstr "textnode"
 
 #: plugins/taglist/XUL.tags.xml.in:408
 msgid "textbox"
-msgstr ""
+msgstr "textbox"
 
 #: plugins/taglist/XUL.tags.xml.in:412
 msgid "titlebar"
-msgstr ""
+msgstr "titlebar"
 
 #: plugins/taglist/XUL.tags.xml.in:417
 msgid "toolbar"
-msgstr ""
+msgstr "toolbar"
 
 #: plugins/taglist/XUL.tags.xml.in:422
 msgid "toolbarbutton"
-msgstr ""
+msgstr "toolbarbutton"
 
 #: plugins/taglist/XUL.tags.xml.in:426
 msgid "toolbargrippy"
-msgstr ""
+msgstr "toolbargrippy"
 
 #: plugins/taglist/XUL.tags.xml.in:431
 msgid "toolbaritem"
-msgstr ""
+msgstr "toolbaritem"
 
 #: plugins/taglist/XUL.tags.xml.in:436
 msgid "toolbarpalette"
-msgstr ""
+msgstr "toolbarpalette"
 
 #: plugins/taglist/XUL.tags.xml.in:441
 msgid "toolbarseparator"
-msgstr ""
+msgstr "toolbarseparator"
 
 #: plugins/taglist/XUL.tags.xml.in:446
 msgid "toolbarset"
-msgstr ""
+msgstr "toolbarset"
 
 #: plugins/taglist/XUL.tags.xml.in:451
 msgid "toolbarspacer"
-msgstr ""
+msgstr "toolbarspacer"
 
 #: plugins/taglist/XUL.tags.xml.in:456
 msgid "toolbarspring"
-msgstr ""
+msgstr "toolbarspring"
 
 #: plugins/taglist/XUL.tags.xml.in:461
 msgid "toolbox"
-msgstr ""
+msgstr "toolbox"
 
 #: plugins/taglist/XUL.tags.xml.in:466
 msgid "tooltip"
-msgstr ""
+msgstr "tooltip"
 
 #: plugins/taglist/XUL.tags.xml.in:471
 msgid "tree"
-msgstr ""
+msgstr "tree"
 
 #: plugins/taglist/XUL.tags.xml.in:476
 msgid "treecell"
-msgstr ""
+msgstr "treecell"
 
 #: plugins/taglist/XUL.tags.xml.in:480
 msgid "treechildren"
-msgstr ""
+msgstr "treechildren"
 
 #: plugins/taglist/XUL.tags.xml.in:485
 msgid "treecol"
-msgstr ""
+msgstr "treecol"
 
 #: plugins/taglist/XUL.tags.xml.in:489
 msgid "treecols"
-msgstr ""
+msgstr "treecols"
 
 #: plugins/taglist/XUL.tags.xml.in:494
 msgid "treeitem"
-msgstr ""
+msgstr "treeitem"
 
 #: plugins/taglist/XUL.tags.xml.in:499
 msgid "treerow"
-msgstr ""
+msgstr "treerow"
 
 #: plugins/taglist/XUL.tags.xml.in:504
 msgid "treeseparator"
-msgstr ""
+msgstr "treeseparator"
 
 #: plugins/taglist/XUL.tags.xml.in:509
 msgid "triple"
-msgstr ""
+msgstr "triple"
 
 #: plugins/taglist/XUL.tags.xml.in:514
 msgid "vbox"
-msgstr ""
+msgstr "vbox"
 
 #: plugins/taglist/XUL.tags.xml.in:519
 msgid "window"
-msgstr ""
+msgstr "window"
 
 #: plugins/taglist/XUL.tags.xml.in:525
 msgid "wizard"
-msgstr ""
+msgstr "wizard"
 
 #: plugins/taglist/XUL.tags.xml.in:530
 msgid "wizardpage"
-msgstr ""
+msgstr "wizardpage"
 
 #: plugins/time/org.mate.pluma.plugins.time.gschema.xml.in:12
 msgid "Prompt type"
@@ -6440,7 +6544,7 @@ msgstr "Uzvednes tips"
 
 #: plugins/time/org.mate.pluma.plugins.time.gschema.xml.in:16
 msgid "Selected format"
-msgstr "Izvēlētais formāts"
+msgstr "Atlasītais formāts"
 
 #: plugins/time/org.mate.pluma.plugins.time.gschema.xml.in:20
 msgid "Custom format"
@@ -6448,7 +6552,7 @@ msgstr "Pielāgots formāts"
 
 #: plugins/time/pluma-time-plugin.c:184
 msgid "In_sert Date and Time..."
-msgstr "_Ievietot datumu un laiku..."
+msgstr "Ievietot dat_umu un laiku..."
 
 #: plugins/time/pluma-time-plugin.c:186
 msgid "Insert current date and time at the cursor position"
@@ -6460,19 +6564,19 @@ msgstr "Pieejamie formāti"
 
 #: plugins/time/time.plugin.desktop.in.in:5
 msgid "Insert Date/Time"
-msgstr "Ievietot Datumu/Laiku"
+msgstr "Ievietot datumu/laiku"
 
 #: plugins/time/time.plugin.desktop.in.in:6
 msgid "Inserts current date and time at the cursor position."
-msgstr "Ievietot pašreizējo datumu un laiku kursora pozīcijā."
+msgstr "Ievieto pašreizējo datumu un laiku kursora pozīcijā."
 
 #: plugins/trailsave/trailsave.plugin.desktop.in.in:5
 msgid "Save Without Trailing Spaces"
-msgstr ""
+msgstr "Saglabāt bez beigu atstarpēm"
 
 #: plugins/trailsave/trailsave.plugin.desktop.in.in:6
 msgid "Removes trailing spaces from lines before saving."
-msgstr ""
+msgstr "Pirms saglabāšanas noņem rindu beigu atstarpes."
 
 #: plugins/time/pluma-time-dialog.ui:19
 msgid "Insert Date and Time"
@@ -6485,12 +6589,12 @@ msgstr "_Ievietot"
 #: plugins/time/pluma-time-dialog.ui:144
 #: plugins/time/pluma-time-setup-dialog.ui:165
 msgid "Use the _selected format"
-msgstr "Lietot _izvēlēto formātu"
+msgstr "Lietot _atlasīto formātu"
 
 #: plugins/time/pluma-time-dialog.ui:226
 #: plugins/time/pluma-time-setup-dialog.ui:247
 msgid "_Use custom format"
-msgstr "_Lietot pielāgotu formātu"
+msgstr "Lietot pielāgotu _formātu"
 
 #. Translators: Use the more common date format in your locale
 #: plugins/time/pluma-time-dialog.ui:244
@@ -6515,4 +6619,4 @@ msgstr "Kad ievieto datumu/laiku..."
 
 #: plugins/time/pluma-time-setup-dialog.ui:143
 msgid "_Prompt for a format"
-msgstr "_Prasīt formātu"
+msgstr "Pra_sīt formātu"
